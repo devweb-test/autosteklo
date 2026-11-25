@@ -43,6 +43,26 @@ async def run(executable):
    total=None if expected['price'] is None or (purchase=='install' and expected['service'] is None) else expected['price']+(expected['service'] if purchase=='install' else 0)
    amount=await page.locator('#cr-order-summary .cr-total dd').inner_text()
    assert (''.join(x for x in amount if x.isdigit())==str(total)) if total is not None else amount=='Уточнить цену'
+  for width in [1440,390]:
+   await page.set_viewport_size({'width':width,'height':1000})
+   for route in PAGES[:3]:
+    await open(route);await page.evaluate('sessionStorage.clear()');await page.reload(wait_until='load')
+    for field,value in [('glass','windshield'),('brand','AUDI'),('model','Q8'),('year','unknown')]:
+     await click(f'[data-native-field="{field}"]')
+     await click(f'[data-native-field="{field}"] [data-native-value="{value}"]')
+    await page.locator('#cr-native-body-field').focus()
+    await page.keyboard.press('ArrowDown');await page.keyboard.press('Home');await page.keyboard.press('Enter')
+    assert await page.locator('#cr-native-body').input_value()=='unknown'
+    assert await page.locator('#cr-native-body-field > p').inner_text()=='Не знаю'
+    assert '/catalog/audi/q8/index.html' in await page.locator('#cr-native-button').get_attribute('href')
+    assert '/lobovye-stekla/' not in await page.locator('#cr-native-button').get_attribute('href')
+    await page.reload(wait_until='load')
+    assert await page.locator('#cr-native-body').input_value()=='unknown'
+    await click('#cr-native-button');await page.wait_for_url('**/catalog/audi/q8/index.html*')
+    assert await page.locator('#cr-native-body').input_value()=='unknown'
+    assert 'year=' not in page.url
+  await page.evaluate('sessionStorage.clear()')
+  await page.set_viewport_size({'width':1440,'height':1000})
   await open(PAGES[0])
   assert await page.locator('#cr-native-button').get_attribute('aria-disabled')=='true'
   await page.locator('#cr-native-glass-field').focus()

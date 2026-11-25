@@ -231,12 +231,12 @@
       if (key === 'model') return values.brand === 'AUDI' ? data.models.map(m => ({value:m.name,label:m.name})) : [];
       if (values.brand !== 'AUDI' || values.model !== 'Q8') return [];
       if (key === 'year') return [{value:'unknown',label:'Не знаю'},...Array.from({length:9},(_,i) => ({value:String(2026-i),label:String(2026-i)}))];
-      return values.year ? [{value:'5d-ranger-2018',label:'5D RANGER (2018 - )'}] : [];
+      return values.year ? [{value:'unknown',label:'Не знаю'},{value:'5d-ranger-2018',label:'5D RANGER (2018 - )'}] : [];
     }
     function destination() {
       if (!values.glass || !values.brand) return null;
       if (values.brand === 'AUDI') {
-        if (values.model === 'Q8') return {path:values.body && values.glass === 'windshield' ? 'catalog/audi/q8/lobovye-stekla/5d-ranger-2018/index.html' : 'catalog/audi/q8/index.html'};
+        if (values.model === 'Q8') return {path:values.body === '5d-ranger-2018' && values.glass === 'windshield' ? 'catalog/audi/q8/lobovye-stekla/5d-ranger-2018/index.html' : 'catalog/audi/q8/index.html'};
         if (!values.model) return {path:'catalog/audi/index.html'};
         return {url:data.models.find(m => m.name === values.model)?.url};
       }
