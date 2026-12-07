@@ -385,8 +385,8 @@
   helpForm.elements.photos.addEventListener('change',event => {
     objectUrls.forEach(URL.revokeObjectURL);objectUrls=[];$('#cr-photo-preview').replaceChildren();
     const files=[...event.target.files];
-    if(files.length>3||files.some(f=>f.size>10*1024*1024||!['image/jpeg','image/png','image/webp'].includes(f.type))) {
-      event.target.value='';$('#cr-help-status').textContent='Выберите до 3 фото JPG, PNG или WebP, каждое до 10 МБ.';return;
+    if(files.length>4||files.some(f=>f.size>10*1024*1024||!['image/jpeg','image/png','image/webp'].includes(f.type))) {
+      event.target.value='';$('#cr-help-status').textContent='Выберите до 4 фото JPG, PNG или WebP, каждое до 10 МБ.';return;
     }
     files.forEach(file => { const url=URL.createObjectURL(file);objectUrls.push(url);const img=document.createElement('img');img.src=url;img.alt=file.name;$('#cr-photo-preview').append(img); });
   });

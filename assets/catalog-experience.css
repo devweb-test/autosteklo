@@ -158,7 +158,7 @@
 .cr-root .cr-dialog input.form-group__input {height:68px;font-size:20px;line-height:30px;border:1px solid var(--cr-line);padding-left:39px}
 .cr-upload {padding:15px;border:1px solid var(--cr-line);border-radius:8px}
 .cr-upload input {max-width:100%;font-size:14px;line-height:20px;margin-top:10px;font-weight:400}
-.cr-photo-preview {display:flex;gap:10px}
+.cr-photo-preview {display:flex;flex-wrap:wrap;gap:10px}
 .cr-photo-preview img {width:90px;height:65px;object-fit:cover;border-radius:3px}
 .cr-form-status {color:#333;font-size:16px;line-height:24px}
 .cr-form-status:empty {display:none}

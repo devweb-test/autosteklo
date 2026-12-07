@@ -172,7 +172,7 @@ async def run(executable):
   await page.locator('#cr-help-form [name="vin"]').fill('WAUZZZ4M0JD000001')
   assert await page.locator('#cr-help-submit').get_attribute('data-ready')=='true'
   await page.locator('#cr-help-form [name="photos"]').set_input_files({'name':'invalid.txt','mimeType':'text/plain','buffer':b'x'})
-  assert 'до 3 фото' in await page.locator('#cr-help-status').inner_text()
+  assert 'до 4 фото' in await page.locator('#cr-help-status').inner_text()
   png=base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a6XQAAAAASUVORK5CYII=')
   await page.locator('#cr-help-form [name="photos"]').set_input_files({'name':'mark.png','mimeType':'image/png','buffer':png})
   assert await page.locator('#cr-photo-preview img').count()==1
