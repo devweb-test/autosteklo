@@ -1,4 +1,4 @@
-"""Apply conversion improvements to the five saved catalogue pages."""
+"""Apply conversion improvements to the saved catalogue pages."""
 import json, os, re
 from pathlib import Path
 from html import escape as h
@@ -52,6 +52,11 @@ for card in BeautifulSoup(brand_listing_template,'html.parser').select('.product
         'oldPrice':amount('.product-card__prices__old'),
         'options':{},'native':True})
 data['brandProducts']=brand_products
+extension=ROOT/'tools/bmw_catalogue_data.json'
+if extension.exists():
+    bmw=json.loads(extension.read_text())
+    data['catalogues']={'BMW':bmw['catalogue']}
+    data['nativeProducts']={key:page['products'] for key,page in bmw['pages'].items()}
 (ROOT/'assets/catalog-experience-data.js').write_text('window.CRO_DATA='+json.dumps(data,ensure_ascii=False)+';\n')
 
 def button(text,attrs='',secondary=False):
@@ -76,8 +81,8 @@ def directory_block(kind,rel):
     isbrand=kind=='brand';items=data['models'] if isbrand else data['brands']
     links=[]
     for x in items:
-        local=x['name']=='Q8' if isbrand else x['name']=='AUDI'
-        url=rel+('catalog/audi/q8/index.html' if isbrand else 'catalog/audi/index.html') if local else x['url']
+        local_path=('catalog/audi/q8/index.html' if x['name']=='Q8' else None) if isbrand else ('catalog/audi/index.html' if x['name']=='AUDI' else data.get('catalogues',{}).get(x['name'],{}).get('path'))
+        url=rel+local_path if local_path else x['url']
         image=f'<img class="catalog-mark__img" src="{rel+h(x["image"])}" alt="" loading="lazy">' if not isbrand and x['image'] else ''
         if isbrand:
             links.append(f'<a class="cr-tile catalog-model" href="{h(url)}" data-directory-name="{h(x["name"])}"><p class="catalog-mark__title">{h(x["name"])}</p></a>')
@@ -119,7 +124,7 @@ for path,kind in ROUTES.items():
     for tag in soup.select('script[src]'):
         if 'offline-catalog' in tag['src'] or re.search(r'/(catalog(?:_\d)?|product)-bundle-',tag['src']):tag.decompose()
     for tag in soup.select('[data-cro-resource]'):tag.decompose()
-    asset_version='?v=picker-labels-20261207'
+    asset_version='?v=bmw-pages-20261207'
     css=soup.new_tag('link',rel='stylesheet',href=rel+'assets/catalog-experience.css'+asset_version,attrs={'data-cro-resource':'true'});soup.head.append(css)
     if kind=='generation':
         css=soup.new_tag('link',rel='stylesheet',href=rel+'assets/catalog-generation.css'+asset_version,attrs={'data-cro-resource':'true'});soup.head.append(css)
@@ -217,7 +222,7 @@ for path,kind in ROUTES.items():
         soup.select_one('#main').replace_with(outer)
     else:
         soup.select_one('#main').replace_with(fragment)
-    soup.body['class']=list(set(soup.body.get('class',[])+['cro-page']))
+    soup.body['class']=list(dict.fromkeys(soup.body.get('class',[])+['cro-page']))
     # Keep the original chrome, while correcting unusable tel formatting.
     for a in soup.select('a[href]'):
         if a['href'].startswith('tel:') and '707' in a['href']:a['href']='tel:+78007073772'
@@ -241,3 +246,8 @@ new="document.addEventListener('submit', e => { if(e.target.closest('.cr-root'))
 text=text.replace(old,new)
 text=text.replace("const target = window.OFFLINE_ROOT + 'blog/index.html';\n    location.href = target + '?offline-search=' + encodeURIComponent(query);", "const catalogue = Boolean(document.querySelector('.cr-root'));\n    const target = window.OFFLINE_ROOT + (catalogue ? 'catalog/index.html' : 'blog/index.html');\n    location.href = target + (catalogue ? '?q=' : '?offline-search=') + encodeURIComponent(query);")
 runtime.write_text(text)
+
+bmw_builder=ROOT/'tools/apply_bmw_experience.py'
+if bmw_builder.exists():
+    import runpy
+    runpy.run_path(str(bmw_builder),run_name='__main__')

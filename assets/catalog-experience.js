@@ -4,6 +4,7 @@
   const root = document.querySelector('.cr-root');
   if (!root || !window.CRO_DATA) return;
   const data = window.CRO_DATA, base = root.dataset.root, kind = root.dataset.kind;
+  const nativeProducts = data.nativeProducts?.[root.dataset.nativeProducts] || data.brandProducts;
   const nativeGeneration = kind === 'generation' ? window.CRO_GENERATION : null;
   const nativeProduct = kind === 'product' && root.classList.contains('cr-native-price');
   const $ = (selector, parent = root) => parent.querySelector(selector);
@@ -159,12 +160,13 @@
   function refresh() { syncModes(); renderProducts(); renderProduct(); syncCompare(); updateCenter(); persist(); }
 
   // Directory search supports common Russian names and Latin spellings.
-  const aliases = {AUDI:'ауди',ACURA:'акура',BMW:'бмв',MERCEDES:'мерседес',VOLKSWAGEN:'фольксваген',TOYOTA:'тойота',KIA:'киа',HYUNDAI:'хендай хёндай',SKODA:'шкода',FORD:'форд',RENAULT:'рено',NISSAN:'ниссан',CHERY:'чери',GEELY:'джили',HAVAL:'хавал',LADA:'лада ваз',VOLVO:'вольво',Q8:'ку8 кью8'};
+  const aliases = {AUDI:'ауди',ACURA:'акура',BMW:'бмв',MERCEDES:'мерседес',VOLKSWAGEN:'фольксваген',TOYOTA:'тойота',KIA:'киа',HYUNDAI:'хендай хёндай',SKODA:'шкода',FORD:'форд',RENAULT:'рено',NISSAN:'ниссан',CHERY:'чери',GEELY:'джили',HAVAL:'хавал',LADA:'лада ваз',VOLVO:'вольво',Q8:'ку8 кью8','3 SERIES':'3 серия тройка'};
   function transliterate(text) {
     const map={а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ё:'e',ж:'zh',з:'z',и:'i',й:'i',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'h',ц:'ts',ч:'ch',ш:'sh',щ:'sh',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya'};
     return text.toLowerCase().split('').map(ch => map[ch] ?? ch).join('');
   }
   const directorySearch = $('#cr-directory-search');
+  const directoryScope = root.dataset.directoryKey || kind;
   function searchDirectory() {
     if (!directorySearch) return;
     const q = directorySearch.value.trim().toLowerCase().replace(/\s/g,''); let visible=0;
@@ -177,10 +179,10 @@
     const counter=$('#cr-directory-count');
     if(counter)counter.textContent = `Найдено: ${visible}`;
     $('#cr-directory-empty').hidden = visible > 0;
-    save('search:'+kind,directorySearch.value);
+    save('search:'+directoryScope,directorySearch.value);
   }
   if (directorySearch) {
-    directorySearch.value = params.get('q') || read('search:'+kind) || '';
+    directorySearch.value = params.get('q') || read('search:'+directoryScope) || '';
     directorySearch.addEventListener('input',searchDirectory); searchDirectory();
   }
   const picker = $('#cr-picker');
@@ -228,13 +230,30 @@
     function optionsFor(key) {
       if (key === 'glass') return [{value:'rear',label:'Задние стекла'},{value:'side',label:'Боковые стекла'},{value:'windshield',label:'Лобовые стекла'}];
       if (key === 'brand') return values.glass ? data.brands.map(b => ({value:b.name,label:b.name})) : [];
-      if (key === 'model') return values.brand === 'AUDI' ? data.models.map(m => ({value:m.name,label:m.name})) : [];
+      if (key === 'model') return (values.brand === 'AUDI' ? data.models : data.catalogues?.[values.brand]?.models || []).map(m => ({value:m.name,label:m.name}));
+      const catalogue = data.catalogues?.[values.brand];
+      if (catalogue) {
+        const generations = catalogue.models.find(m=>m.name===values.model)?.generations;
+        if (!generations?.length) return [];
+        if (key === 'year') {
+          const first = Math.min(...generations.map(g=>g.start)), last = catalogue.year;
+          return [{value:'unknown',label:'Год не указан'},...Array.from({length:last-first+1},(_,i)=>({value:String(last-i),label:String(last-i)}))];
+        }
+        return values.year ? [{value:'unknown',label:'Кузов не указан'},...generations.filter(g=>values.year==='unknown'||(Number(values.year)>=g.start&&(!g.end||Number(values.year)<=g.end))).map(g=>({value:g.value,label:g.name}))] : [];
+      }
       if (values.brand !== 'AUDI' || values.model !== 'Q8') return [];
       if (key === 'year') return [{value:'unknown',label:'Год не указан'},...Array.from({length:9},(_,i) => ({value:String(2026-i),label:String(2026-i)}))];
       return values.year ? [{value:'unknown',label:'Кузов не указан'},{value:'5d-ranger-2018',label:'5D RANGER (2018 - )'}] : [];
     }
     function destination() {
       if (!values.glass || !values.brand) return null;
+      const catalogue = data.catalogues?.[values.brand];
+      if (catalogue) {
+        const model = catalogue.models.find(m=>m.name===values.model);
+        const generation = model?.generations?.find(g=>g.value===values.body);
+        if (generation && values.glass==='windshield') return {url:generation.url};
+        return model ? (model.path ? {path:model.path} : {url:model.url}) : {path:catalogue.path};
+      }
       if (values.brand === 'AUDI') {
         if (values.model === 'Q8') return {path:values.body === '5d-ranger-2018' && values.glass === 'windshield' ? 'catalog/audi/q8/lobovye-stekla/5d-ranger-2018/index.html' : 'catalog/audi/q8/index.html'};
         if (!values.model) return {path:'catalog/audi/index.html'};
@@ -423,7 +442,10 @@
       if(el.closest('.cr-native-model-products')) {mode='install';persist();}
       openOrder(get(el.dataset.order));
     }
-    else if(el.matches('[data-brand-order]'))openOrder(data.brandProducts.find(p=>p.id===el.dataset.brandOrder));
+    else if(el.matches('[data-brand-order]')) {
+      if (root.dataset.nativeProducts || el.closest('.cr-native-model-products')) {mode='install';persist();}
+      openOrder(nativeProducts.find(p=>p.id===el.dataset.brandOrder));
+    }
     else if(el.matches('[data-close]'))el.closest('dialog').close();
     else if(el.matches('[data-center]')) {center=el.dataset.center;updateCenter();persist();toast('Выбран центр: '+centers[center]+'.');emit('center_select');}
     else if(el.matches('[data-reset]')) {Object.assign(state,defaults);renderProducts();persist();}

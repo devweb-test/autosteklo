@@ -8,7 +8,9 @@
     "https://autosteklo.pro/": "index.html",
     "https://autosteklo.pro/blog/": "blog/index.html",
     "https://autosteklo.pro/blog/broneplenka-ili-keramika-na-avto-chto-vybrat/": "blog/broneplenka-ili-keramika-na-avto-chto-vybrat/index.html",
-    "https://autosteklo.pro/blog/kak-vybrat-lobovoe-steklo-dlya-avtomobilya-i-prove/": "blog/kak-vybrat-lobovoe-steklo-dlya-avtomobilya-i-prove/index.html"
+    "https://autosteklo.pro/blog/kak-vybrat-lobovoe-steklo-dlya-avtomobilya-i-prove/": "blog/kak-vybrat-lobovoe-steklo-dlya-avtomobilya-i-prove/index.html",
+    "https://autosteklo.pro/catalog/bmw/": "catalog/bmw/index.html",
+    "https://autosteklo.pro/catalog/bmw/3-series/": "catalog/bmw/3-series/index.html"
   },
   "assets": {
     "https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;700&display=swap": "assets/source-sans-pro-99b4a2787fa4.css",

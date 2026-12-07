@@ -1,0 +1,957 @@
+{
+  "date": "07.12.2026",
+  "catalogue": {
+    "name": "BMW",
+    "path": "catalog/bmw/index.html",
+    "models": [
+      {
+        "name": "1 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/1-series/"
+      },
+      {
+        "name": "2 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/2-series/"
+      },
+      {
+        "name": "3 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/3-series/",
+        "path": "catalog/bmw/3-series/index.html",
+        "generations": [
+          {
+            "name": "4D SED (1983 - 1991) [E30]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1983-1991-e30/",
+            "value": "4d-sed-1983-1991-e30",
+            "start": 1983,
+            "end": 1991
+          },
+          {
+            "name": "2D CAB (1983 - 1991) [E30]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-1983-1991-e30/",
+            "value": "2d-cab-1983-1991-e30",
+            "start": 1983,
+            "end": 1991
+          },
+          {
+            "name": "2D SED (1983 - 1991) [E30]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-sed-1983-1991-e30/",
+            "value": "2d-sed-1983-1991-e30",
+            "start": 1983,
+            "end": 1991
+          },
+          {
+            "name": "5D EST (1983 - 1991) [E30]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1983-1991-e30/",
+            "value": "5d-est-1983-1991-e30",
+            "start": 1983,
+            "end": 1991
+          },
+          {
+            "name": "2D CPE (1983 - 1991) [E30]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-1983-1991-e30/",
+            "value": "2d-cpe-1983-1991-e30",
+            "start": 1983,
+            "end": 1991
+          },
+          {
+            "name": "4D SED (1988 - 1991) [E30]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1988-1991-e30/",
+            "value": "4d-sed-1988-1991-e30",
+            "start": 1988,
+            "end": 1991
+          },
+          {
+            "name": "5D EST (1988 - 1991) [E30]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1988-1991-e30/",
+            "value": "5d-est-1988-1991-e30",
+            "start": 1988,
+            "end": 1991
+          },
+          {
+            "name": "2D SED (1988 - 1991) [E30]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-sed-1988-1991-e30/",
+            "value": "2d-sed-1988-1991-e30",
+            "start": 1988,
+            "end": 1991
+          },
+          {
+            "name": "5D HBK (1990 - 2001) [E36]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-hbk-1990-2001-e36/",
+            "value": "5d-hbk-1990-2001-e36",
+            "start": 1990,
+            "end": 2001
+          },
+          {
+            "name": "5D EST (1990 - 2001) [E36]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1990-2001-e36/",
+            "value": "5d-est-1990-2001-e36",
+            "start": 1990,
+            "end": 2001
+          },
+          {
+            "name": "4D SED (1990 - 2001) [E36]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1990-2001-e36/",
+            "value": "4d-sed-1990-2001-e36",
+            "start": 1990,
+            "end": 2001
+          },
+          {
+            "name": "3D HBK (1990 - 2001) [E36]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/3d-hbk-1990-2001-e36/",
+            "value": "3d-hbk-1990-2001-e36",
+            "start": 1990,
+            "end": 2001
+          },
+          {
+            "name": "2D CAB (1991 - 2000) [E36]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-1991-2000-e36/",
+            "value": "2d-cab-1991-2000-e36",
+            "start": 1991,
+            "end": 2000
+          },
+          {
+            "name": "2D CPE (1991 - 2000) [E36]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-1991-2000-e36/",
+            "value": "2d-cpe-1991-2000-e36",
+            "start": 1991,
+            "end": 2000
+          },
+          {
+            "name": "5D EST (1998 - 2006) [E46]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1998-2006-e46/",
+            "value": "5d-est-1998-2006-e46",
+            "start": 1998,
+            "end": 2006
+          },
+          {
+            "name": "4D SED (1998 - 2006) [E46]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1998-2006-e46/",
+            "value": "4d-sed-1998-2006-e46",
+            "start": 1998,
+            "end": 2006
+          },
+          {
+            "name": "2D CAB (1999 - 2006) [E46]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-1999-2006-e46/",
+            "value": "2d-cab-1999-2006-e46",
+            "start": 1999,
+            "end": 2006
+          },
+          {
+            "name": "2D CPE (1999 - 2006) [E46]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-1999-2006-e46/",
+            "value": "2d-cpe-1999-2006-e46",
+            "start": 1999,
+            "end": 2006
+          },
+          {
+            "name": "3D HBK (2001 - 2005) [E46 COMPACT]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/3d-hbk-2001-2005-e46-compact/",
+            "value": "3d-hbk-2001-2005-e46-compact",
+            "start": 2001,
+            "end": 2005
+          },
+          {
+            "name": "4D SED (2005 - 2014) [E90]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-2005-2014-e90/",
+            "value": "4d-sed-2005-2014-e90",
+            "start": 2005,
+            "end": 2014
+          },
+          {
+            "name": "5D EST (2005 - 2014) [E91]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-2005-2014-e91/",
+            "value": "5d-est-2005-2014-e91",
+            "start": 2005,
+            "end": 2014
+          },
+          {
+            "name": "2D CAB (2006 - 2013) [E93]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-2006-2013-e93/",
+            "value": "2d-cab-2006-2013-e93",
+            "start": 2006,
+            "end": 2013
+          },
+          {
+            "name": "2D CPE (2006 - 2013) [E92]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-2006-2013-e92/",
+            "value": "2d-cpe-2006-2013-e92",
+            "start": 2006,
+            "end": 2013
+          },
+          {
+            "name": "5D EST (2011 - 2018) [F31]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-2011-2018-f31/",
+            "value": "5d-est-2011-2018-f31",
+            "start": 2011,
+            "end": 2018
+          },
+          {
+            "name": "4D SED (2011 - 2018) [F30]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-2011-2018-f30/",
+            "value": "4d-sed-2011-2018-f30",
+            "start": 2011,
+            "end": 2018
+          },
+          {
+            "name": "5D HBK (2013 - ) [F34 GRAN TOURISMO]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-hbk-2013-f34-gran-tourismo/",
+            "value": "5d-hbk-2013-f34-gran-tourismo",
+            "start": 2013,
+            "end": null
+          },
+          {
+            "name": "4D SED (2019 - ) [G20]",
+            "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-2019-g20/",
+            "value": "4d-sed-2019-g20",
+            "start": 2019,
+            "end": null
+          }
+        ]
+      },
+      {
+        "name": "4 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/4-series/"
+      },
+      {
+        "name": "5 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/5-series/"
+      },
+      {
+        "name": "6 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/6-series/"
+      },
+      {
+        "name": "7 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/7-series/"
+      },
+      {
+        "name": "8 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/8-series/"
+      },
+      {
+        "name": "I3",
+        "url": "https://autosteklo.pro/catalog/bmw/i3/"
+      },
+      {
+        "name": "IX",
+        "url": "https://autosteklo.pro/catalog/bmw/ix/"
+      },
+      {
+        "name": "X1 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/x1-series/"
+      },
+      {
+        "name": "X2 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/x2-series/"
+      },
+      {
+        "name": "X3 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/x3-series/"
+      },
+      {
+        "name": "X4 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/x4-series/"
+      },
+      {
+        "name": "X5 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/x5-series/"
+      },
+      {
+        "name": "X6 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/x6-series/"
+      },
+      {
+        "name": "X7 SERIES",
+        "url": "https://autosteklo.pro/catalog/bmw/x7-series/"
+      },
+      {
+        "name": "Z3",
+        "url": "https://autosteklo.pro/catalog/bmw/z3/"
+      },
+      {
+        "name": "Z4",
+        "url": "https://autosteklo.pro/catalog/bmw/z4/"
+      }
+    ],
+    "year": 2026
+  },
+  "pages": {
+    "bmw": {
+      "path": "catalog/bmw/index.html",
+      "source": "https://autosteklo.pro/catalog/bmw/",
+      "directory": [
+        {
+          "name": "1 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/1-series/"
+        },
+        {
+          "name": "2 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/2-series/"
+        },
+        {
+          "name": "3 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/",
+          "path": "catalog/bmw/3-series/index.html",
+          "generations": [
+            {
+              "name": "4D SED (1983 - 1991) [E30]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1983-1991-e30/",
+              "value": "4d-sed-1983-1991-e30",
+              "start": 1983,
+              "end": 1991
+            },
+            {
+              "name": "2D CAB (1983 - 1991) [E30]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-1983-1991-e30/",
+              "value": "2d-cab-1983-1991-e30",
+              "start": 1983,
+              "end": 1991
+            },
+            {
+              "name": "2D SED (1983 - 1991) [E30]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-sed-1983-1991-e30/",
+              "value": "2d-sed-1983-1991-e30",
+              "start": 1983,
+              "end": 1991
+            },
+            {
+              "name": "5D EST (1983 - 1991) [E30]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1983-1991-e30/",
+              "value": "5d-est-1983-1991-e30",
+              "start": 1983,
+              "end": 1991
+            },
+            {
+              "name": "2D CPE (1983 - 1991) [E30]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-1983-1991-e30/",
+              "value": "2d-cpe-1983-1991-e30",
+              "start": 1983,
+              "end": 1991
+            },
+            {
+              "name": "4D SED (1988 - 1991) [E30]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1988-1991-e30/",
+              "value": "4d-sed-1988-1991-e30",
+              "start": 1988,
+              "end": 1991
+            },
+            {
+              "name": "5D EST (1988 - 1991) [E30]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1988-1991-e30/",
+              "value": "5d-est-1988-1991-e30",
+              "start": 1988,
+              "end": 1991
+            },
+            {
+              "name": "2D SED (1988 - 1991) [E30]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-sed-1988-1991-e30/",
+              "value": "2d-sed-1988-1991-e30",
+              "start": 1988,
+              "end": 1991
+            },
+            {
+              "name": "5D HBK (1990 - 2001) [E36]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-hbk-1990-2001-e36/",
+              "value": "5d-hbk-1990-2001-e36",
+              "start": 1990,
+              "end": 2001
+            },
+            {
+              "name": "5D EST (1990 - 2001) [E36]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1990-2001-e36/",
+              "value": "5d-est-1990-2001-e36",
+              "start": 1990,
+              "end": 2001
+            },
+            {
+              "name": "4D SED (1990 - 2001) [E36]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1990-2001-e36/",
+              "value": "4d-sed-1990-2001-e36",
+              "start": 1990,
+              "end": 2001
+            },
+            {
+              "name": "3D HBK (1990 - 2001) [E36]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/3d-hbk-1990-2001-e36/",
+              "value": "3d-hbk-1990-2001-e36",
+              "start": 1990,
+              "end": 2001
+            },
+            {
+              "name": "2D CAB (1991 - 2000) [E36]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-1991-2000-e36/",
+              "value": "2d-cab-1991-2000-e36",
+              "start": 1991,
+              "end": 2000
+            },
+            {
+              "name": "2D CPE (1991 - 2000) [E36]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-1991-2000-e36/",
+              "value": "2d-cpe-1991-2000-e36",
+              "start": 1991,
+              "end": 2000
+            },
+            {
+              "name": "5D EST (1998 - 2006) [E46]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1998-2006-e46/",
+              "value": "5d-est-1998-2006-e46",
+              "start": 1998,
+              "end": 2006
+            },
+            {
+              "name": "4D SED (1998 - 2006) [E46]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1998-2006-e46/",
+              "value": "4d-sed-1998-2006-e46",
+              "start": 1998,
+              "end": 2006
+            },
+            {
+              "name": "2D CAB (1999 - 2006) [E46]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-1999-2006-e46/",
+              "value": "2d-cab-1999-2006-e46",
+              "start": 1999,
+              "end": 2006
+            },
+            {
+              "name": "2D CPE (1999 - 2006) [E46]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-1999-2006-e46/",
+              "value": "2d-cpe-1999-2006-e46",
+              "start": 1999,
+              "end": 2006
+            },
+            {
+              "name": "3D HBK (2001 - 2005) [E46 COMPACT]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/3d-hbk-2001-2005-e46-compact/",
+              "value": "3d-hbk-2001-2005-e46-compact",
+              "start": 2001,
+              "end": 2005
+            },
+            {
+              "name": "4D SED (2005 - 2014) [E90]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-2005-2014-e90/",
+              "value": "4d-sed-2005-2014-e90",
+              "start": 2005,
+              "end": 2014
+            },
+            {
+              "name": "5D EST (2005 - 2014) [E91]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-2005-2014-e91/",
+              "value": "5d-est-2005-2014-e91",
+              "start": 2005,
+              "end": 2014
+            },
+            {
+              "name": "2D CAB (2006 - 2013) [E93]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-2006-2013-e93/",
+              "value": "2d-cab-2006-2013-e93",
+              "start": 2006,
+              "end": 2013
+            },
+            {
+              "name": "2D CPE (2006 - 2013) [E92]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-2006-2013-e92/",
+              "value": "2d-cpe-2006-2013-e92",
+              "start": 2006,
+              "end": 2013
+            },
+            {
+              "name": "5D EST (2011 - 2018) [F31]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-2011-2018-f31/",
+              "value": "5d-est-2011-2018-f31",
+              "start": 2011,
+              "end": 2018
+            },
+            {
+              "name": "4D SED (2011 - 2018) [F30]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-2011-2018-f30/",
+              "value": "4d-sed-2011-2018-f30",
+              "start": 2011,
+              "end": 2018
+            },
+            {
+              "name": "5D HBK (2013 - ) [F34 GRAN TOURISMO]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-hbk-2013-f34-gran-tourismo/",
+              "value": "5d-hbk-2013-f34-gran-tourismo",
+              "start": 2013,
+              "end": null
+            },
+            {
+              "name": "4D SED (2019 - ) [G20]",
+              "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-2019-g20/",
+              "value": "4d-sed-2019-g20",
+              "start": 2019,
+              "end": null
+            }
+          ]
+        },
+        {
+          "name": "4 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/4-series/"
+        },
+        {
+          "name": "5 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/5-series/"
+        },
+        {
+          "name": "6 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/6-series/"
+        },
+        {
+          "name": "7 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/7-series/"
+        },
+        {
+          "name": "8 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/8-series/"
+        },
+        {
+          "name": "I3",
+          "url": "https://autosteklo.pro/catalog/bmw/i3/"
+        },
+        {
+          "name": "IX",
+          "url": "https://autosteklo.pro/catalog/bmw/ix/"
+        },
+        {
+          "name": "X1 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/x1-series/"
+        },
+        {
+          "name": "X2 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/x2-series/"
+        },
+        {
+          "name": "X3 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/x3-series/"
+        },
+        {
+          "name": "X4 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/x4-series/"
+        },
+        {
+          "name": "X5 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/x5-series/"
+        },
+        {
+          "name": "X6 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/x6-series/"
+        },
+        {
+          "name": "X7 SERIES",
+          "url": "https://autosteklo.pro/catalog/bmw/x7-series/"
+        },
+        {
+          "name": "Z3",
+          "url": "https://autosteklo.pro/catalog/bmw/z3/"
+        },
+        {
+          "name": "Z4",
+          "url": "https://autosteklo.pro/catalog/bmw/z4/"
+        }
+      ],
+      "products": [
+        {
+          "id": "103227",
+          "title": "BMW 1 SERIES (F20) 5D ХБ 2011- СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ от Saint Gobain",
+          "brand": "Saint Gobain",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "100397",
+          "title": "BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Asahi",
+          "brand": "Asahi",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "93584",
+          "title": "BMW X2 (XCITE) F39 2017- лобовое стекло, камера, датчик дождя, окно под VIN от Fuyao",
+          "brand": "Fuyao",
+          "price": null,
+          "oldPrice": null,
+          "service": 4000,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "105305",
+          "title": "BMW 8 G14/G15 2D 2018- стекло ветровое атермальное-камера, датчик дождя, HUD, Vin от BENSON",
+          "brand": "BENSON",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "90504",
+          "title": "BMW 1 SERIES E87/E88/E82 2004-2011 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ/ЗЕЛЕНАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКОГРАФИИ от Fuyao",
+          "brand": "Fuyao",
+          "price": 6650,
+          "oldPrice": 7315,
+          "service": 3500,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "101704",
+          "title": "BMW X5 5D SUV G05 2018- стекло ветровое акустическое с датчиком, камерой,VIN,изм камеры от PGW",
+          "brand": "PGW",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "101285",
+          "title": "BMW X6 G06 5D SUV 2019 - ЛОБОВОЕ СТЕКЛО-КАМЕРА-ДАТЧИК ДОЖДЯ от Glavista",
+          "brand": "Glavista",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "76186",
+          "title": "BMW 3 SERIES E30 83-91 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ",
+          "brand": "",
+          "price": null,
+          "oldPrice": null,
+          "service": 3000,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "101385",
+          "title": "BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от PGW",
+          "brand": "PGW",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "104053",
+          "title": "BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Pilkington",
+          "brand": "Pilkington",
+          "price": 69900,
+          "oldPrice": 76890,
+          "service": null,
+          "options": {},
+          "native": true
+        }
+      ],
+      "productsHtml": "<div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 1 SERIES (F20) 5D ХБ 2011- СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ от Saint Gobain\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-1-series-f20-5d-khb-2011-steklo-perednei-dveri-opusknoe-levoe-zelenoe/\">\n<img alt=\"BMW 1 SERIES (F20) 5D ХБ 2011- СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ от Saint Gobain\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 1 SERIES (F20) 5D ХБ 2011- СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ от Saint Gobain\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-1-series-f20-5d-khb-2011-steklo-perednei-dveri-opusknoe-levoe-zelenoe/\">\n            BMW 1 SERIES (F20) 5D ХБ 2011- СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ от Saint Gobain\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"Saint Gobain\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/0891a71ed7c1a10ac8e6ef04bcd98018-52a2befa6b02.png\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2467LGNH5FD</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51337242563</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"103227\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Asahi\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-7-series-4d-sal-g11-4d-sal-lwb-g12-2019-lobovoe-steklo-datchik-dozhdia-kamera-bolshaia-hud-vin-okno-21/\">\n<img alt=\"BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Asahi\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Asahi\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-7-series-4d-sal-g11-4d-sal-lwb-g12-2019-lobovoe-steklo-datchik-dozhdia-kamera-bolshaia-hud-vin-okno-21/\">\n            BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Asahi\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"Asahi\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/20161114104328_AGClogoLOGONEW-539f5d672529.webp\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2481ACDCMUVZ2L</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317490630</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"100397\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW X2 (XCITE) F39 2017- лобовое стекло, камера, датчик дождя, окно под VIN от Fuyao\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-x2-xcite-f39-2017-lobovoe-steklo-kamera-datchik-dozhdia-okno-pod-vin-2/\">\n<img alt=\"BMW X2 (XCITE) F39 2017- лобовое стекло, камера, датчик дождя, окно под VIN от Fuyao\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW X2 (XCITE) F39 2017- лобовое стекло, камера, датчик дождя, окно под VIN от Fuyao\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-x2-xcite-f39-2017-lobovoe-steklo-kamera-datchik-dozhdia-okno-pod-vin-2/\">\n            BMW X2 (XCITE) F39 2017- лобовое стекло, камера, датчик дождя, окно под VIN от Fuyao\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"Fuyao\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/5267383544794182490-cabbfa785080.jpg\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2480AGACMVZ</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317428719</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"93584\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: 4 000 ₽</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 8 G14/G15 2D 2018- стекло ветровое атермальное-камера, датчик дождя, HUD, Vin от BENSON\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-8-g14-g15-2d-2018-steklo-vetrovoe-atermalnoe-kamera-datchik-dozhdia-hud-vin-4/\">\n<img alt=\"BMW 8 G14/G15 2D 2018- стекло ветровое атермальное-камера, датчик дождя, HUD, Vin от BENSON\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 8 G14/G15 2D 2018- стекло ветровое атермальное-камера, датчик дождя, HUD, Vin от BENSON\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-8-g14-g15-2d-2018-steklo-vetrovoe-atermalnoe-kamera-datchik-dozhdia-hud-vin-4/\">\n            BMW 8 G14/G15 2D 2018- стекло ветровое атермальное-камера, датчик дождя, HUD, Vin от BENSON\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"BENSON\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/Benson-0b9d90e44944.jpg\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2491ACDCMUVZ</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317445208</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"105305\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 1 SERIES E87/E88/E82 2004-2011 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ/ЗЕЛЕНАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКОГРАФИИ от Fuyao\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-1-series-e87-e88-e82-2004-2011-steklo-vetrovoe-zelenoe-zelenaia-polosa-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-fuyao/\">\n<img alt=\"BMW 1 SERIES E87/E88/E82 2004-2011 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ/ЗЕЛЕНАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКОГРАФИИ от Fuyao\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 1 SERIES E87/E88/E82 2004-2011 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ/ЗЕЛЕНАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКОГРАФИИ от Fuyao\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available active\">\n                \n                    В наличии\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-1-series-e87-e88-e82-2004-2011-steklo-vetrovoe-zelenoe-zelenaia-polosa-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-fuyao/\">\n            BMW 1 SERIES E87/E88/E82 2004-2011 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ/ЗЕЛЕНАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКОГРАФИИ от Fuyao\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"Fuyao\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/5267383544794182490-cabbfa785080.jpg\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2448AGNGNMV1B</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317058223</p>\n</div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Комплектация:</p>\n<a class=\"product-card-content-link\" href=\"https://autosteklo.pro/product/bmw-1-series-e87-e88-e82-2004-2011-steklo-vetrovoe-zelenoe-zelenaia-polosa-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-fuyao/\">Датчик дождя/света, Окно под VIN...</a>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"6650.0\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<div class=\"product-card__prices__main\">\n                6 650 ₽\n            </div>\n<div class=\"product-card__prices__old\">\n                        7 315 ₽\n                    </div>\n</div>\n<button class=\"product-card__order__main-btn a-btn a-btn-red2\" data-brand-order=\"90504\" type=\"button\">\n            Заказать стекло\n            <span class=\"product-card__order__main-btn__description\">+ с установкой</span>\n</button>\n<p class=\"product-card__replace\">Услуга по замене: 3 500 ₽</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW X5 5D SUV G05 2018- стекло ветровое акустическое с датчиком, камерой,VIN,изм камеры от PGW\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-x5-5d-suv-g05-2018-steklo-vetrovoe-akusticheskoe-s-datchikom-kameroi-vin-izm-kamery-20/\">\n<img alt=\"BMW X5 5D SUV G05 2018- стекло ветровое акустическое с датчиком, камерой,VIN,изм камеры от PGW\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW X5 5D SUV G05 2018- стекло ветровое акустическое с датчиком, камерой,VIN,изм камеры от PGW\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-x5-5d-suv-g05-2018-steklo-vetrovoe-akusticheskoe-s-datchikom-kameroi-vin-izm-kamery-20/\">\n            BMW X5 5D SUV G05 2018- стекло ветровое акустическое с датчиком, камерой,VIN,изм камеры от PGW\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"PGW\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/pgw-auto-glass-logo-1280x742-1-31cafee7f482.png\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2492AGACMVZ1L</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317440764</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"101704\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW X6 G06 5D SUV 2019 - ЛОБОВОЕ СТЕКЛО-КАМЕРА-ДАТЧИК ДОЖДЯ от Glavista\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-x6-g06-5d-suv-2019-lobovoe-steklo-kamera-datchik-dozhdia-5/\">\n<img alt=\"BMW X6 G06 5D SUV 2019 - ЛОБОВОЕ СТЕКЛО-КАМЕРА-ДАТЧИК ДОЖДЯ от Glavista\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW X6 G06 5D SUV 2019 - ЛОБОВОЕ СТЕКЛО-КАМЕРА-ДАТЧИК ДОЖДЯ от Glavista\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-x6-g06-5d-suv-2019-lobovoe-steklo-kamera-datchik-dozhdia-5/\">\n            BMW X6 G06 5D SUV 2019 - ЛОБОВОЕ СТЕКЛО-КАМЕРА-ДАТЧИК ДОЖДЯ от Glavista\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"Glavista\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/IMG_9701-2e74346fb274.png\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2498AGACMVZ</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317440770</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"101285\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES E30 83-91 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-e30-83-91-steklo-vetrovoe-zelenoe/\">\n<img alt=\"BMW 3 SERIES E30 83-91 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES E30 83-91 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-e30-83-91-steklo-vetrovoe-zelenoe/\">\n            BMW 3 SERIES E30 83-91 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ\n        </a>\n<div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2425AGN</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">18843940</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"76186\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: 3 000 ₽</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от PGW\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sal-g20-5d-est-g21-2019-steklo-lobovoe-zelenoe-shumoizoliatsiia-dd-hud-vin-i-20/\">\n<img alt=\"BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от PGW\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от PGW\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sal-g20-5d-est-g21-2019-steklo-lobovoe-zelenoe-shumoizoliatsiia-dd-hud-vin-i-20/\">\n            BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от PGW\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"PGW\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/pgw-auto-glass-logo-1280x742-1-31cafee7f482.png\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2490AGAMUVZ</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317467708</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"101385\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Pilkington\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-7-series-4d-sal-g11-4d-sal-lwb-g12-2019-lobovoe-steklo-datchik-dozhdia-kamera-bolshaia-hud-vin-okno-26/\">\n<img alt=\"BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Pilkington\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Pilkington\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available active\">\n                \n                    В наличии\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-7-series-4d-sal-g11-4d-sal-lwb-g12-2019-lobovoe-steklo-datchik-dozhdia-kamera-bolshaia-hud-vin-okno-26/\">\n            BMW 7 SERIES 4D SAL (G11)/4D SAL LWB (G12) 2019-лобовое стекло, Датчик дождя,камера большая,HUD,Vin-Окно от Pilkington\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"Pilkington\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/Pilkington-bc294273406b.png\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2481AGACMUVZ2L</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317490629</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"69900.0\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<div class=\"product-card__prices__main\">\n                69 900 ₽\n            </div>\n<div class=\"product-card__prices__old\">\n                        76 890 ₽\n                    </div>\n</div>\n<button class=\"product-card__order__main-btn a-btn a-btn-red2\" data-brand-order=\"104053\" type=\"button\">\n            Заказать стекло\n            <span class=\"product-card__order__main-btn__description\">+ с установкой</span>\n</button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div>",
+      "seoHtml": "<div class=\"seo base-container\">\n<div class=\"seo__list\">\n<div class=\"seo__item 789\">\n<img alt=\"\" class=\"seo__image\" loading=\"lazy\" src=\"{{ROOT}}assets/seo-b7c6328587e9.png\"/>\n<div class=\"content-text\" id=\"seoBlock\">\n<p>Установочный центр «Автостекла» оказывает полный спектр услуг по замене лобового, бокового или заднего автостекла на автостекла Bmw в Ярославле .</p>\n<p>Автопроизводитель автостекла Bmw в Ярославле недаром является признанным лидером в автомобильной индустрии. Вне зависимости от того, к какому классу относится автомобиль данного бренда, это надежная техника, обладающая солидным сроком эксплуатации. Но, как и любое техническое средство, требует правильного и качественного обслуживания.</p>\n<p>Если вы ищете, где в Ярославле можно профессионально, быстро и по разумной цене заменить лобовое стекло на автостекла Bmw в Ярославле установочные центры федеральной сети Автостекла к вашим услугам.</p>\n<p>У нас вы можете купить автостекла Bmw в Ярославле от лучших мировых производителей автостекол, таких как AGC Automotive, Splintex, Pilkington, Sekurit Saint-Gobain, NordGlass, Борский Стекольный Завод, XYG (Xinyi Glass Holdings Limited), FYG (Fuyao Glass Industry Group), Benson, КМК и т.д.</p>\n<p>Всегда в наличии большой выбор моделей автомобильных стекол — лобовые, боковые и задние, с подогревом, датчиками дождя и без них, по лучшим ценам в Ярославле.</p>\n</div>\n</div>\n<div class=\"seo__item 789\">\n<img alt=\"\" class=\"seo__image\" loading=\"lazy\" src=\"{{ROOT}}assets/83c011e36519518f091680cfc7c09841-0ee15451e28f.jpg\"/>\n<div class=\"content-text\" id=\"seoBlock\">\n<h2>Когда нужна замена автостекла на автостекла Bmw в Ярославле</h2>\n<p>Прежде чем оказывать услугу по замене автомобильного стекла на автостекла Bmw в Ярославле, наши специалисты проводят оценку ремонтопригодности повреждения.  Если автостекла Bmw в Ярославле невозможно отремонтировать, мы их меняем.</p>\n<p>Все работы по замене автостекла производятся с использованием современного оборудования и материалов, аналогичных тем, что используются при сборке автомобиля на конвейере. На всю продукцию и работы предоставляется гарантия. Устанавливаем сертифицированные стекла от проверенных производителей.</p>\n</div>\n</div>\n<div class=\"seo__item 789\">\n<img alt=\"\" class=\"seo__image\" loading=\"lazy\" src=\"{{ROOT}}assets/6999df45aee1fa0ba486f52e8134563b-55ada51c1614.jpg\"/>\n<div class=\"content-text\" id=\"seoBlock\">\n<h3>Сколько стоит установка автостекла в «Автостекла»</h3>\n<p>При записи на получение услуги по замене стекол на автостекла Bmw в Ярославле необходимо заранее уточнить стоимость работы и стекла, воспользовавшись каталогом автостекол на нашем сайте или получив профессиональную консультацию у специалистов колл-центра.</p>\n<p>Стоимость услуги по замене стекла на автостекла Bmw в Ярославле может варьироваться и зависеть от производителя, бренда, наличия опций, типа стекла и т. д.</p>\n<p>Квалифицированные специалисты «Автостекла» помогут подобрать подходящее автостекло, расскажут об особенностях его установки и последующей эксплуатации, ответят на все вопросы. Для получения подробной информации звоните по телефону: 8-800-707-37-72 или воспользуйтесь формой обратной связи.</p>\n</div>\n</div>\n</div>\n</div>"
+    },
+    "bmw-3-series": {
+      "path": "catalog/bmw/3-series/index.html",
+      "source": "https://autosteklo.pro/catalog/bmw/3-series/",
+      "directory": [
+        {
+          "name": "4D SED (1983 - 1991) [E30]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1983-1991-e30/",
+          "value": "4d-sed-1983-1991-e30",
+          "start": 1983,
+          "end": 1991
+        },
+        {
+          "name": "2D CAB (1983 - 1991) [E30]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-1983-1991-e30/",
+          "value": "2d-cab-1983-1991-e30",
+          "start": 1983,
+          "end": 1991
+        },
+        {
+          "name": "2D SED (1983 - 1991) [E30]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-sed-1983-1991-e30/",
+          "value": "2d-sed-1983-1991-e30",
+          "start": 1983,
+          "end": 1991
+        },
+        {
+          "name": "5D EST (1983 - 1991) [E30]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1983-1991-e30/",
+          "value": "5d-est-1983-1991-e30",
+          "start": 1983,
+          "end": 1991
+        },
+        {
+          "name": "2D CPE (1983 - 1991) [E30]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-1983-1991-e30/",
+          "value": "2d-cpe-1983-1991-e30",
+          "start": 1983,
+          "end": 1991
+        },
+        {
+          "name": "4D SED (1988 - 1991) [E30]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1988-1991-e30/",
+          "value": "4d-sed-1988-1991-e30",
+          "start": 1988,
+          "end": 1991
+        },
+        {
+          "name": "5D EST (1988 - 1991) [E30]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1988-1991-e30/",
+          "value": "5d-est-1988-1991-e30",
+          "start": 1988,
+          "end": 1991
+        },
+        {
+          "name": "2D SED (1988 - 1991) [E30]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-sed-1988-1991-e30/",
+          "value": "2d-sed-1988-1991-e30",
+          "start": 1988,
+          "end": 1991
+        },
+        {
+          "name": "5D HBK (1990 - 2001) [E36]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-hbk-1990-2001-e36/",
+          "value": "5d-hbk-1990-2001-e36",
+          "start": 1990,
+          "end": 2001
+        },
+        {
+          "name": "5D EST (1990 - 2001) [E36]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1990-2001-e36/",
+          "value": "5d-est-1990-2001-e36",
+          "start": 1990,
+          "end": 2001
+        },
+        {
+          "name": "4D SED (1990 - 2001) [E36]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1990-2001-e36/",
+          "value": "4d-sed-1990-2001-e36",
+          "start": 1990,
+          "end": 2001
+        },
+        {
+          "name": "3D HBK (1990 - 2001) [E36]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/3d-hbk-1990-2001-e36/",
+          "value": "3d-hbk-1990-2001-e36",
+          "start": 1990,
+          "end": 2001
+        },
+        {
+          "name": "2D CAB (1991 - 2000) [E36]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-1991-2000-e36/",
+          "value": "2d-cab-1991-2000-e36",
+          "start": 1991,
+          "end": 2000
+        },
+        {
+          "name": "2D CPE (1991 - 2000) [E36]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-1991-2000-e36/",
+          "value": "2d-cpe-1991-2000-e36",
+          "start": 1991,
+          "end": 2000
+        },
+        {
+          "name": "5D EST (1998 - 2006) [E46]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-1998-2006-e46/",
+          "value": "5d-est-1998-2006-e46",
+          "start": 1998,
+          "end": 2006
+        },
+        {
+          "name": "4D SED (1998 - 2006) [E46]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1998-2006-e46/",
+          "value": "4d-sed-1998-2006-e46",
+          "start": 1998,
+          "end": 2006
+        },
+        {
+          "name": "2D CAB (1999 - 2006) [E46]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-1999-2006-e46/",
+          "value": "2d-cab-1999-2006-e46",
+          "start": 1999,
+          "end": 2006
+        },
+        {
+          "name": "2D CPE (1999 - 2006) [E46]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-1999-2006-e46/",
+          "value": "2d-cpe-1999-2006-e46",
+          "start": 1999,
+          "end": 2006
+        },
+        {
+          "name": "3D HBK (2001 - 2005) [E46 COMPACT]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/3d-hbk-2001-2005-e46-compact/",
+          "value": "3d-hbk-2001-2005-e46-compact",
+          "start": 2001,
+          "end": 2005
+        },
+        {
+          "name": "4D SED (2005 - 2014) [E90]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-2005-2014-e90/",
+          "value": "4d-sed-2005-2014-e90",
+          "start": 2005,
+          "end": 2014
+        },
+        {
+          "name": "5D EST (2005 - 2014) [E91]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-2005-2014-e91/",
+          "value": "5d-est-2005-2014-e91",
+          "start": 2005,
+          "end": 2014
+        },
+        {
+          "name": "2D CAB (2006 - 2013) [E93]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cab-2006-2013-e93/",
+          "value": "2d-cab-2006-2013-e93",
+          "start": 2006,
+          "end": 2013
+        },
+        {
+          "name": "2D CPE (2006 - 2013) [E92]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/2d-cpe-2006-2013-e92/",
+          "value": "2d-cpe-2006-2013-e92",
+          "start": 2006,
+          "end": 2013
+        },
+        {
+          "name": "5D EST (2011 - 2018) [F31]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-est-2011-2018-f31/",
+          "value": "5d-est-2011-2018-f31",
+          "start": 2011,
+          "end": 2018
+        },
+        {
+          "name": "4D SED (2011 - 2018) [F30]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-2011-2018-f30/",
+          "value": "4d-sed-2011-2018-f30",
+          "start": 2011,
+          "end": 2018
+        },
+        {
+          "name": "5D HBK (2013 - ) [F34 GRAN TOURISMO]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/5d-hbk-2013-f34-gran-tourismo/",
+          "value": "5d-hbk-2013-f34-gran-tourismo",
+          "start": 2013,
+          "end": null
+        },
+        {
+          "name": "4D SED (2019 - ) [G20]",
+          "url": "https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-2019-g20/",
+          "value": "4d-sed-2019-g20",
+          "start": 2019,
+          "end": null
+        }
+      ],
+      "products": [
+        {
+          "id": "95962",
+          "title": "BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло ветровое Зеленое + Шумоизоляция -Кам -ДД-VIN-Инк-изм шелкография от XYG",
+          "brand": "XYG",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "76490",
+          "title": "BMW 3 SERIES 4D СЕД (E90) 2005-2014 СТЕКЛО ЗАДНЕЕ ТЕМНО-ЗЕЛЕНОЕ -АНТЕННА-СТОП-СИГНАЛ-ТВ АНТЕННА-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ от Saint Gobain",
+          "brand": "Saint Gobain",
+          "price": null,
+          "oldPrice": null,
+          "service": 4000,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "76224",
+          "title": "BMW 3 SERIES (E30) 2D SEDAN 1983-1989 боковое стекло, правое заднее кузовное открывающееся",
+          "brand": "",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "76359",
+          "title": "BMW 3 SERIES E46 КУП 99-06 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ",
+          "brand": "",
+          "price": null,
+          "oldPrice": null,
+          "service": 3000,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "76837",
+          "title": "Стекло переднее правое опускное BMW 3-SERIES GT F34 13- 5D HBK",
+          "brand": "",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "76362",
+          "title": "BMW 3 SERIES E46 КУП 99-06 СТЕКЛО БОКОВИНЫ ЗАДНЕЕ НЕПОДВИЖНОЕ ПРАВОЕ ЗЕЛЕНОЕ -ОТКРЫВАЮЩЕЕСЯ-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ",
+          "brand": "",
+          "price": null,
+          "oldPrice": null,
+          "service": 3000,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "76269",
+          "title": "BMW 3 SERIES E36 4D СЕД/5D УН 91-00 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ -ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ-ИЗМЕНЕНИЕ ТОЛЩИНЫ от AGC",
+          "brand": "AGC",
+          "price": null,
+          "oldPrice": null,
+          "service": 2500,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "76499",
+          "title": "BMW 3 SERIES 4D СЕД(E90)/5D УН(E91) 2005-2014 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ПРАВОЕ ЗЕЛЕНОЕ от Fuyao",
+          "brand": "Fuyao",
+          "price": 2150,
+          "oldPrice": 2365,
+          "service": 3000,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "101383",
+          "title": "BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от Olimpia",
+          "brand": "Olimpia",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        },
+        {
+          "id": "76578",
+          "title": "BMW 3 SERIES E92 КУП 2006-2013 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ SOLAR CONTROL/СЕРАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКО",
+          "brand": "",
+          "price": null,
+          "oldPrice": null,
+          "service": null,
+          "options": {},
+          "native": true
+        }
+      ],
+      "productsHtml": "<div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло ветровое Зеленое + Шумоизоляция -Кам -ДД-VIN-Инк-изм шелкография от XYG\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sal-g20-5d-est-g21-2019-steklo-vetrovoe-zelenoe-shumoizoliatsiia-kam-dd-vin-ink-izm-shelkografiia-9/\">\n<img alt=\"BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло ветровое Зеленое + Шумоизоляция -Кам -ДД-VIN-Инк-изм шелкография от XYG\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло ветровое Зеленое + Шумоизоляция -Кам -ДД-VIN-Инк-изм шелкография от XYG\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sal-g20-5d-est-g21-2019-steklo-vetrovoe-zelenoe-shumoizoliatsiia-kam-dd-vin-ink-izm-shelkografiia-9/\">\n            BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло ветровое Зеленое + Шумоизоляция -Кам -ДД-VIN-Инк-изм шелкография от XYG\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"XYG\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/logo-for-XYG-testimonial-f9f1efdba6f2.webp\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2490AGACMVZ2L</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317467706</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"95962\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES 4D СЕД (E90) 2005-2014 СТЕКЛО ЗАДНЕЕ ТЕМНО-ЗЕЛЕНОЕ -АНТЕННА-СТОП-СИГНАЛ-ТВ АНТЕННА-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ от Saint Gobain\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sed-e90-2005-2014-steklo-zadnee-temno-zelenoe-antenna-stop-signal-tv-antenna-dopolnitelnoe-oborudovanie/\">\n<img alt=\"BMW 3 SERIES 4D СЕД (E90) 2005-2014 СТЕКЛО ЗАДНЕЕ ТЕМНО-ЗЕЛЕНОЕ -АНТЕННА-СТОП-СИГНАЛ-ТВ АНТЕННА-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ от Saint Gobain\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES 4D СЕД (E90) 2005-2014 СТЕКЛО ЗАДНЕЕ ТЕМНО-ЗЕЛЕНОЕ -АНТЕННА-СТОП-СИГНАЛ-ТВ АНТЕННА-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ от Saint Gobain\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sed-e90-2005-2014-steklo-zadnee-temno-zelenoe-antenna-stop-signal-tv-antenna-dopolnitelnoe-oborudovanie/\">\n            BMW 3 SERIES 4D СЕД (E90) 2005-2014 СТЕКЛО ЗАДНЕЕ ТЕМНО-ЗЕЛЕНОЕ -АНТЕННА-СТОП-СИГНАЛ-ТВ АНТЕННА-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ от Saint Gobain\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"Saint Gobain\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/0891a71ed7c1a10ac8e6ef04bcd98018-52a2befa6b02.png\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2447BGDSABJW</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317138640</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"76490\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: 4 000 ₽</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES (E30) 2D SEDAN 1983-1989 боковое стекло, правое заднее кузовное открывающееся\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-e30-83-89-steklo-bokovoe-7/\">\n<img alt=\"BMW 3 SERIES (E30) 2D SEDAN 1983-1989 боковое стекло, правое заднее кузовное открывающееся\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES (E30) 2D SEDAN 1983-1989 боковое стекло, правое заднее кузовное открывающееся\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-e30-83-89-steklo-bokovoe-7/\">\n            BMW 3 SERIES (E30) 2D SEDAN 1983-1989 боковое стекло, правое заднее кузовное открывающееся\n        </a>\n<div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2425RGNS2RQO</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51361927088</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"76224\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES E46 КУП 99-06 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-e46-kup-99-06-steklo-perednei-dveri-opusknoe-levoe-zelenoe/\">\n<img alt=\"BMW 3 SERIES E46 КУП 99-06 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES E46 КУП 99-06 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-e46-kup-99-06-steklo-perednei-dveri-opusknoe-levoe-zelenoe/\">\n            BMW 3 SERIES E46 КУП 99-06 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ\n        </a>\n<div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2437LGNC2FD</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51328204177</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"76359\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: 3 000 ₽</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"Стекло переднее правое опускное BMW 3-SERIES GT F34 13- 5D HBK\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/steklo-perednee-pravoe-opusknoe-bmw-3-series-gt-f34-13-5d-hbk/\">\n<img alt=\"Стекло переднее правое опускное BMW 3-SERIES GT F34 13- 5D HBK\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"Стекло переднее правое опускное BMW 3-SERIES GT F34 13- 5D HBK\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/steklo-perednee-pravoe-opusknoe-bmw-3-series-gt-f34-13-5d-hbk/\">\n            Стекло переднее правое опускное BMW 3-SERIES GT F34 13- 5D HBK\n        </a>\n<div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2469RGSH5FD</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51337291424</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"76837\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES E46 КУП 99-06 СТЕКЛО БОКОВИНЫ ЗАДНЕЕ НЕПОДВИЖНОЕ ПРАВОЕ ЗЕЛЕНОЕ -ОТКРЫВАЮЩЕЕСЯ-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-e46-kup-99-06-steklo-bokoviny-zadnee-nepodvizhnoe-pravoe-zelenoe-otkryvaiushcheesia-dopolnitelnoe-oborudovanie/\">\n<img alt=\"BMW 3 SERIES E46 КУП 99-06 СТЕКЛО БОКОВИНЫ ЗАДНЕЕ НЕПОДВИЖНОЕ ПРАВОЕ ЗЕЛЕНОЕ -ОТКРЫВАЮЩЕЕСЯ-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES E46 КУП 99-06 СТЕКЛО БОКОВИНЫ ЗАДНЕЕ НЕПОДВИЖНОЕ ПРАВОЕ ЗЕЛЕНОЕ -ОТКРЫВАЮЩЕЕСЯ-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-e46-kup-99-06-steklo-bokoviny-zadnee-nepodvizhnoe-pravoe-zelenoe-otkryvaiushcheesia-dopolnitelnoe-oborudovanie/\">\n            BMW 3 SERIES E46 КУП 99-06 СТЕКЛО БОКОВИНЫ ЗАДНЕЕ НЕПОДВИЖНОЕ ПРАВОЕ ЗЕЛЕНОЕ -ОТКРЫВАЮЩЕЕСЯ-ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ\n        </a>\n<div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2437RGNC2RQOW</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51368209404</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"76362\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: 3 000 ₽</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES E36 4D СЕД/5D УН 91-00 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ -ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ-ИЗМЕНЕНИЕ ТОЛЩИНЫ от AGC\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-e36-4d-sed-5d-un-91-00-steklo-perednei-dveri-opusknoe-levoe-zelenoe-dopolnitelnoe-oborudovanie-izmenenie-tolshchiny/\">\n<div class=\"product-card-guarantee\">\n<div class=\"product-card-guarantee__inner\">1 год гарантия</div>\n</div>\n<img alt=\"BMW 3 SERIES E36 4D СЕД/5D УН 91-00 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ -ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ-ИЗМЕНЕНИЕ ТОЛЩИНЫ от AGC\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES E36 4D СЕД/5D УН 91-00 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ -ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ-ИЗМЕНЕНИЕ ТОЛЩИНЫ от AGC\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-e36-4d-sed-5d-un-91-00-steklo-perednei-dveri-opusknoe-levoe-zelenoe-dopolnitelnoe-oborudovanie-izmenenie-tolshchiny/\">\n            BMW 3 SERIES E36 4D СЕД/5D УН 91-00 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ЛЕВОЕ ЗЕЛЕНОЕ -ДОПОЛНИТЕЛЬНОЕ ОБОРУДОВАНИЕ-ИЗМЕНЕНИЕ ТОЛЩИНЫ от AGC\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"AGC\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/AGC__------f51985ab0dd4.jpg\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2431LGNS4FDW1A</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51328169013</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"76269\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: 2 500 ₽</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES 4D СЕД(E90)/5D УН(E91) 2005-2014 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ПРАВОЕ ЗЕЛЕНОЕ от Fuyao\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sed-e90-5d-un-e91-2005-2014-steklo-perednei-dveri-opusknoe-pravoe-zelenoe/\">\n<img alt=\"BMW 3 SERIES 4D СЕД(E90)/5D УН(E91) 2005-2014 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ПРАВОЕ ЗЕЛЕНОЕ от Fuyao\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES 4D СЕД(E90)/5D УН(E91) 2005-2014 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ПРАВОЕ ЗЕЛЕНОЕ от Fuyao\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available active\">\n                \n                    В наличии\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sed-e90-5d-un-e91-2005-2014-steklo-perednei-dveri-opusknoe-pravoe-zelenoe/\">\n            BMW 3 SERIES 4D СЕД(E90)/5D УН(E91) 2005-2014 СТЕКЛО ПЕРЕДНЕЙ ДВЕРИ ОПУСКНОЕ ПРАВОЕ ЗЕЛЕНОЕ от Fuyao\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"Fuyao\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/5267383544794182490-cabbfa785080.jpg\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2447RGNS4FD</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51337060264</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"2150.0\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<div class=\"product-card__prices__main\">\n                2 150 ₽\n            </div>\n<div class=\"product-card__prices__old\">\n                        2 365 ₽\n                    </div>\n</div>\n<button class=\"product-card__order__main-btn a-btn a-btn-red2\" data-brand-order=\"76499\" type=\"button\">\n            Заказать стекло\n            <span class=\"product-card__order__main-btn__description\">+ с установкой</span>\n</button>\n<p class=\"product-card__replace\">Услуга по замене: 3 000 ₽</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от Olimpia\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sal-g20-5d-est-g21-2019-steklo-lobovoe-zelenoe-shumoizoliatsiia-dd-hud-vin-i-18/\">\n<img alt=\"BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от Olimpia\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от Olimpia\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-4d-sal-g20-5d-est-g21-2019-steklo-lobovoe-zelenoe-shumoizoliatsiia-dd-hud-vin-i-18/\">\n            BMW 3 SERIES 4D SAL G20/5D EST G21 2019- Стекло лобовое Зеленое + Шумоизоляция -ДД- HUD -VIN-И от Olimpia\n        </a>\n<div>\n<div class=\"product-card-content-attr\">\n<p class=\"product-card-content-attr__title\">Производитель:</p>\n<div class=\"product-card-content-brand\">\n<img alt=\"Olimpia\" class=\"product-card-content-brand__img\" loading=\"lazy\" src=\"{{ROOT}}assets/5267383544794182772-a3ce2b632677.jpg\"/>\n</div>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2490AGAMUVZ</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317467708</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"101383\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div><div class=\"product-card\" itemscope=\"\" itemtype=\"https://schema.org/Product\">\n<meta content=\"BMW 3 SERIES E92 КУП 2006-2013 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ SOLAR CONTROL/СЕРАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКО\" itemprop=\"name\"/>\n<meta content=\"More information on site\" itemprop=\"description\"/>\n<div class=\"product-card-main\">\n<a class=\"product-card-image\" href=\"https://autosteklo.pro/product/bmw-3-series-e92-kup-2006-2013-steklo-vetrovoe-zelenoe-solar-control-seraia-polosa-datchik-sveta-dozhdia-vin-okno-izmenenie-shelko-ot-benson/\">\n<img alt=\"BMW 3 SERIES E92 КУП 2006-2013 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ SOLAR CONTROL/СЕРАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКО\" class=\"product-card-image__img\" loading=\"lazy\" src=\"{{ROOT}}assets/ph-05c7eb3402ec.png\" title=\"BMW 3 SERIES E92 КУП 2006-2013 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ SOLAR CONTROL/СЕРАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКО\"/>\n</a>\n<div class=\"product-card-content\">\n<div class=\"product-card-content__top\">\n<p class=\"product-card-content-available\">\n                \n                    Под заказ\n                \n            </p>\n<div class=\"product-card__question\">\n<svg class=\"product-card__question__icon\">\n<use xlink:href=\"#offline-sprite-question\"></use>\n</svg>\n<div class=\"product-card__question__inner\">\n<div class=\"product-card__question__content\">\n                        При замене стекла могут потребоваться дополнительные крепления и материалы.\n                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте\n                    </div>\n</div>\n</div>\n</div>\n<a class=\"product-card__title\" href=\"https://autosteklo.pro/product/bmw-3-series-e92-kup-2006-2013-steklo-vetrovoe-zelenoe-solar-control-seraia-polosa-datchik-sveta-dozhdia-vin-okno-izmenenie-shelko-ot-benson/\">\n            BMW 3 SERIES E92 КУП 2006-2013 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ SOLAR CONTROL/СЕРАЯ ПОЛОСА -ДАТЧИК СВЕТА/ДОЖДЯ-VIN ОКНО- ИЗМЕНЕНИЕ ШЕЛКО\n        </a>\n<div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Eurocode:</p>\n<p class=\"product-card-content-eurocode\">2454AGSGYMV1B</p>\n</div>\n<div class=\"product-card-content-attr euro\">\n<p class=\"product-card-content-attr__title\">Каталожный номер:</p>\n<p class=\"product-card-content-eurocode\">51317192984</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"product-card__order\" itemprop=\"offers\" itemscope=\"\" itemtype=\"https://schema.org/Offer\">\n<meta content=\"Цена по запросу\" itemprop=\"price\"/>\n<meta content=\"RUB\" itemprop=\"priceCurrency\"/>\n<link href=\"https://schema.org/InStock\" itemprop=\"availability\"/>\n<div class=\"product-card__prices\">\n<p class=\"product-card__prices__none\">Цена по запросу</p>\n</div>\n<button class=\"product-card__order__callback a-btn a-btn-outline\" data-brand-order=\"76578\" type=\"button\">\n                Узнать стоимость стекла\n            </button>\n<p class=\"product-card__replace\">Услуга по замене: Цена по запросу</p>\n</div>\n</div>",
+      "seoHtml": "<div class=\"seo base-container\">\n<div class=\"seo__list\">\n<div class=\"seo__item 789\">\n<img alt=\"\" class=\"seo__image\" loading=\"lazy\" src=\"{{ROOT}}assets/seo-b7c6328587e9.png\"/>\n<div class=\"content-text\" id=\"seoBlock\">\n<p>Установочный центр «Автостекла» оказывает полный спектр услуг по замене лобового, бокового или заднего автостекла на автостекла Bmw 3 Series в Ярославле .</p>\n<p>Автопроизводитель автостекла Bmw 3 Series в Ярославле недаром является признанным лидером в автомобильной индустрии. Вне зависимости от того, к какому классу относится автомобиль данного бренда, это надежная техника, обладающая солидным сроком эксплуатации. Но, как и любое техническое средство, требует правильного и качественного обслуживания.</p>\n<p>Если вы ищете, где в Ярославле можно профессионально, быстро и по разумной цене заменить лобовое стекло на автостекла Bmw 3 Series в Ярославле установочные центры федеральной сети Автостекла к вашим услугам.</p>\n<p>У нас вы можете купить автостекла Bmw 3 Series в Ярославле от лучших мировых производителей автостекол, таких как AGC Automotive, Splintex, Pilkington, Sekurit Saint-Gobain, NordGlass, Борский Стекольный Завод, XYG (Xinyi Glass Holdings Limited), FYG (Fuyao Glass Industry Group), Benson, КМК и т.д.</p>\n<p>Всегда в наличии большой выбор моделей автомобильных стекол — лобовые, боковые и задние, с подогревом, датчиками дождя и без них, по лучшим ценам в Ярославле.</p>\n</div>\n</div>\n<div class=\"seo__item 789\">\n<img alt=\"\" class=\"seo__image\" loading=\"lazy\" src=\"{{ROOT}}assets/83c011e36519518f091680cfc7c09841-0ee15451e28f.jpg\"/>\n<div class=\"content-text\" id=\"seoBlock\">\n<h2>Когда нужна замена автостекла на автостекла Bmw 3 Series в Ярославле</h2>\n<p>Прежде чем оказывать услугу по замене автомобильного стекла на автостекла Bmw 3 Series в Ярославле, наши специалисты проводят оценку ремонтопригодности повреждения.  Если автостекла Bmw 3 Series в Ярославле невозможно отремонтировать, мы их меняем.</p>\n<p>Все работы по замене автостекла производятся с использованием современного оборудования и материалов, аналогичных тем, что используются при сборке автомобиля на конвейере. На всю продукцию и работы предоставляется гарантия. Устанавливаем сертифицированные стекла от проверенных производителей.</p>\n</div>\n</div>\n<div class=\"seo__item 789\">\n<img alt=\"\" class=\"seo__image\" loading=\"lazy\" src=\"{{ROOT}}assets/6999df45aee1fa0ba486f52e8134563b-55ada51c1614.jpg\"/>\n<div class=\"content-text\" id=\"seoBlock\">\n<h3>Сколько стоит установка автостекла в «Автостекла»</h3>\n<p>При записи на получение услуги по замене стекол на автостекла Bmw 3 Series в Ярославле необходимо заранее уточнить стоимость работы и стекла, воспользовавшись каталогом автостекол на нашем сайте или получив профессиональную консультацию у специалистов колл-центра.</p>\n<p>Стоимость услуги по замене стекла на автостекла Bmw 3 Series в Ярославле может варьироваться и зависеть от производителя, бренда, наличия опций, типа стекла и т. д.</p>\n<p>Квалифицированные специалисты «Автостекла» помогут подобрать подходящее автостекло, расскажут об особенностях его установки и последующей эксплуатации, ответят на все вопросы. Для получения подробной информации звоните по телефону: 8-800-707-37-72 или воспользуйтесь формой обратной связи.</p>\n</div>\n</div>\n</div>\n</div>"
+    }
+  }
+}
