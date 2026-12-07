@@ -60,7 +60,7 @@
 <use xlink:href="#offline-sprite-arrow_down"></use>
 </svg>
 </div>
-<div aria-label="Тип кузова" class="filter-block-typical1-item-children default" hidden="" id="cr-native-options-body" role="listbox"><div class="filter-block-item-children__item" data-native-value="unknown" role="option" tabindex="-1">Не знаю</div></div>
+<div aria-label="Тип кузова" class="filter-block-typical1-item-children default" hidden="" id="cr-native-options-body" role="listbox"><div class="filter-block-item-children__item" data-native-value="unknown" role="option" tabindex="-1">Кузов не указан</div></div>
 </div>
 <a aria-disabled="true" class="a-btn a-btn-black filter-block-typical1-btn disabled" href="#" id="cr-native-button">
                 Подобрать стекло

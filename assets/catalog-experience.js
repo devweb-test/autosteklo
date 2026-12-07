@@ -230,8 +230,8 @@
       if (key === 'brand') return values.glass ? data.brands.map(b => ({value:b.name,label:b.name})) : [];
       if (key === 'model') return values.brand === 'AUDI' ? data.models.map(m => ({value:m.name,label:m.name})) : [];
       if (values.brand !== 'AUDI' || values.model !== 'Q8') return [];
-      if (key === 'year') return [{value:'unknown',label:'Не знаю'},...Array.from({length:9},(_,i) => ({value:String(2026-i),label:String(2026-i)}))];
-      return values.year ? [{value:'unknown',label:'Не знаю'},{value:'5d-ranger-2018',label:'5D RANGER (2018 - )'}] : [];
+      if (key === 'year') return [{value:'unknown',label:'Год не указан'},...Array.from({length:9},(_,i) => ({value:String(2026-i),label:String(2026-i)}))];
+      return values.year ? [{value:'unknown',label:'Кузов не указан'},{value:'5d-ranger-2018',label:'5D RANGER (2018 - )'}] : [];
     }
     function destination() {
       if (!values.glass || !values.brand) return null;
