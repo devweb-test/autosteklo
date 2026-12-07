@@ -51,6 +51,12 @@ for key,page in snapshot['pages'].items():
  for canonical in soup.select('link[rel=canonical]'):canonical['href']=page['source']
  for name,value in [('og:url',page['source']),('og:title',metadata[path]['title']),('og:description',metadata[path]['description'])]:
   for meta in soup.select(f'meta[property="{name}"]'):meta['content']=value
+ if model:
+  # Keep the 27 source anchors as a no-JavaScript fallback; enhance them in place.
+  version='bmw-layouts-20261207'
+  soup.head.append(soup.new_tag('link',rel='stylesheet',href=rel+'assets/bmw-generation-layouts.css?v='+version))
+  script=soup.new_tag('script',src=rel+'assets/bmw-generation-layouts.js?v='+version,attrs={'defer':''})
+  soup.head.append(script)
  target=ROOT/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(str(soup))
 
 # Add local BMW navigation throughout the saved site without changing other links.

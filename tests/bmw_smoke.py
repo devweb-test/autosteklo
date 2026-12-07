@@ -17,8 +17,8 @@ async def run(executable=None):
   assert await p.locator('#cr-directory > a').count()==19
   await p.locator('#cr-directory-search').fill('3 серия');assert await p.locator('#cr-directory > a:visible').count()==1
   await p.locator('#cr-directory > a:visible').click();await p.wait_for_url('**/catalog/bmw/3-series/index.html*')
-  assert await p.locator('#cr-generations > a').count()==27
-  assert await p.locator('#cr-generations > a').first.get_attribute('href')=='https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1983-1991-e30/'
+  assert await p.locator('#cr-generation-layout-content a[data-directory-name]').count()==27
+  assert await p.locator('#cr-generation-layout-content a[data-directory-name]').first.get_attribute('href')=='https://autosteklo.pro/catalog/bmw/3-series/lobovye-stekla/4d-sed-1983-1991-e30/'
   await p.locator('.breadcrumbs a').filter(has_text='BMW').click();await p.wait_for_url('**/catalog/bmw/index.html*')
   await p.locator('#cr-directory-search').fill('');assert await p.locator('#cr-directory > a:visible').count()==19
   # A previous glass-only choice must not change native BMW installation orders.

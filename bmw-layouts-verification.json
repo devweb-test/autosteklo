@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "sourceLinks": 27,
+  "groups": 7,
+  "layouts": [
+    {
+      "view": "groups",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "view": "grid",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "view": "tabs",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "view": "groups",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "view": "grid",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "view": "tabs",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "view": "groups",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "view": "grid",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "view": "tabs",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "view": "groups",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "view": "grid",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "view": "tabs",
+      "width": 320,
+      "overflow": false
+    }
+  ],
+  "searchAcrossAllGroups": true,
+  "savedView": true,
+  "originalProductCardsUnchanged": true,
+  "noJavaScriptFallback": true,
+  "javascriptErrors": []
+}

@@ -1,0 +1,49 @@
+/* Compact BMW body lists inherit the site's typography, colours and controls. */
+.cr-generation-toolbar {display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:20px 0}
+.cr-generation-view-label {font-size:16px;line-height:24px;color:#777;margin-right:4px}
+.cr-generation-toolbar .cr-btn {font-size:16px;line-height:24px;min-height:42px;height:auto;padding:8px 20px}
+#cr-generation-layout {margin:24px 0;color:#333;font-size:16px;line-height:normal}
+#cr-generation-layout .cr-generation-families {display:grid;gap:10px}
+#cr-generation-layout .cr-generation-family {border:1px solid var(--cr-line);border-radius:6px;background:#fff;min-width:0}
+#cr-generation-layout .cr-generation-family-toggle {display:flex;align-items:center;gap:14px;width:100%;min-height:48px;padding:12px 16px;border:0;border-radius:6px;background:#fff;color:#333;text-align:left;font-size:18px;line-height:24px}
+#cr-generation-layout .cr-generation-family-name {font-weight:700}
+#cr-generation-layout .cr-generation-family-years {margin-left:auto;color:#777;white-space:nowrap;font-size:16px;font-weight:400}
+#cr-generation-layout .cr-generation-chevron {width:8px;height:8px;margin:0 4px 4px 2px;border-right:1.5px solid #777;border-bottom:1.5px solid #777;transform:rotate(45deg);flex-shrink:0}
+#cr-generation-layout .cr-generation-family-toggle[aria-expanded=true] {color:var(--cr-red)}
+#cr-generation-layout .cr-generation-family-toggle[aria-expanded=true] .cr-generation-chevron {transform:rotate(225deg);margin-bottom:0}
+#cr-generation-layout .cr-generation-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0 12px 12px}
+#cr-generation-layout .cr-generation-option {display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0;min-height:62px;padding:12px 10px;border:1px solid var(--cr-line);border-radius:6px;color:#333;background:#fff;text-align:center;text-decoration:none;overflow-wrap:anywhere;box-shadow:0 2px 6px #00000006}
+#cr-generation-layout .cr-generation-option:hover {border-color:var(--cr-red);color:var(--cr-red)}
+#cr-generation-layout .cr-generation-option-main {font-size:18px;line-height:22px;font-weight:700}
+#cr-generation-layout .cr-generation-option-meta {color:#666;font-size:15px;line-height:18px;font-weight:400}
+#cr-generation-layout .cr-generation-tabs {display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+#cr-generation-layout .cr-generation-tab {min-height:44px;padding:10px 15px;border:1px solid var(--cr-line);border-radius:6px;color:#333;background:#fff;font-size:18px;line-height:24px;font-weight:700}
+#cr-generation-layout .cr-generation-tab:hover {border-color:var(--cr-red);color:var(--cr-red)}
+#cr-generation-layout .cr-generation-tab[aria-pressed=true] {background:var(--cr-plum);border-color:var(--cr-plum);color:#fff}
+#cr-generation-layout .cr-generation-panel-title {font-size:18px;line-height:24px;font-weight:700;margin-bottom:12px}
+#cr-generation-layout[data-view=grid] .cr-generation-families,
+#cr-generation-layout[data-view=tabs] .cr-generation-families {grid-template-columns:repeat(4,minmax(0,1fr))}
+#cr-generation-layout[data-view=grid] .cr-generation-family,
+#cr-generation-layout[data-view=tabs] .cr-generation-family,
+#cr-generation-layout[data-view=grid] .cr-generation-grid,
+#cr-generation-layout[data-view=tabs] .cr-generation-grid {display:contents}
+#cr-generation-layout #cr-directory-empty {margin-top:16px}
+@media(max-width:1100px) {
+  #cr-generation-layout .cr-generation-grid,
+  #cr-generation-layout[data-view=grid] .cr-generation-families,
+  #cr-generation-layout[data-view=tabs] .cr-generation-families {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:600px) {
+  .cr-generation-toolbar {gap:8px;margin:16px 0}
+  .cr-generation-view-label {width:100%;font-size:14px;line-height:20px}
+  .cr-generation-toolbar .cr-btn {font-size:14px;line-height:20px;padding:10px 14px}
+  #cr-generation-layout .cr-generation-grid,
+  #cr-generation-layout[data-view=grid] .cr-generation-families,
+  #cr-generation-layout[data-view=tabs] .cr-generation-families {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #cr-generation-layout .cr-generation-option {padding:10px 6px;min-height:64px}
+  #cr-generation-layout .cr-generation-option-main {font-size:17px;line-height:21px}
+  #cr-generation-layout .cr-generation-option-meta {font-size:14px;line-height:18px}
+  #cr-generation-layout .cr-generation-family-toggle {gap:8px;padding:12px;font-size:17px;line-height:22px}
+  #cr-generation-layout .cr-generation-family-years {font-size:15px}
+  #cr-generation-layout .cr-generation-tab {font-size:17px;line-height:22px;padding:10px 12px}
+}
