@@ -1,10 +1,16 @@
 /* Fixed product layout using the site's native type, controls and colours. */
 #cr-product-specs [hidden] {display:none!important}
 #cr-product-specs {min-width:0;margin-top:0}
+#cr-product-specs .product-content-info-attrs-header {font-size:21px;line-height:27px}
 #cr-product-specs .product-content-info-attrs-row {display:grid;grid-template-columns:minmax(0,.45fr) minmax(0,.55fr);min-width:0}
 #cr-product-specs .product-content-info-attrs-row__group,
-#cr-product-specs .product-content-info-attrs-row__value {min-width:0;padding-left:18px;padding-right:18px;overflow-wrap:anywhere}
+#cr-product-specs .product-content-info-attrs-row__value {min-width:0;padding-left:18px;padding-right:18px;font-size:16px;line-height:24px;overflow-wrap:anywhere}
 #cr-product-specs :focus-visible {outline:2px solid #5a4c66;outline-offset:3px}
+#main.cr-native-product :is(.a-btn,.cr-btn,input[type=submit]),
+#main.cr-native-product .a-btn :is(.product-card__order__main-btn__description,.product-order__bottom) {font-size:16px}
+/* The saved review styles set this button's font with !important. */
+.cr-native-product .reviews-product__show-more {font-size:16px!important}
+.cr-native-product .product-similar__title {font-size:40px;line-height:48px;overflow-wrap:anywhere}
 .cr-native-product .product-content-info {min-width:0}
 .cr-native-product .product-content-info-prices {min-width:0;margin-top:0}
 .cr-native-product .product-content__img {min-width:0}
