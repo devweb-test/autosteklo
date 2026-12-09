@@ -2,223 +2,86 @@
   "passed": true,
   "sourceAttributesPreserved": 6,
   "sourceReplacementSteps": 9,
-  "benefitsBeforeReplacement": true,
+  "benefitsBeforeSimilarProducts": true,
   "replacementAfterCenters": true,
   "replacementHeadingCentered": true,
   "serviceButtonOpensCorrectOrder": true,
-  "inlineCodesUnderTitle": true,
   "characteristicsLeftOfPrices": true,
-  "leftViewPurchaseModes": true,
-  "savedView": true,
+  "layoutSelectorRemoved": true,
+  "legacyChoicesIgnored": true,
+  "worksWithoutJavaScript": true,
+  "purchaseModesAndDiscountsPreserved": true,
   "layouts": [
     {
       "width": 1920,
-      "view": "rows",
-      "height": 367.7,
-      "originalHeight": 441,
-      "overflow": false
-    },
-    {
-      "width": 1920,
-      "view": "grid",
-      "height": 290.6,
-      "originalHeight": 441,
-      "overflow": false
-    },
-    {
-      "width": 1920,
-      "view": "summary",
-      "height": 296.8,
-      "originalHeight": 441,
-      "overflow": false
-    },
-    {
-      "width": 1920,
-      "view": "inline",
-      "height": 243.8,
-      "originalHeight": 441,
-      "overflow": false
-    },
-    {
-      "width": 1920,
-      "view": "left",
-      "height": 360.0,
-      "originalHeight": 441,
+      "layout": "fixed-left",
+      "left": 622,
+      "right": 1142,
+      "top": 510.96875,
+      "bottom": 766.921875,
+      "height": 255.953125,
+      "priceLeft": 1172,
+      "priceTop": 510.96875,
       "overflow": false
     },
     {
       "width": 1440,
-      "view": "rows",
-      "height": 367.7,
-      "originalHeight": 441,
-      "overflow": false
-    },
-    {
-      "width": 1440,
-      "view": "grid",
-      "height": 290.6,
-      "originalHeight": 441,
-      "overflow": false
-    },
-    {
-      "width": 1440,
-      "view": "summary",
-      "height": 296.8,
-      "originalHeight": 441,
-      "overflow": false
-    },
-    {
-      "width": 1440,
-      "view": "inline",
-      "height": 243.8,
-      "originalHeight": 441,
-      "overflow": false
-    },
-    {
-      "width": 1440,
-      "view": "left",
-      "height": 374.0,
-      "originalHeight": 441,
+      "layout": "fixed-left",
+      "left": 453.5,
+      "right": 863.5,
+      "top": 439.140625,
+      "bottom": 695.09375,
+      "height": 255.953125,
+      "priceLeft": 893.5,
+      "priceTop": 439.140625,
       "overflow": false
     },
     {
       "width": 1280,
-      "view": "rows",
-      "height": 415.7,
-      "originalHeight": 467,
-      "overflow": false
-    },
-    {
-      "width": 1280,
-      "view": "grid",
-      "height": 338.6,
-      "originalHeight": 467,
-      "overflow": false
-    },
-    {
-      "width": 1280,
-      "view": "summary",
-      "height": 344.8,
-      "originalHeight": 467,
-      "overflow": false
-    },
-    {
-      "width": 1280,
-      "view": "inline",
-      "height": 291.8,
-      "originalHeight": 467,
-      "overflow": false
-    },
-    {
-      "width": 1280,
-      "view": "left",
-      "height": 397.3,
-      "originalHeight": 467,
+      "layout": "fixed-left",
+      "left": 406,
+      "right": 766,
+      "top": 435.265625,
+      "bottom": 714.609375,
+      "height": 279.34375,
+      "priceLeft": 796,
+      "priceTop": 435.265625,
       "overflow": false
     },
     {
       "width": 768,
-      "view": "rows",
-      "height": 363.7,
-      "originalHeight": 437,
-      "overflow": false
-    },
-    {
-      "width": 768,
-      "view": "grid",
-      "height": 286.6,
-      "originalHeight": 437,
-      "overflow": false
-    },
-    {
-      "width": 768,
-      "view": "summary",
-      "height": 292.8,
-      "originalHeight": 437,
-      "overflow": false
-    },
-    {
-      "width": 768,
-      "view": "inline",
-      "height": 239.8,
-      "originalHeight": 437,
-      "overflow": false
-    },
-    {
-      "width": 768,
-      "view": "left",
-      "height": 407.3,
-      "originalHeight": 437,
+      "layout": "fixed-left",
+      "left": 15,
+      "right": 348.953125,
+      "top": 699.484375,
+      "bottom": 974.828125,
+      "height": 275.34375,
+      "priceLeft": 368.953125,
+      "priceTop": 699.484375,
       "overflow": false
     },
     {
       "width": 390,
-      "view": "rows",
-      "height": 354,
-      "originalHeight": 361,
-      "overflow": false
-    },
-    {
-      "width": 390,
-      "view": "grid",
-      "height": 288,
-      "originalHeight": 361,
-      "overflow": false
-    },
-    {
-      "width": 390,
-      "view": "summary",
-      "height": 301,
-      "originalHeight": 361,
-      "overflow": false
-    },
-    {
-      "width": 390,
-      "view": "inline",
-      "height": 250,
-      "originalHeight": 361,
-      "overflow": false
-    },
-    {
-      "width": 390,
-      "view": "left",
-      "height": 288,
-      "originalHeight": 361,
+      "layout": "fixed-left",
+      "left": 15,
+      "right": 375,
+      "top": 794.671875,
+      "bottom": 1018.671875,
+      "height": 224,
+      "priceLeft": 15,
+      "priceTop": 1038.671875,
       "overflow": false
     },
     {
       "width": 320,
-      "view": "rows",
-      "height": 373,
-      "originalHeight": 399,
-      "overflow": false
-    },
-    {
-      "width": 320,
-      "view": "grid",
-      "height": 288,
-      "originalHeight": 399,
-      "overflow": false
-    },
-    {
-      "width": 320,
-      "view": "summary",
-      "height": 301,
-      "originalHeight": 399,
-      "overflow": false
-    },
-    {
-      "width": 320,
-      "view": "inline",
-      "height": 250,
-      "originalHeight": 399,
-      "overflow": false
-    },
-    {
-      "width": 320,
-      "view": "left",
-      "height": 288,
-      "originalHeight": 399,
+      "layout": "fixed-left",
+      "left": 15,
+      "right": 305,
+      "top": -160,
+      "bottom": 64,
+      "height": 224,
+      "priceLeft": 15,
+      "priceTop": 84,
       "overflow": false
     }
   ],

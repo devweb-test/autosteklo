@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "texts": [
+    {
+      "title": "Расширенная гарантия",
+      "text": "На стекла производства AGC действует расширенная гарантия 1 год. Гарантия на услугу по замене автостекла до 3 лет."
+    },
+    {
+      "title": "Фиксированная стоимость работ",
+      "text": "Нет скрытых комиссий или накруток — Вы всегда знаете, за что и сколько платите. Держим цены на приемлемом уровне."
+    },
+    {
+      "title": "Установка в день обращения",
+      "text": "Установим или отремонтируем стекло в день обращения. Всегда в наличии стекла на популярные автомобили!"
+    }
+  ],
+  "uniqueThematicIcons": 3,
+  "position": "after product content, before similar products",
+  "builderIdempotent": true,
+  "networkBlocked": true,
+  "javascriptErrors": [],
+  "layouts": [
+    {
+      "width": 1920,
+      "background": "rgb(245, 246, 248)",
+      "radius": "24px",
+      "columns": 3,
+      "height": 130,
+      "items": [
+        {
+          "x": 174,
+          "y": 1016.96875,
+          "right": 678,
+          "bottom": 1098.96875
+        },
+        {
+          "x": 708,
+          "y": 1016.96875,
+          "right": 1212,
+          "bottom": 1098.96875
+        },
+        {
+          "x": 1242,
+          "y": 1016.96875,
+          "right": 1746,
+          "bottom": 1098.96875
+        }
+      ],
+      "overflow": false,
+      "textClipped": false,
+      "font": "\"Source Sans Pro\", sans-serif"
+    },
+    {
+      "width": 1440,
+      "background": "rgb(245, 246, 248)",
+      "radius": "24px",
+      "columns": 3,
+      "height": 154,
+      "items": [
+        {
+          "x": 99,
+          "y": 941.796875,
+          "right": 493,
+          "bottom": 1047.796875
+        },
+        {
+          "x": 523,
+          "y": 941.796875,
+          "right": 917,
+          "bottom": 1047.796875
+        },
+        {
+          "x": 947,
+          "y": 941.796875,
+          "right": 1341,
+          "bottom": 1047.796875
+        }
+      ],
+      "overflow": false,
+      "textClipped": false,
+      "font": "\"Source Sans Pro\", sans-serif"
+    },
+    {
+      "width": 1280,
+      "background": "rgb(245, 246, 248)",
+      "radius": "24px",
+      "columns": 3,
+      "height": 180,
+      "items": [
+        {
+          "x": 94,
+          "y": 864.8125,
+          "right": 438,
+          "bottom": 970.8125
+        },
+        {
+          "x": 468,
+          "y": 864.8125,
+          "right": 812,
+          "bottom": 996.8125
+        },
+        {
+          "x": 842,
+          "y": 864.8125,
+          "right": 1186,
+          "bottom": 970.8125
+        }
+      ],
+      "overflow": false,
+      "textClipped": false,
+      "font": "\"Source Sans Pro\", sans-serif"
+    },
+    {
+      "width": 768,
+      "background": "rgb(245, 246, 248)",
+      "radius": "24px",
+      "columns": 1,
+      "height": 342,
+      "items": [
+        {
+          "x": 39,
+          "y": 1194.28125,
+          "right": 729,
+          "bottom": 1276.28125
+        },
+        {
+          "x": 39,
+          "y": 1300.28125,
+          "right": 729,
+          "bottom": 1382.28125
+        },
+        {
+          "x": 39,
+          "y": 1406.28125,
+          "right": 729,
+          "bottom": 1488.28125
+        }
+      ],
+      "overflow": false,
+      "textClipped": false,
+      "font": "\"Source Sans Pro\", sans-serif"
+    },
+    {
+      "width": 390,
+      "background": "rgb(245, 246, 248)",
+      "radius": "20px",
+      "columns": 1,
+      "height": 398,
+      "items": [
+        {
+          "x": 31,
+          "y": 1460.796875,
+          "right": 359,
+          "bottom": 1556.796875
+        },
+        {
+          "x": 31,
+          "y": 1580.796875,
+          "right": 359,
+          "bottom": 1698.796875
+        },
+        {
+          "x": 31,
+          "y": 1722.796875,
+          "right": 359,
+          "bottom": 1818.796875
+        }
+      ],
+      "overflow": false,
+      "textClipped": false,
+      "font": "\"Source Sans Pro\", sans-serif"
+    },
+    {
+      "width": 320,
+      "background": "rgb(245, 246, 248)",
+      "radius": "20px",
+      "columns": 1,
+      "height": 534,
+      "items": [
+        {
+          "x": 31,
+          "y": 1556.921875,
+          "right": 289,
+          "bottom": 1696.921875
+        },
+        {
+          "x": 31,
+          "y": 1720.921875,
+          "right": 289,
+          "bottom": 1884.921875
+        },
+        {
+          "x": 31,
+          "y": 1908.921875,
+          "right": 289,
+          "bottom": 2050.921875
+        }
+      ],
+      "overflow": false,
+      "textClipped": false,
+      "font": "\"Source Sans Pro\", sans-serif"
+    }
+  ]
+}

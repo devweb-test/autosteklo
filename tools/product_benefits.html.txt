@@ -1,0 +1,33 @@
+<div class="product-similar-side cr-product-benefits" id="cr-product-benefits" role="group" aria-label="Преимущества">
+  <div class="product-similar-side-item cr-product-benefit">
+    <svg class="cr-benefit-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 3 27 7v8c0 7-5 11-11 14C10 26 5 22 5 15V7Z"></path>
+      <path d="m11 16 3.5 3.5L22 12"></path>
+    </svg>
+    <div class="cr-benefit-copy">
+      <p class="product-similar-side__title">Расширенная гарантия</p>
+      <p class="product-similar-side__content">На стекла производства AGC действует расширенная гарантия 1 год. Гарантия на услугу по замене автостекла до 3 лет.</p>
+    </div>
+  </div>
+  <div class="product-similar-side-item cr-product-benefit">
+    <svg class="cr-benefit-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M17 4H5v12l12 12a2 2 0 0 0 3 0l8-8a2 2 0 0 0 0-3Z"></path>
+      <circle cx="10" cy="9" r="1.5"></circle>
+      <path d="m15 17 3 3 5-5"></path>
+    </svg>
+    <div class="cr-benefit-copy">
+      <p class="product-similar-side__title">Фиксированная стоимость работ</p>
+      <p class="product-similar-side__content">Нет скрытых комиссий или накруток — Вы всегда знаете, за что и сколько платите. Держим цены на приемлемом уровне.</p>
+    </div>
+  </div>
+  <div class="product-similar-side-item cr-product-benefit">
+    <svg class="cr-benefit-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="6" width="24" height="23" rx="3"></rect>
+      <path d="M10 3v6M22 3v6M4 13h24m-17 8 3.5 3.5L22 17"></path>
+    </svg>
+    <div class="cr-benefit-copy">
+      <p class="product-similar-side__title">Установка в день обращения</p>
+      <p class="product-similar-side__content">Установим или отремонтируем стекло в день обращения. Всегда в наличии стекла на популярные автомобили!</p>
+    </div>
+  </div>
+</div>
