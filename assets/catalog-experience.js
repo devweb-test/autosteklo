@@ -73,9 +73,15 @@
     return `<span class="cr-price-pair"><s class="cr-price-old" aria-label="Цена до скидки">${money(p.oldPrice)}</s><span class="cr-price-current" aria-label="Цена со скидкой">${money(p.price)}</span></span>`;
   }
   function estimate(p) {
-    return `<dl><div><dt>Стекло</dt><dd>${glassPrice(p)}</dd></div>${mode === 'install' ? `<div><dt>Замена</dt><dd>${money(p.service)}</dd></div>` : ''}<div class="cr-total"><dt>${mode === 'install' ? 'Подытог' : 'Только стекло'}</dt><dd>${money(total(p))}</dd></div></dl>`;
+    const serviceLabel = nativeProduct ? 'Установка' : 'Замена';
+    const totalLabel = nativeProduct ? 'Итого' : mode === 'install' ? 'Подытог' : 'Только стекло';
+    return `<dl><div><dt>Стекло</dt><dd>${glassPrice(p)}</dd></div>${mode === 'install' ? `<div><dt>${serviceLabel}</dt><dd>${money(p.service)}</dd></div>` : ''}<div class="cr-total"><dt>${totalLabel}</dt><dd>${money(total(p))}</dd></div></dl>`;
   }
-  function actionLabel(p) { return p.price === null ? 'Уточнить цену и срок' : mode === 'install' ? 'Заявка на установку' : 'Заявка на стекло'; }
+  function actionLabel(p) {
+    if (p.price === null) return 'Уточнить цену и срок';
+    if (nativeProduct) return mode === 'install' ? 'Заказать с установкой' : 'Заказать без установки';
+    return mode === 'install' ? 'Заявка на установку' : 'Заявка на стекло';
+  }
   function card(p) {
     if (nativeGeneration) return nativeGeneration.card(p,{base,escape,money,link,mode,total:total(p),actionLabel:actionLabel(p),labels,selected:compared.includes(p.id),date:data.date});
     const selected = compared.includes(p.id);
@@ -142,7 +148,7 @@
       bottom.innerHTML = `<div><strong>В сравнении: ${compared.length} из 3</strong><span class="cr-small">${compared.map(id => escape(get(id).brand)).join(' · ')}</span></div><button type="button" class="cr-btn a-btn a-btn-red2" data-open-compare ${compared.length < 2 ? 'disabled' : ''}>Сравнить${compared.length < 2 ? ' · выберите ещё' : ''}</button><button type="button" class="cr-clear-compare" data-clear-compare aria-label="Очистить сравнение">×</button>`;
     } else if (kind === 'product') {
       bottom.hidden = false; bottom.classList.add('cr-product-bar');
-      bottom.innerHTML = `<div><span class="cr-small">${mode === 'install' ? 'Стекло + замена' : 'Только стекло'}</span><strong>${money(total(current))}</strong></div><button type="button" class="cr-btn a-btn a-btn-red2" data-order="92644">${mode === 'install' ? 'Заявка на установку' : 'Заявка на стекло'}</button>`;
+      bottom.innerHTML = `<div><span class="cr-small">${mode === 'install' ? 'Стекло + установка' : 'Только стекло'}</span><strong>${money(total(current))}</strong></div><button type="button" class="cr-btn a-btn a-btn-red2" data-order="92644">${actionLabel(current)}</button>`;
     } else bottom.hidden = true;
     document.body.classList.toggle('cr-has-bottom',!bottom.hidden);
   }
