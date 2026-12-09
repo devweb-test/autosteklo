@@ -38,8 +38,11 @@ async def run(executable=None):
   assert actual==expected
   assert await page.locator('.cr-spec-toolbar,[data-spec-view-button],.cr-spec-code-toggle,#cr-product-inline-codes').count()==0
   assert await specs.evaluate('(e)=>e.previousElementSibling.classList.contains("product-content-info-prices")')
-  assert await specs.locator('.cr-spec-vehicle a').first.get_attribute('href')=='../../catalog/audi/index.html'
-  assert await specs.locator('.cr-spec-vehicle a').nth(1).get_attribute('href')=='../../catalog/audi/q8/index.html'
+  assert await specs.locator('.cr-spec-vehicle,.cr-spec-body').count()==0
+  assert await specs.locator('.product-content-info-attrs-row:visible').count()==6
+  assert await specs.locator('[data-spec-key=brand] a').get_attribute('href')=='../../catalog/audi/index.html'
+  assert await specs.locator('[data-spec-key=model] a').get_attribute('href')=='../../catalog/audi/q8/index.html'
+  assert await specs.locator('.product-content-info-attrs-row__group').first.evaluate('(e)=>getComputedStyle(e).borderRightWidth')=='1px'
   assert await page.locator('#cr-product-benefits .product-similar-side-item').count()==3
   assert await page.locator('#cr-product-benefits .cr-benefit-icon').count()==3
   assert await page.evaluate('document.querySelector(".product-content").nextElementSibling.id==="cr-product-benefits"')
@@ -93,7 +96,7 @@ async def run(executable=None):
   await nojs.close()
   assert not errors,errors
   await browser.close()
- result={'passed':True,'sourceAttributesPreserved':len(expected),'sourceReplacementSteps':9,'benefitsBeforeSimilarProducts':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'characteristicsRightOfPrices':True,'equalHeightOnDesktopAndTablet':True,'layoutSelectorRemoved':True,'legacyChoicesIgnored':True,'worksWithoutJavaScript':True,'purchaseModesAndDiscountsPreserved':True,'layouts':rows,'javascriptErrors':errors}
+ result={'passed':True,'sourceAttributesPreserved':len(expected),'nativeAttributeRowsRestored':True,'sourceReplacementSteps':9,'benefitsBeforeSimilarProducts':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'characteristicsRightOfPrices':True,'equalHeightOnDesktopAndTablet':True,'layoutSelectorRemoved':True,'legacyChoicesIgnored':True,'worksWithoutJavaScript':True,'purchaseModesAndDiscountsPreserved':True,'layouts':rows,'javascriptErrors':errors}
  print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':

@@ -1,6 +1,7 @@
 {
   "passed": true,
   "sourceAttributesPreserved": 6,
+  "nativeAttributeRowsRestored": true,
   "sourceReplacementSteps": 9,
   "benefitsBeforeSimilarProducts": true,
   "replacementAfterCenters": true,
@@ -19,12 +20,12 @@
       "left": 1250,
       "right": 1770,
       "top": 496.96875,
-      "bottom": 938.96875,
-      "height": 442,
+      "bottom": 963.96875,
+      "height": 467,
       "priceLeft": 622,
       "priceRight": 1220,
       "priceTop": 496.96875,
-      "priceBottom": 938.96875,
+      "priceBottom": 963.96875,
       "overflow": false
     },
     {
@@ -33,12 +34,12 @@
       "left": 955,
       "right": 1365,
       "top": 461.140625,
-      "bottom": 899.796875,
-      "height": 438.65625,
+      "bottom": 972.140625,
+      "height": 511,
       "priceLeft": 453.5,
       "priceRight": 925,
       "priceTop": 461.140625,
-      "priceBottom": 899.796875,
+      "priceBottom": 972.140625,
       "overflow": false
     },
     {
@@ -47,12 +48,12 @@
       "left": 850,
       "right": 1210,
       "top": 457.265625,
-      "bottom": 862.8125,
-      "height": 405.546875,
+      "bottom": 994.265625,
+      "height": 537,
       "priceLeft": 406,
       "priceRight": 820,
       "priceTop": 457.265625,
-      "priceBottom": 862.8125,
+      "priceBottom": 994.265625,
       "overflow": false
     },
     {
@@ -61,12 +62,12 @@
       "left": 419.03125,
       "right": 752.984375,
       "top": 787.484375,
-      "bottom": 1266.21875,
-      "height": 478.734375,
+      "bottom": 1346.484375,
+      "height": 559,
       "priceLeft": 15,
       "priceRight": 399.03125,
       "priceTop": 787.484375,
-      "priceBottom": 1266.21875,
+      "priceBottom": 1346.484375,
       "overflow": false
     },
     {
@@ -74,13 +75,13 @@
       "layout": "fixed-right",
       "left": 15,
       "right": 375,
-      "top": 1227.984375,
-      "bottom": 1451.984375,
-      "height": 224,
+      "top": 1227.953125,
+      "bottom": 1588.953125,
+      "height": 361,
       "priceLeft": 15,
       "priceRight": 375,
       "priceTop": 794.671875,
-      "priceBottom": 1207.984375,
+      "priceBottom": 1207.953125,
       "overflow": false
     },
     {
@@ -88,13 +89,13 @@
       "layout": "fixed-right",
       "left": 15,
       "right": 305,
-      "top": 576.21875,
-      "bottom": 800.21875,
-      "height": 224,
+      "top": 575.953125,
+      "bottom": 986.953125,
+      "height": 411,
       "priceLeft": 15,
       "priceRight": 305,
-      "priceTop": 96.328125,
-      "priceBottom": 556.21875,
+      "priceTop": 96.0625,
+      "priceBottom": 555.953125,
       "overflow": false
     }
   ],
@@ -102,7 +103,6 @@
   "nativeReplacementStylesChecked": true,
   "source": "https://autosteklo.pro/zamena-avtostekol/",
   "snapshotDate": "09.12.2026",
-  "builderIdempotent": true,
   "h1DesktopFontSize": "40px",
   "headingChecks": [
     {
@@ -139,6 +139,44 @@
       "width": 320,
       "fontSize": "24px",
       "lineHeight": "28px",
+      "overflow": false
+    }
+  ],
+  "builderIdempotent": true,
+  "nativeAttributeStylesMatchLiveSource": true,
+  "nativeAttributeValuesMatchLiveSource": true,
+  "attributeStyleChecks": [
+    {
+      "width": 1440,
+      "headingFontSize": "24px",
+      "headingPadding": "23px 31px",
+      "labelFontSize": "18px",
+      "labelColor": "rgb(105, 105, 105)",
+      "valueColor": "rgb(105, 105, 105)",
+      "divider": "1px",
+      "visibleRows": 6,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "headingFontSize": "22px",
+      "headingPadding": "23px 31px",
+      "labelFontSize": "18px",
+      "labelColor": "rgb(105, 105, 105)",
+      "valueColor": "rgb(105, 105, 105)",
+      "divider": "1px",
+      "visibleRows": 6,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "headingFontSize": "18px",
+      "headingPadding": "23px 31px",
+      "labelFontSize": "13px",
+      "labelColor": "rgb(105, 105, 105)",
+      "valueColor": "rgb(105, 105, 105)",
+      "divider": "1px",
+      "visibleRows": 6,
       "overflow": false
     }
   ]

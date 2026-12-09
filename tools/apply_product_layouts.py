@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-details-right-h1-40-20261209'
+VERSION='product-native-attrs-right-20261209'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')
@@ -13,24 +13,13 @@ def enhance_product(soup,rel):
  soup.select_one('.cr-native-product')['data-spec-layout']='right'
  rows=attrs.select('.product-content-info-attrs-row')
  for node in attrs.select('.cr-spec-toolbar,.cr-spec-code-toggle,.cr-spec-vehicle'):node.decompose()
- vehicle=soup.new_tag('div',attrs={'class':'cr-spec-vehicle'})
- for index,row in enumerate(rows[:3]):
-  value=row.select_one('.product-content-info-attrs-row__value')
-  label=soup.new_tag('span')
-  for child in list(BeautifulSoup(value.decode_contents(),'html.parser').contents):label.append(child)
-  if index==2:label.append(' г.')
-  label['aria-label']=row.select_one('.product-content-info-attrs-row__group').get_text(' ',strip=True)+': '+value.get_text(' ',strip=True)
-  vehicle.append(label)
- body=soup.new_tag('div',id='cr-product-specs-body',attrs={'class':'cr-spec-body'})
  for key,row in zip(['brand','model','year','eurocode','oem','equipment'],rows):
   row['data-spec-key']=key;row['id']='cr-spec-row-'+key
-  if key in ['brand','model','year']:row['hidden']=''
-  else:row.attrs.pop('hidden',None)
-  body.append(row.extract())
+  row.attrs.pop('hidden',None)
+  row.extract()
  old_body=attrs.select_one('.cr-spec-body')
  if old_body:old_body.decompose()
- attrs.select_one('.product-content-info-attrs-header').insert_after(vehicle)
- attrs.append(body)
+ for row in rows:attrs.append(row)
  product.select_one('.product-content-info-prices').insert_after(attrs.extract())
  old_codes=product.select_one('#cr-product-inline-codes')
  if old_codes:old_codes.decompose()

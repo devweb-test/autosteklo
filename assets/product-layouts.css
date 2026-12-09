@@ -1,16 +1,9 @@
 /* Fixed product layout using the site's native type, controls and colours. */
 #cr-product-specs [hidden] {display:none!important}
 #cr-product-specs {min-width:0;margin-top:0}
-#cr-product-specs .product-content-info-attrs-header {padding:12px 18px}
-#cr-product-specs .cr-spec-body {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid #e2e2e2;border-top:0;border-radius:0 0 8px 8px;overflow:hidden}
-#cr-product-specs .product-content-info-attrs-row {display:flex;flex-direction:column;gap:2px;min-width:0;padding:8px 14px;border:0;border-bottom:1px solid #eee;border-radius:0}
-#cr-product-specs .product-content-info-attrs-row:last-child {border-bottom:0}
+#cr-product-specs .product-content-info-attrs-row {display:grid;grid-template-columns:minmax(0,.45fr) minmax(0,.55fr);min-width:0}
 #cr-product-specs .product-content-info-attrs-row__group,
-#cr-product-specs .product-content-info-attrs-row__value {min-width:0;padding:0;border:0;line-height:1.3;overflow-wrap:anywhere}
-#cr-product-specs .product-content-info-attrs-row__value {color:#333}
-#cr-product-specs [data-spec-key=equipment] {grid-column:1/-1}
-#cr-product-specs .cr-spec-vehicle {display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center;padding:10px 14px;border:1px solid #e2e2e2;border-top:0;font-size:18px;line-height:24px;color:#333;font-weight:700}
-#cr-product-specs .cr-spec-vehicle a {color:#5a4c66;text-decoration:underline}
+#cr-product-specs .product-content-info-attrs-row__value {min-width:0;padding-left:18px;padding-right:18px;overflow-wrap:anywhere}
 #cr-product-specs :focus-visible {outline:2px solid #5a4c66;outline-offset:3px}
 .cr-native-product .product-content-info {min-width:0}
 .cr-native-product .product-content-info-prices {min-width:0;margin-top:0}
@@ -31,9 +24,8 @@
  .cr-native-product .product-content__img {grid-area:image;width:100%;height:auto;max-height:440px;object-fit:contain}
  .cr-native-product .product-content-info-top {grid-area:top;min-width:0}
  .cr-native-product #cr-product-specs {grid-area:specs;align-self:stretch;display:flex;flex-direction:column}
- .cr-native-product #cr-product-specs .product-content-info-attrs-header,
- .cr-native-product #cr-product-specs .cr-spec-vehicle {flex-shrink:0}
- .cr-native-product #cr-product-specs .cr-spec-body {flex:1;align-content:start}
+ .cr-native-product #cr-product-specs .product-content-info-attrs-header {flex-shrink:0}
+ .cr-native-product #cr-product-specs .product-content-info-attrs-row:last-child {flex:1}
  .cr-native-product .product-content-info-prices {grid-area:prices;align-self:stretch;padding:18px 22px}
 }
 @media(min-width:768px) and (max-width:1170px) {
@@ -47,12 +39,7 @@
  .cr-native-product .cr-product-benefits {grid-template-columns:1fr;gap:24px}
 }
 @media(max-width:767px) {
- #cr-product-specs .product-content-info-attrs-header {padding:12px 14px}
  #cr-product-specs {margin-top:20px}
- #cr-product-specs .product-content-info-attrs-row {padding:8px 10px}
- #cr-product-specs .product-content-info-attrs-row__group,
- #cr-product-specs .product-content-info-attrs-row__value {line-height:19px}
- #cr-product-specs .cr-spec-vehicle {font-size:16px;line-height:22px}
  .cr-native-product .product-content-info-top {margin-bottom:20px}
  .cr-native-product .product-content-info-prices {margin-top:0}
  .cr-native-product .cr-product-benefits {margin:30px 0;padding:20px 16px;border-radius:20px}
