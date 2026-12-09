@@ -34,7 +34,7 @@ async def run(executable):
    assert await page.locator('#cr-order-form a[href^="tel:"]').count()==0
    labels=await page.locator('#cr-order-summary dt').all_text_contents()
    if await page.locator('.cr-native-price').count():
-    assert labels==(['Стекло','Установка','Итого'] if purchase=='install' else ['Стекло','Итого'])
+    assert labels==(['Стоимость стекла','Установка','Итого'] if purchase=='install' else ['Стоимость стекла','Итого'])
    else:
     assert labels==(['Стекло','Замена','Подытог'] if purchase=='install' else ['Стекло','Только стекло'])
    discounted=expected['price'] is not None and expected.get('oldPrice') is not None and expected['oldPrice']>expected['price']

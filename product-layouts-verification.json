@@ -6,7 +6,8 @@
   "benefitsBeforeSimilarProducts": true,
   "replacementAfterCenters": true,
   "replacementHeadingCentered": true,
-  "serviceButtonOpensCorrectOrder": true,
+  "serviceButtonOpensNativeRegistration": true,
+  "serviceConsentAssociatedWithForm": true,
   "characteristicsRightOfPrices": true,
   "equalHeightOnDesktopAndTablet": true,
   "layoutSelectorRemoved": true,
@@ -75,13 +76,13 @@
       "layout": "fixed-right",
       "left": 15,
       "right": 375,
-      "top": 1228.921875,
-      "bottom": 1675.921875,
+      "top": 1229.515625,
+      "bottom": 1676.515625,
       "height": 447,
       "priceLeft": 15,
       "priceRight": 375,
-      "priceTop": 794.203125,
-      "priceBottom": 1208.921875,
+      "priceTop": 794.671875,
+      "priceBottom": 1209.515625,
       "overflow": false
     },
     {
@@ -89,13 +90,13 @@
       "layout": "fixed-right",
       "left": 15,
       "right": 305,
-      "top": 575.890625,
-      "bottom": 1094.890625,
+      "top": 893.890625,
+      "bottom": 1412.890625,
       "height": 519,
       "priceLeft": 15,
       "priceRight": 305,
-      "priceTop": 96,
-      "priceBottom": 555.890625,
+      "priceTop": 414,
+      "priceBottom": 873.890625,
       "overflow": false
     }
   ],
@@ -143,156 +144,38 @@
     }
   ],
   "builderIdempotent": true,
-  "typographyChecks": [
-    {
-      "width": 1920,
-      "similarHeading": "40px",
-      "attributesHeading": "21px",
-      "parameterSizes": [
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px"
-      ],
-      "buttonCount": 19,
-      "buttonSizes": [
-        "16px"
-      ],
-      "buttonOverflow": [],
-      "pageOverflow": false
-    },
+  "nativeServiceFormMatchesLiveSource": true,
+  "serviceChecks": [
     {
       "width": 1440,
-      "similarHeading": "40px",
-      "attributesHeading": "21px",
-      "parameterSizes": [
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px"
-      ],
-      "buttonCount": 19,
-      "buttonSizes": [
-        "16px"
-      ],
-      "buttonOverflow": [],
-      "pageOverflow": false
-    },
-    {
-      "width": 1280,
-      "similarHeading": "40px",
-      "attributesHeading": "21px",
-      "parameterSizes": [
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px"
-      ],
-      "buttonCount": 19,
-      "buttonSizes": [
-        "16px"
-      ],
-      "buttonOverflow": [],
-      "pageOverflow": false
-    },
-    {
-      "width": 768,
-      "similarHeading": "40px",
-      "attributesHeading": "21px",
-      "parameterSizes": [
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px"
-      ],
-      "buttonCount": 19,
-      "buttonSizes": [
-        "16px"
-      ],
-      "buttonOverflow": [],
-      "pageOverflow": false
+      "nativeForm": "passed",
+      "priceLabel": "Стоимость стекла",
+      "consentValidated": true,
+      "localSubmission": "passed",
+      "mobileBarHiddenDuringModal": true,
+      "button": {
+        "font": "20px",
+        "height": 68,
+        "line": "30px"
+      },
+      "posts": []
     },
     {
       "width": 390,
-      "similarHeading": "40px",
-      "attributesHeading": "21px",
-      "parameterSizes": [
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px"
-      ],
-      "buttonCount": 19,
-      "buttonSizes": [
-        "16px"
-      ],
-      "buttonOverflow": [],
-      "pageOverflow": false
-    },
-    {
-      "width": 320,
-      "similarHeading": "40px",
-      "attributesHeading": "21px",
-      "parameterSizes": [
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px",
-        "16px"
-      ],
-      "buttonCount": 19,
-      "buttonSizes": [
-        "16px"
-      ],
-      "buttonOverflow": [],
-      "pageOverflow": false
+      "nativeForm": "passed",
+      "priceLabel": "Стоимость стекла",
+      "consentValidated": true,
+      "localSubmission": "passed",
+      "mobileBarHiddenDuringModal": true,
+      "button": {
+        "font": "13px",
+        "height": 42,
+        "line": "19px"
+      },
+      "posts": []
     }
-  ]
+  ],
+  "priceLabel": "Стоимость стекла",
+  "catalogRegressionPassed": true,
+  "catalogResponsiveChecks": 20
 }

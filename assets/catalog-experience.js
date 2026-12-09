@@ -73,9 +73,10 @@
     return `<span class="cr-price-pair"><s class="cr-price-old" aria-label="Цена до скидки">${money(p.oldPrice)}</s><span class="cr-price-current" aria-label="Цена со скидкой">${money(p.price)}</span></span>`;
   }
   function estimate(p) {
+    const glassLabel = nativeProduct ? 'Стоимость стекла' : 'Стекло';
     const serviceLabel = nativeProduct ? 'Установка' : 'Замена';
     const totalLabel = nativeProduct ? 'Итого' : mode === 'install' ? 'Подытог' : 'Только стекло';
-    return `<dl><div><dt>Стекло</dt><dd>${glassPrice(p)}</dd></div>${mode === 'install' ? `<div><dt>${serviceLabel}</dt><dd>${money(p.service)}</dd></div>` : ''}<div class="cr-total"><dt>${totalLabel}</dt><dd>${money(total(p))}</dd></div></dl>`;
+    return `<dl><div><dt>${glassLabel}</dt><dd>${glassPrice(p)}</dd></div>${mode === 'install' ? `<div><dt>${serviceLabel}</dt><dd>${money(p.service)}</dd></div>` : ''}<div class="cr-total"><dt>${totalLabel}</dt><dd>${money(total(p))}</dd></div></dl>`;
   }
   function actionLabel(p) {
     if (p.price === null) return 'Уточнить цену и срок';

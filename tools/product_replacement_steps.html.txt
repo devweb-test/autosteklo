@@ -95,7 +95,7 @@
 </div>
 <div class="typical2-steps-item__description"><p>При установке автостекла AGC вы получаете расширенную гарантию с возможностью бесплатной замены в течение 12 месяцев. Бесплатная переустановка возможна в случае, когда причиной замены стала некачественно предоставленная услуга.</p></div>
 </div>
-<button class="typical2-steps__btn a-btn a-btn-red2" data-product-service-order="92644" type="button">
+<button class="typical2-steps__btn a-btn a-btn-red2" data-modal="serviceRegistrationModalMini" type="button">
                                 Записаться на сервис
                             </button>
 </div>

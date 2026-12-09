@@ -77,11 +77,19 @@ async def run(executable=None):
    check_geometry(320,await geometry(page))
    assert await page.locator('.cr-spec-toolbar,[data-spec-view-button],#cr-product-inline-codes').count()==0
   await page.locator('[data-mode=glass]').first.click()
-  await page.locator('[data-product-service-order]').click()
-  assert await page.locator('#cr-order-dialog').is_visible()
-  assert await page.locator('#cr-order-title').inner_text()=='Заказать стекло с установкой'
-  assert ''.join(c for c in await page.locator('#cr-order-summary .cr-total dd').inner_text() if c.isdigit())=='50650'
+  await page.locator('#cr-product-replacement .typical2-steps__btn').click()
+  service=page.locator('#serviceRegistrationModalMini')
+  assert await service.is_visible()
+  assert await service.locator('.modal-typical__header').inner_text()=='Запись на сервис'
+  assert await service.locator('.modal-typical__description').inner_text()=='Оставьте заявку, мы перезвоним и согласуем время визита'
+  assert await service.locator('form input:not([type=hidden])').count()==2
+  assert await service.locator('input[name=name]').get_attribute('placeholder')=='Как к вам обращаться?'
+  assert await service.locator('input[name=phone]').get_attribute('placeholder')=='+7 (___) ___-__-__'
+  assert await service.locator('.agree-checkbox').get_attribute('form')=='product-service-registration-form'
+  assert await service.locator('label').get_attribute('for')=='personal-data-service-mini'
+  assert await page.locator('#cr-order-dialog').is_hidden()
   await page.keyboard.press('Escape')
+  assert await service.is_hidden()
   for image in await page.locator('#cr-product-replacement img').all():
    await image.scroll_into_view_if_needed();await image.evaluate('(e)=>e.decode()')
   assert not await page.locator('#cr-product-replacement img').evaluate_all('(xs)=>xs.some(x=>!x.naturalWidth)')
@@ -96,7 +104,7 @@ async def run(executable=None):
   await nojs.close()
   assert not errors,errors
   await browser.close()
- result={'passed':True,'sourceAttributesPreserved':len(expected),'nativeAttributeRowsRestored':True,'sourceReplacementSteps':9,'benefitsBeforeSimilarProducts':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'characteristicsRightOfPrices':True,'equalHeightOnDesktopAndTablet':True,'layoutSelectorRemoved':True,'legacyChoicesIgnored':True,'worksWithoutJavaScript':True,'purchaseModesAndDiscountsPreserved':True,'layouts':rows,'javascriptErrors':errors}
+ result={'passed':True,'sourceAttributesPreserved':len(expected),'nativeAttributeRowsRestored':True,'sourceReplacementSteps':9,'benefitsBeforeSimilarProducts':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensNativeRegistration':True,'serviceConsentAssociatedWithForm':True,'characteristicsRightOfPrices':True,'equalHeightOnDesktopAndTablet':True,'layoutSelectorRemoved':True,'legacyChoicesIgnored':True,'worksWithoutJavaScript':True,'purchaseModesAndDiscountsPreserved':True,'layouts':rows,'javascriptErrors':errors}
  print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':

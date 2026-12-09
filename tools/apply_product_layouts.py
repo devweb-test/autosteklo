@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-typography-20261209'
+VERSION='product-native-service-form-20261209'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')
@@ -34,13 +34,19 @@ def enhance_product(soup,rel):
  wrapper.append(steps)
  centers=soup.select_one('.cr-native-product .departments').find_parent('div',class_='base-wrapper')
  centers.insert_after(wrapper)
+ # Use the original short service form. Associate its separate consent with the form.
+ modal=soup.select_one('#serviceRegistrationModalMini')
+ form=modal.select_one('form');form['id']='product-service-registration-form'
+ form['action']='#';form['data-offline-form']='true'
+ consent=modal.select_one('.agree-checkbox');old_id=consent.get('id')
+ consent['id']='personal-data-service-mini';consent['name']='consent';consent['form']=form['id']
+ label=modal.find('label',attrs={'for':old_id});label['for']=consent['id']
 
 def attach_resources(soup,rel):
  for node in soup.select('[data-product-layouts-resource]'):node.decompose()
  native=soup.new_tag('link',rel='stylesheet',href=rel+'assets/product-replacement-native.css?v='+VERSION,attrs={'data-product-layouts-resource':'true','data-cro-resource':'true'})
  css=soup.new_tag('link',rel='stylesheet',href=rel+'assets/product-layouts.css?v='+VERSION,attrs={'data-product-layouts-resource':'true','data-cro-resource':'true'})
- js=soup.new_tag('script',src=rel+'assets/product-layouts.js?v='+VERSION,attrs={'defer':'','data-product-layouts-resource':'true','data-cro-resource':'true'})
- soup.head.append(native);soup.head.append(css);soup.head.append(js)
+ soup.head.append(native);soup.head.append(css)
 
 if __name__=='__main__':
  target=ROOT/PRODUCT;soup=BeautifulSoup(target.read_text(),'html.parser')
