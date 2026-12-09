@@ -1,0 +1,52 @@
+/* Keep native typography and colours; reduce spacing and repeated labels. */
+#cr-product-specs [hidden] {display:none!important}
+#cr-product-specs .product-content-info-attrs-header {padding:12px 18px}
+#cr-product-specs .cr-spec-toolbar {display:flex;flex-wrap:wrap;gap:8px;padding:8px 14px;border:1px solid #e2e2e2;border-top:0}
+#cr-product-specs .cr-spec-toolbar .a-btn {min-height:40px;height:auto;padding:6px 14px;font-size:14px;line-height:20px;font-weight:700;cursor:pointer}
+#cr-product-specs .cr-spec-body {border:1px solid #e2e2e2;border-top:0;border-radius:0 0 8px 8px;overflow:hidden}
+#cr-product-specs .product-content-info-attrs-row {display:grid;grid-template-columns:minmax(100px,.8fr) minmax(0,1.3fr);border:0;border-bottom:1px solid #eee;border-radius:0;min-width:0}
+#cr-product-specs .product-content-info-attrs-row:last-child {border-bottom:0;border-radius:0}
+#cr-product-specs .product-content-info-attrs-row__group,
+#cr-product-specs .product-content-info-attrs-row__value {min-width:0;padding:7px 14px;border:0;line-height:1.3;overflow-wrap:anywhere}
+#cr-product-specs .product-content-info-attrs-row__value {color:#333}
+#cr-product-specs[data-spec-view=grid] .cr-spec-body {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#cr-product-specs[data-spec-view=grid] .product-content-info-attrs-row {display:flex;flex-direction:column;padding:8px 14px;gap:2px}
+#cr-product-specs[data-spec-view=grid] .product-content-info-attrs-row__group,
+#cr-product-specs[data-spec-view=grid] .product-content-info-attrs-row__value {padding:0}
+#cr-product-specs[data-spec-view=grid] [data-spec-key=brand],
+#cr-product-specs[data-spec-view=grid] [data-spec-key=model],
+#cr-product-specs[data-spec-view=grid] [data-spec-key=year] {display:none}
+#cr-product-specs[data-spec-view=grid] [data-spec-key=equipment] {grid-column:1/-1}
+#cr-product-specs .cr-spec-vehicle {display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center;padding:10px 14px;border:1px solid #e2e2e2;border-top:0;font-size:18px;line-height:24px;color:#333;font-weight:700}
+#cr-product-specs .cr-spec-vehicle a {color:#5a4c66;text-decoration:underline}
+#cr-product-specs[data-spec-view=summary] .cr-spec-body {display:flex;flex-direction:column}
+#cr-product-specs[data-spec-view=summary] [data-spec-key=brand],
+#cr-product-specs[data-spec-view=summary] [data-spec-key=model],
+#cr-product-specs[data-spec-view=summary] [data-spec-key=year] {display:none}
+#cr-product-specs[data-spec-view=summary] [data-spec-key=equipment] {grid-template-columns:1fr;order:0;padding:8px 0}
+#cr-product-specs[data-spec-view=summary] [data-spec-key=equipment] .product-content-info-attrs-row__group {padding-bottom:0}
+#cr-product-specs[data-spec-view=summary] [data-spec-key=eurocode],
+#cr-product-specs[data-spec-view=summary] [data-spec-key=oem] {order:2}
+#cr-product-specs .cr-spec-code-toggle {order:1;align-self:flex-start;border:0;border-bottom:1px dashed #5a4c66;padding:6px 0;margin:6px 14px 12px;background:#fff;color:#5a4c66;font-family:inherit;font-size:16px;line-height:22px;cursor:pointer}
+#cr-product-specs :focus-visible {outline:2px solid #5a4c66;outline-offset:3px}
+.cr-native-product .cr-product-benefits {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;width:100%;min-width:0;margin:40px 0}
+.cr-native-product .cr-product-benefits .product-similar-side-item {width:100%;min-width:0;margin:0}
+.cr-native-product .cr-product-benefits .product-similar-side__icon {flex-shrink:0}
+.cr-native-product .cr-product-replacement {width:100%;max-width:none;padding:0;margin:40px 0}
+.cr-native-product .cr-product-replacement>.base__title {width:100%;text-align:left}
+.cr-native-product .cr-product-replacement .typical2-steps-item__img {height:auto}
+@media(max-width:1170px) {
+ .cr-native-product .cr-product-benefits {grid-template-columns:1fr;gap:20px}
+ .cr-native-product .product-similar-items {margin-top:0}
+}
+@media(max-width:767px) {
+ #cr-product-specs .product-content-info-attrs-header {padding:12px 14px}
+ #cr-product-specs .cr-spec-toolbar {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px}
+ #cr-product-specs .cr-spec-toolbar .a-btn {min-width:0;min-height:44px;padding:6px;font-size:13px;line-height:18px;white-space:normal}
+ #cr-product-specs .product-content-info-attrs-row__group,
+ #cr-product-specs .product-content-info-attrs-row__value {padding:7px 10px;line-height:19px}
+ #cr-product-specs[data-spec-view=grid] .product-content-info-attrs-row {padding:8px 10px}
+ #cr-product-specs .cr-spec-vehicle {font-size:16px;line-height:22px}
+ #cr-product-specs .cr-spec-code-toggle {font-size:14px;line-height:20px}
+ .cr-native-product .cr-product-benefits,.cr-native-product .cr-product-replacement {margin:30px 0}
+}

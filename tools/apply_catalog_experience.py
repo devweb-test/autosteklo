@@ -198,6 +198,9 @@ for path,kind in ROUTES.items():
         price_root.append(fragment.select_one('.cr-buy'))
         for element in fragment.select('dialog,#cr-bottom,#cr-toast'):price_root.append(element)
         native.select_one('.product-content-info-prices').append(price_root)
+        layout_tools=__import__('runpy').run_path(str(ROOT/'tools/apply_product_layouts.py'))
+        layout_tools['enhance_product'](native,rel)
+        layout_tools['attach_resources'](soup,rel)
         soup.select_one('#main').replace_with(native.select_one('#main'))
     elif kind in ['catalog','brand','model','generation']:
         outer=soup.new_tag('main',id='main',attrs={'class':'main catalog-main'})

@@ -1,0 +1,52 @@
+/* Original replacement-step rules from autosteklo.pro/static/css/service-blocks.css, 09.12.2026. */
+.typical2-steps{display:-ms-flexbox;display:flex;-ms-flex-direction:column;flex-direction:column;-ms-flex-align:center;align-items:center}
+.typical2-steps__btn{margin-top:25px;font-size:20px;line-height:30px;font-weight:700;height:68px}
+@media (max-width:1170px){
+.typical2-steps__btn{height:52px;font-size:16px;line-height:25px}
+}
+@media (max-width:1170px) and (max-width:979px){
+.typical2-steps__btn{font-size:13px;line-height:19px;height:42px}
+}
+.typical2-steps-items{margin:25px -15px -15px;display:-ms-flexbox;display:flex;padding:0 15px;-ms-flex-flow:row wrap;flex-flow:row wrap}
+@media (max-width:767px){
+.typical2-steps-items{margin:20px -10px -10px}
+}
+.typical2-steps-item{position:relative;margin:15px;background:#FFFFFF;display:-ms-flexbox;display:flex;-ms-flex-direction:column;flex-direction:column;-ms-flex-pack:justify;justify-content:space-between;border:2px solid #E2E2E2;border-radius:7.5px;padding:30px 32px;width:calc(100% / 3 - 30px)}
+@media (max-width:1170px){
+.typical2-steps-item{width:calc(100% / 2 - 30px)}
+}
+@media (max-width:1170px) and (max-width:979px){
+.typical2-steps-item{padding:15px}
+}
+@media (max-width:1170px) and (max-width:767px){
+.typical2-steps-item{margin:10px;width:100%}
+}
+.typical2-steps-item__header{margin-top:24px;display:-ms-flexbox;display:flex;-ms-flex-align:center;align-items:center}
+@media (max-width:979px){
+.typical2-steps-item__header{margin-top:15px}
+}
+.typical2-steps-item__step{font-size:24px;line-height:30px;font-weight:700;color:#5A4C66;width:50px;height:50px;min-width:50px;display:-ms-flexbox;display:flex;-ms-flex-pack:center;justify-content:center;-ms-flex-align:center;align-items:center;border:1px solid #E2E2E2;border-radius:7px;margin-right:29px}
+@media (max-width:1170px){
+.typical2-steps-item__step{margin-right:25px;font-size:20px;line-height:26px;width:40px;height:40px;min-width:40px}
+}
+@media (max-width:1170px) and (max-width:767px){
+.typical2-steps-item__step{width:35px;height:35px;min-width:35px;margin-right:20px;font-size:18px;line-height:25px}
+}
+.typical2-steps-item__img{border-radius:7.5px;width:100%;max-height:260px;object-fit:cover}
+.typical2-steps-item__title{font-weight:bold;font-size:calc(16px + (100vw - 320px) * .005);line-height:calc(20px + (100vw - 320px) * .00625);color:#333333}
+.typical2-steps-item__description{margin-top:20px}
+@media (max-width:979px){
+.typical2-steps-item__description{margin-top:15px}
+}
+.typical2-steps-item__description p{font-size:calc(16px + (100vw - 320px) * .00125);line-height:calc(20px + (100vw - 320px) * .00375);color:#333333}
+.typical2-steps-item__btn{width:calc(100% - (30px + (100vw - 320px) * .01875));height:53px;font-size:16px;line-height:24px;font-weight:900;position:absolute;bottom:calc(20px + (100vw - 320px) * .0125);left:calc(15px + (100vw - 320px) * .00937)}
+@media (max-width:767px){
+.typical2-steps-item__btn{height:calc(40px + (100vw - 320px) * .02902);font-size:calc(14px + (100vw - 320px) * .00446);line-height:calc(20px + (100vw - 320px) * .00893)}
+}
+.typical2-steps-item:last-child{background:#5A4C66}
+@media (max-width:1170px){
+.typical2-steps-item:last-child{width:100%}
+}
+.typical2-steps-item:last-child .typical2-steps-item__step,.typical2-steps-item:last-child .typical2-steps-item__title{color:#fff}
+.typical2-steps-item:last-child .typical2-steps-item__description p{color:#fff!important}
+.typical2-steps__description{margin-top:20px;font-size:calc(16px + (100vw - 320px) * .0025);text-align:center;line-height:calc(19px + (100vw - 320px) * .00688);max-width:793px}

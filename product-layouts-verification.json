@@ -1,0 +1,140 @@
+{
+  "passed": true,
+  "sourceAttributesPreserved": 6,
+  "sourceReplacementSteps": 9,
+  "benefitsBeforeReplacement": true,
+  "serviceButtonOpensCorrectOrder": true,
+  "savedView": true,
+  "layouts": [
+    {
+      "width": 1920,
+      "view": "rows",
+      "height": 367.7,
+      "originalHeight": 441,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "view": "grid",
+      "height": 290.6,
+      "originalHeight": 441,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "view": "summary",
+      "height": 296.8,
+      "originalHeight": 441,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "view": "rows",
+      "height": 367.7,
+      "originalHeight": 441,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "view": "grid",
+      "height": 290.6,
+      "originalHeight": 441,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "view": "summary",
+      "height": 296.8,
+      "originalHeight": 441,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "view": "rows",
+      "height": 367.7,
+      "originalHeight": 467,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "view": "grid",
+      "height": 290.6,
+      "originalHeight": 467,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "view": "summary",
+      "height": 296.8,
+      "originalHeight": 467,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "view": "rows",
+      "height": 363.7,
+      "originalHeight": 437,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "view": "grid",
+      "height": 286.6,
+      "originalHeight": 437,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "view": "summary",
+      "height": 292.8,
+      "originalHeight": 437,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "view": "rows",
+      "height": 358,
+      "originalHeight": 361,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "view": "grid",
+      "height": 292,
+      "originalHeight": 361,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "view": "summary",
+      "height": 305,
+      "originalHeight": 361,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "view": "rows",
+      "height": 377,
+      "originalHeight": 399,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "view": "grid",
+      "height": 292,
+      "originalHeight": 399,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "view": "summary",
+      "height": 305,
+      "originalHeight": 399,
+      "overflow": false
+    }
+  ],
+  "javascriptErrors": [],
+  "nativeReplacementStylesChecked": true,
+  "source": "https://autosteklo.pro/zamena-avtostekol/",
+  "snapshotDate": "09.12.2026"
+}
