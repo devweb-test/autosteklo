@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-layouts-placement-20261209'
+VERSION='product-layouts-inline-20261209'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')
@@ -34,6 +34,20 @@ def enhance_product(soup,rel):
   toggle.string='Показать коды стекла';body.append(toggle)
  for label,row in zip(attrs.select('.cr-spec-vehicle>span'),attrs.select('.product-content-info-attrs-row')[:3]):
   label['aria-label']=row.select_one('.product-content-info-attrs-row__group').get_text(' ',strip=True)+': '+row.select_one('.product-content-info-attrs-row__value').get_text(' ',strip=True)
+ toolbar=attrs.select_one('.cr-spec-toolbar')
+ if not toolbar.select_one('[data-spec-view-button=inline]'):
+  button=soup.new_tag('button',attrs={'type':'button','class':'a-btn a-btn-outline','data-spec-view-button':'inline','aria-pressed':'false','aria-controls':'cr-product-inline-codes cr-product-specs-body'})
+  button.string='Коды сверху';toolbar.append(button)
+ old_codes=product.select_one('#cr-product-inline-codes')
+ if old_codes:old_codes.decompose()
+ codes=soup.new_tag('dl',id='cr-product-inline-codes',attrs={'class':'cr-product-inline-codes','aria-label':'Коды стекла','hidden':''})
+ for key in ['eurocode','oem']:
+  row=attrs.select_one('[data-spec-key='+key+']')
+  item=soup.new_tag('div')
+  label=soup.new_tag('dt');label.string=row.select_one('.product-content-info-attrs-row__group').get_text(' ',strip=True)+':'
+  value=soup.new_tag('dd');value.string=row.select_one('.product-content-info-attrs-row__value').get_text(' ',strip=True)
+  item.append(label);item.append(value);codes.append(item)
+ product.select_one('h1').insert_after(codes)
  benefits=product.select_one('.product-similar-side')
  benefits['class']=list(dict.fromkeys([*benefits.get('class',[]),'cr-product-benefits']))
  benefits['id']='cr-product-benefits'
@@ -56,4 +70,4 @@ def attach_resources(soup,rel):
 if __name__=='__main__':
  target=ROOT/PRODUCT;soup=BeautifulSoup(target.read_text(),'html.parser')
  enhance_product(soup,'../../');attach_resources(soup,'../../');target.write_text(str(soup))
- print('Updated product: 3 attribute views, raised benefits, 9 original replacement steps')
+ print('Updated product: 4 attribute views, raised benefits, 9 original replacement steps')

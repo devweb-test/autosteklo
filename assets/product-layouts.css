@@ -27,6 +27,17 @@
 #cr-product-specs[data-spec-view=summary] [data-spec-key=equipment] .product-content-info-attrs-row__group {padding-bottom:0}
 #cr-product-specs[data-spec-view=summary] [data-spec-key=eurocode],
 #cr-product-specs[data-spec-view=summary] [data-spec-key=oem] {order:2}
+#cr-product-specs[data-spec-view=inline] .cr-spec-body {display:flex;flex-direction:column}
+#cr-product-specs[data-spec-view=inline] [data-spec-key=brand],
+#cr-product-specs[data-spec-view=inline] [data-spec-key=model],
+#cr-product-specs[data-spec-view=inline] [data-spec-key=year] {display:none}
+#cr-product-specs[data-spec-view=inline] [data-spec-key=equipment] {grid-template-columns:1fr;padding:8px 0}
+#cr-product-specs[data-spec-view=inline] [data-spec-key=equipment] .product-content-info-attrs-row__group {padding-bottom:0}
+.cr-native-product .cr-product-inline-codes[hidden] {display:none!important}
+.cr-native-product .cr-product-inline-codes {display:flex;flex-wrap:wrap;gap:8px 24px;margin:12px 0 24px;padding:0;color:#333;font-size:16px;line-height:24px}
+.cr-native-product .cr-product-inline-codes>div {display:flex;flex-wrap:wrap;gap:4px 8px;min-width:0}
+.cr-native-product .cr-product-inline-codes dt {font-weight:400}
+.cr-native-product .cr-product-inline-codes dd {margin:0;color:#777;overflow-wrap:anywhere}
 #cr-product-specs .cr-spec-code-toggle {order:1;align-self:flex-start;border:0;border-bottom:1px dashed #5a4c66;padding:6px 0;margin:6px 14px 12px;background:#fff;color:#5a4c66;font-family:inherit;font-size:16px;line-height:22px;cursor:pointer}
 #cr-product-specs :focus-visible {outline:2px solid #5a4c66;outline-offset:3px}
 .cr-native-product .cr-product-benefits {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;width:100%;min-width:0;margin:40px 0}
@@ -41,7 +52,7 @@
 }
 @media(max-width:767px) {
  #cr-product-specs .product-content-info-attrs-header {padding:12px 14px}
- #cr-product-specs .cr-spec-toolbar {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px}
+ #cr-product-specs .cr-spec-toolbar {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px}
  #cr-product-specs .cr-spec-toolbar .a-btn {min-width:0;min-height:44px;padding:6px;font-size:13px;line-height:18px;white-space:normal}
  #cr-product-specs .product-content-info-attrs-row__group,
  #cr-product-specs .product-content-info-attrs-row__value {padding:7px 10px;line-height:19px}
@@ -50,4 +61,5 @@
  #cr-product-specs .cr-spec-code-toggle {font-size:14px;line-height:20px}
  .cr-native-product .cr-product-benefits {margin:30px 0}
  .cr-native-product .cr-product-replacement {margin:30px auto}
+ .cr-native-product .cr-product-inline-codes {gap:6px 16px;margin:10px 0 20px;font-size:14px;line-height:20px}
 }

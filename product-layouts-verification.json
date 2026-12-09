@@ -6,6 +6,7 @@
   "replacementAfterCenters": true,
   "replacementHeadingCentered": true,
   "serviceButtonOpensCorrectOrder": true,
+  "inlineCodesUnderTitle": true,
   "savedView": true,
   "layouts": [
     {
@@ -30,6 +31,13 @@
       "overflow": false
     },
     {
+      "width": 1920,
+      "view": "inline",
+      "height": 243.8,
+      "originalHeight": 441,
+      "overflow": false
+    },
+    {
       "width": 1440,
       "view": "rows",
       "height": 367.7,
@@ -51,6 +59,13 @@
       "overflow": false
     },
     {
+      "width": 1440,
+      "view": "inline",
+      "height": 243.8,
+      "originalHeight": 441,
+      "overflow": false
+    },
+    {
       "width": 1280,
       "view": "rows",
       "height": 367.7,
@@ -68,6 +83,13 @@
       "width": 1280,
       "view": "summary",
       "height": 296.8,
+      "originalHeight": 467,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "view": "inline",
+      "height": 243.8,
       "originalHeight": 467,
       "overflow": false
     },
@@ -93,6 +115,13 @@
       "overflow": false
     },
     {
+      "width": 768,
+      "view": "inline",
+      "height": 239.8,
+      "originalHeight": 437,
+      "overflow": false
+    },
+    {
       "width": 390,
       "view": "rows",
       "height": 358,
@@ -114,6 +143,13 @@
       "overflow": false
     },
     {
+      "width": 390,
+      "view": "inline",
+      "height": 254,
+      "originalHeight": 361,
+      "overflow": false
+    },
+    {
       "width": 320,
       "view": "rows",
       "height": 377,
@@ -131,6 +167,13 @@
       "width": 320,
       "view": "summary",
       "height": 305,
+      "originalHeight": 399,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "view": "inline",
+      "height": 254,
       "originalHeight": 399,
       "overflow": false
     }

@@ -4,7 +4,7 @@
   const page=document.querySelector('.cr-native-product');
   const specs=page?.querySelector('#cr-product-specs');
   if (!specs) return;
-  const views=['rows','grid','summary'];
+  const views=['rows','grid','summary','inline'];
   let saved={};
   try {saved=JSON.parse(sessionStorage.getItem('cro:product:specs')) || {};} catch {}
   const requested=new URLSearchParams(location.search).get('specs');
@@ -13,6 +13,10 @@
   const buttons=[...specs.querySelectorAll('[data-spec-view-button]')];
   const toggle=specs.querySelector('.cr-spec-code-toggle');
   const codes=[...specs.querySelectorAll('[data-spec-key=eurocode],[data-spec-key=oem]')];
+  const inlineCodes=page.querySelector('#cr-product-inline-codes');
+  const heading=page.querySelector('.product>h1');
+  const fullHeading=heading?.textContent || '';
+  const shortHeading=fullHeading.replace(/\s+Eurocode\s+\S+\s*$/i,'');
   function render() {
     specs.dataset.specView=view;
     for (const button of buttons) {
@@ -25,7 +29,9 @@
     toggle.hidden=view!=='summary';
     toggle.setAttribute('aria-expanded',String(expanded));
     toggle.textContent=expanded ? 'Скрыть коды стекла' : 'Показать коды стекла';
-    for (const code of codes) code.hidden=view==='summary'&&!expanded;
+    for (const code of codes) code.hidden=view==='inline'||(view==='summary'&&!expanded);
+    if (inlineCodes) inlineCodes.hidden=view!=='inline';
+    if (heading) heading.textContent=view==='inline' ? shortHeading : fullHeading;
   }
   function save() {
     try {sessionStorage.setItem('cro:product:specs',JSON.stringify({view,expanded}));} catch {}

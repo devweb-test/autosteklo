@@ -22,6 +22,8 @@ async def run(executable=None):
   assert await specs.get_attribute('data-spec-view')=='grid'
   actual=await specs.locator('.product-content-info-attrs-row').evaluate_all('(rs)=>rs.map(r=>({name:r.querySelector(".product-content-info-attrs-row__group").textContent.trim(),value:r.querySelector(".product-content-info-attrs-row__value").textContent.trim()}))')
   assert actual==expected
+  assert await page.locator('#cr-product-inline-codes').evaluate('(e)=>e.previousElementSibling.tagName')=='H1'
+  assert await page.locator('#cr-product-inline-codes dd').all_text_contents()==[r['value'] for r in expected if r['name'] in ['Eurocode','Каталожный номер']]
   assert await page.locator('#cr-product-benefits .product-similar-side-item').count()==3
   assert await page.locator('#cr-product-replacement .typical2-steps-item').count()==9
   assert await page.locator('#cr-product-replacement .typical2-steps-items').evaluate('(e)=>getComputedStyle(e).display')=='flex'
@@ -37,16 +39,24 @@ async def run(executable=None):
      old.style.cssText='position:absolute;visibility:hidden;left:0;top:0;width:'+current.getBoundingClientRect().width+'px';
      current.parentElement.append(old);const height=old.getBoundingClientRect().height;old.remove();return height;
    }''',str(original))
-   for view in ['rows','grid','summary']:
+   for view in ['rows','grid','summary','inline']:
     await page.locator(f'[data-spec-view-button={view}]').click()
     assert await specs.get_attribute('data-spec-view')==view
     assert await page.locator('[data-spec-view-button][aria-pressed=true]').count()==1
+    assert await page.locator('#cr-product-inline-codes').is_visible()==(view=='inline')
+    if view=='inline':
+     assert await specs.locator('[data-spec-key=eurocode]').is_hidden()
+     assert await specs.locator('[data-spec-key=oem]').is_hidden()
+     assert 'Eurocode' not in await page.locator('.product>h1').inner_text()
+    else:
+     assert 'Eurocode' in await page.locator('.product>h1').inner_text()
     height=await specs.evaluate('(e)=>e.getBoundingClientRect().height')
     assert height<baseline,(width,view,height,baseline)
     assert await page.evaluate('document.documentElement.scrollWidth===innerWidth'),(width,view)
     assert not await specs.locator('button:visible').evaluate_all('(xs)=>xs.some(x=>{const r=x.getBoundingClientRect();return r.left<0||r.right>innerWidth+1})')
     rows.append({'width':width,'view':view,'height':round(height,1),'originalHeight':round(baseline,1),'overflow':False})
   # Keyboard expansion reveals the original two glass codes in the short view.
+  await page.locator('[data-spec-view-button=summary]').click()
   assert await specs.locator('[data-spec-key=eurocode]').is_hidden()
   await specs.locator('.cr-spec-code-toggle').focus();await page.keyboard.press('Enter')
   assert await specs.locator('[data-spec-key=eurocode]').is_visible()
@@ -70,7 +80,7 @@ async def run(executable=None):
   assert not await page.locator('#cr-product-replacement img').evaluate_all('(xs)=>xs.some(x=>!x.naturalWidth)')
   assert not errors,errors
   await browser.close()
- result={'passed':True,'sourceAttributesPreserved':len(expected),'sourceReplacementSteps':9,'benefitsBeforeReplacement':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'savedView':True,'layouts':rows,'javascriptErrors':errors}
+ result={'passed':True,'sourceAttributesPreserved':len(expected),'sourceReplacementSteps':9,'benefitsBeforeReplacement':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'inlineCodesUnderTitle':True,'savedView':True,'layouts':rows,'javascriptErrors':errors}
  print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':
