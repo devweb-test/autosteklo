@@ -11,15 +11,16 @@ async def geometry(page):
  return await page.evaluate("""()=>{
   const s=document.querySelector('#cr-product-specs').getBoundingClientRect();
   const p=document.querySelector('.product-content-info-prices').getBoundingClientRect();
-  return {left:s.x,right:s.right,top:s.y,bottom:s.bottom,height:s.height,priceLeft:p.x,priceTop:p.y,overflow:document.documentElement.scrollWidth>innerWidth};
+  return {left:s.x,right:s.right,top:s.y,bottom:s.bottom,height:s.height,priceLeft:p.x,priceRight:p.right,priceTop:p.y,priceBottom:p.bottom,overflow:document.documentElement.scrollWidth>innerWidth};
  }""")
 
 def check_geometry(width,g):
  assert not g['overflow'],(width,g)
  if width>=768:
-  assert g['right']<g['priceLeft'],(width,g)
+  assert g['priceRight']<g['left'],(width,g)
   assert abs(g['top']-g['priceTop'])<1,(width,g)
- else:assert g['bottom']<g['priceTop'],(width,g)
+  assert abs(g['bottom']-g['priceBottom'])<1,(width,g)
+ else:assert g['priceBottom']<g['top'],(width,g)
 
 async def run(executable=None):
  source=BeautifulSoup((ROOT/'tools/product_native_page.html.txt').read_text(),'html.parser')
@@ -36,7 +37,7 @@ async def run(executable=None):
   actual=await specs.locator('.product-content-info-attrs-row').evaluate_all('(rs)=>rs.map(r=>({name:r.querySelector(".product-content-info-attrs-row__group").textContent.trim(),value:r.querySelector(".product-content-info-attrs-row__value").textContent.trim()}))')
   assert actual==expected
   assert await page.locator('.cr-spec-toolbar,[data-spec-view-button],.cr-spec-code-toggle,#cr-product-inline-codes').count()==0
-  assert await specs.evaluate('(e)=>e.nextElementSibling.classList.contains("product-content-info-prices")')
+  assert await specs.evaluate('(e)=>e.previousElementSibling.classList.contains("product-content-info-prices")')
   assert await specs.locator('.cr-spec-vehicle a').first.get_attribute('href')=='../../catalog/audi/index.html'
   assert await specs.locator('.cr-spec-vehicle a').nth(1).get_attribute('href')=='../../catalog/audi/q8/index.html'
   assert await page.locator('#cr-product-benefits .product-similar-side-item').count()==3
@@ -57,6 +58,7 @@ async def run(executable=None):
    if width in [1440,390]:
     for mode,title,total in [('install','Заказать стекло с установкой','50650'),('glass','Заказать стекло без установки','44650')]:
      await page.locator(f'[data-mode={mode}]').first.click()
+     check_geometry(width,await geometry(page))
      await page.locator('.cr-native-price .cr-buy [data-order]').click()
      assert await page.locator('#cr-order-dialog').is_visible()
      assert await page.locator('#cr-order-title').inner_text()==title
@@ -64,10 +66,10 @@ async def run(executable=None):
      assert ''.join(c for c in await page.locator('#cr-order-summary .cr-price-current').inner_text() if c.isdigit())=='44650'
      assert ''.join(c for c in await page.locator('#cr-order-summary .cr-price-old').inner_text() if c.isdigit())=='49115'
      await page.keyboard.press('Escape')
-   rows.append({'width':width,'layout':'fixed-left',**g})
+   rows.append({'width':width,'layout':'fixed-right',**g})
   # Legacy links and old saved choices always open the permanent layout.
   await page.evaluate('sessionStorage.setItem("cro:product:specs",JSON.stringify({view:"grid",expanded:false}))')
-  for view in ['rows','grid','summary','inline','left']:
+  for view in ['rows','grid','summary','inline','left','right']:
    await page.goto((ROOT/PRODUCT).as_uri()+'?specs='+view)
    check_geometry(320,await geometry(page))
    assert await page.locator('.cr-spec-toolbar,[data-spec-view-button],#cr-product-inline-codes').count()==0
@@ -80,7 +82,7 @@ async def run(executable=None):
   for image in await page.locator('#cr-product-replacement img').all():
    await image.scroll_into_view_if_needed();await image.evaluate('(e)=>e.decode()')
   assert not await page.locator('#cr-product-replacement img').evaluate_all('(xs)=>xs.some(x=>!x.naturalWidth)')
-  # The left layout is present in HTML/CSS and does not depend on scripting.
+  # The right layout is present in HTML/CSS and does not depend on scripting.
   nojs=await browser.new_context(java_script_enabled=False,viewport={'width':1440,'height':1000})
   await nojs.route('http://**/*',lambda r:r.abort());await nojs.route('https://**/*',lambda r:r.abort())
   fallback=await nojs.new_page();await fallback.goto((ROOT/PRODUCT).as_uri()+'?specs=grid')
@@ -91,7 +93,7 @@ async def run(executable=None):
   await nojs.close()
   assert not errors,errors
   await browser.close()
- result={'passed':True,'sourceAttributesPreserved':len(expected),'sourceReplacementSteps':9,'benefitsBeforeSimilarProducts':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'characteristicsLeftOfPrices':True,'layoutSelectorRemoved':True,'legacyChoicesIgnored':True,'worksWithoutJavaScript':True,'purchaseModesAndDiscountsPreserved':True,'layouts':rows,'javascriptErrors':errors}
+ result={'passed':True,'sourceAttributesPreserved':len(expected),'sourceReplacementSteps':9,'benefitsBeforeSimilarProducts':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'characteristicsRightOfPrices':True,'equalHeightOnDesktopAndTablet':True,'layoutSelectorRemoved':True,'legacyChoicesIgnored':True,'worksWithoutJavaScript':True,'purchaseModesAndDiscountsPreserved':True,'layouts':rows,'javascriptErrors':errors}
  print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':

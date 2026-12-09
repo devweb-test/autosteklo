@@ -25,7 +25,8 @@
 .cr-native-product .cr-product-replacement>.base__title {width:100%;text-align:center}
 .cr-native-product .cr-product-replacement .typical2-steps-item__img {height:auto}
 @media(min-width:768px) {
- .cr-native-product .product-content {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:'image top top' 'image specs prices';gap:20px 30px;align-items:start}
+ .cr-native-product .product>h1 {font-size:40px;line-height:48px}
+ .cr-native-product .product-content {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:'image top top' 'image prices specs';gap:20px 30px;align-items:start}
  .cr-native-product .product-content-info {display:contents}
  .cr-native-product .product-content__img {grid-area:image;width:100%;height:auto;max-height:440px;object-fit:contain}
  .cr-native-product .product-content-info-top {grid-area:top;min-width:0}
@@ -36,7 +37,7 @@
  .cr-native-product .product-content-info-prices {grid-area:prices;align-self:stretch;padding:18px 22px}
 }
 @media(min-width:768px) and (max-width:1170px) {
- .cr-native-product .product-content {grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:'image image' 'top top' 'specs prices';gap:20px}
+ .cr-native-product .product-content {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:'image image' 'top top' 'prices specs';gap:20px}
  .cr-native-product .product-content__img {max-height:320px}
 }
 @media(max-width:1170px) {
@@ -47,12 +48,13 @@
 }
 @media(max-width:767px) {
  #cr-product-specs .product-content-info-attrs-header {padding:12px 14px}
+ #cr-product-specs {margin-top:20px}
  #cr-product-specs .product-content-info-attrs-row {padding:8px 10px}
  #cr-product-specs .product-content-info-attrs-row__group,
  #cr-product-specs .product-content-info-attrs-row__value {line-height:19px}
  #cr-product-specs .cr-spec-vehicle {font-size:16px;line-height:22px}
  .cr-native-product .product-content-info-top {margin-bottom:20px}
- .cr-native-product .product-content-info-prices {margin-top:20px}
+ .cr-native-product .product-content-info-prices {margin-top:0}
  .cr-native-product .cr-product-benefits {margin:30px 0;padding:20px 16px;border-radius:20px}
  .cr-native-product .cr-product-benefits .product-similar-side-item {gap:12px}
  .cr-native-product .cr-product-benefits .cr-benefit-icon {flex-basis:26px;width:26px;height:26px}

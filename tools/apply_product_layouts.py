@@ -1,16 +1,16 @@
-"""Fixed left-hand product attributes, compact benefits and original service steps."""
+"""Fixed right-hand product attributes, compact benefits and original service steps."""
 from pathlib import Path
 from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-details-equal-height-20261209'
+VERSION='product-details-right-h1-40-20261209'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')
  attrs=product.select_one('.product-content-info-attrs')
- attrs['id']='cr-product-specs';attrs['data-spec-view']='left'
- soup.select_one('.cr-native-product')['data-spec-layout']='left'
+ attrs['id']='cr-product-specs';attrs['data-spec-view']='right'
+ soup.select_one('.cr-native-product')['data-spec-layout']='right'
  rows=attrs.select('.product-content-info-attrs-row')
  for node in attrs.select('.cr-spec-toolbar,.cr-spec-code-toggle,.cr-spec-vehicle'):node.decompose()
  vehicle=soup.new_tag('div',attrs={'class':'cr-spec-vehicle'})
@@ -31,7 +31,7 @@ def enhance_product(soup,rel):
  if old_body:old_body.decompose()
  attrs.select_one('.product-content-info-attrs-header').insert_after(vehicle)
  attrs.append(body)
- product.select_one('.product-content-info-prices').insert_before(attrs.extract())
+ product.select_one('.product-content-info-prices').insert_after(attrs.extract())
  old_codes=product.select_one('#cr-product-inline-codes')
  if old_codes:old_codes.decompose()
  old_benefits=product.select_one('#cr-product-benefits') or product.select_one('.product-similar-side')
@@ -56,4 +56,4 @@ def attach_resources(soup,rel):
 if __name__=='__main__':
  target=ROOT/PRODUCT;soup=BeautifulSoup(target.read_text(),'html.parser')
  enhance_product(soup,'../../');attach_resources(soup,'../../');target.write_text(str(soup))
- print('Updated product: fixed left attributes, 3 benefits, 9 original replacement steps')
+ print('Updated product: fixed right attributes, 3 benefits, 9 original replacement steps')
