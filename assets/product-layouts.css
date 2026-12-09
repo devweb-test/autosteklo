@@ -9,14 +9,19 @@
 #cr-product-specs .product-content-info-attrs-row__group,
 #cr-product-specs .product-content-info-attrs-row__value {min-width:0;padding:7px 14px;border:0;line-height:1.3;overflow-wrap:anywhere}
 #cr-product-specs .product-content-info-attrs-row__value {color:#333}
-#cr-product-specs[data-spec-view=grid] .cr-spec-body {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-#cr-product-specs[data-spec-view=grid] .product-content-info-attrs-row {display:flex;flex-direction:column;padding:8px 14px;gap:2px}
+#cr-product-specs:is([data-spec-view=grid],[data-spec-view=left]) .cr-spec-body {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#cr-product-specs:is([data-spec-view=grid],[data-spec-view=left]) .product-content-info-attrs-row {display:flex;flex-direction:column;padding:8px 14px;gap:2px}
 #cr-product-specs[data-spec-view=grid] .product-content-info-attrs-row__group,
-#cr-product-specs[data-spec-view=grid] .product-content-info-attrs-row__value {padding:0}
+#cr-product-specs[data-spec-view=grid] .product-content-info-attrs-row__value,
+#cr-product-specs[data-spec-view=left] .product-content-info-attrs-row__group,
+#cr-product-specs[data-spec-view=left] .product-content-info-attrs-row__value {padding:0}
 #cr-product-specs[data-spec-view=grid] [data-spec-key=brand],
 #cr-product-specs[data-spec-view=grid] [data-spec-key=model],
-#cr-product-specs[data-spec-view=grid] [data-spec-key=year] {display:none}
-#cr-product-specs[data-spec-view=grid] [data-spec-key=equipment] {grid-column:1/-1}
+#cr-product-specs[data-spec-view=grid] [data-spec-key=year],
+#cr-product-specs[data-spec-view=left] [data-spec-key=brand],
+#cr-product-specs[data-spec-view=left] [data-spec-key=model],
+#cr-product-specs[data-spec-view=left] [data-spec-key=year] {display:none}
+#cr-product-specs:is([data-spec-view=grid],[data-spec-view=left]) [data-spec-key=equipment] {grid-column:1/-1}
 #cr-product-specs .cr-spec-vehicle {display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center;padding:10px 14px;border:1px solid #e2e2e2;border-top:0;font-size:18px;line-height:24px;color:#333;font-weight:700}
 #cr-product-specs .cr-spec-vehicle a {color:#5a4c66;text-decoration:underline}
 #cr-product-specs[data-spec-view=summary] .cr-spec-body {display:flex;flex-direction:column}
@@ -46,20 +51,46 @@
 .cr-native-product .cr-product-replacement {padding:0;margin:40px auto}
 .cr-native-product .cr-product-replacement>.base__title {width:100%;text-align:center}
 .cr-native-product .cr-product-replacement .typical2-steps-item__img {height:auto}
+/* In the fifth view the same attributes and purchase form occupy separate columns. */
+.cr-native-product[data-spec-layout=left] .product-content-info {min-width:0}
+.cr-native-product[data-spec-layout=left] #cr-product-specs {min-width:0;margin-top:0}
+.cr-native-product[data-spec-layout=left] .product-content-info-prices {min-width:0;margin-top:0}
+.cr-native-product[data-spec-layout=left] .product-content__img {min-width:0}
+.cr-native-product[data-spec-layout=left] #cr-product-specs .cr-spec-toolbar {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px}
+.cr-native-product[data-spec-layout=left] #cr-product-specs .cr-spec-toolbar .a-btn {min-width:0;white-space:normal;padding:6px}
+@media(min-width:768px) {
+ .cr-native-product[data-spec-layout=left] .product-content {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:'image top top' 'image specs prices';gap:20px 30px;align-items:start}
+ .cr-native-product[data-spec-layout=left] .product-content-info {display:contents}
+ .cr-native-product[data-spec-layout=left] .product-content__img {grid-area:image;width:100%;height:auto;max-height:440px;object-fit:contain}
+ .cr-native-product[data-spec-layout=left] .product-content-info-top {grid-area:top;min-width:0}
+ .cr-native-product[data-spec-layout=left] #cr-product-specs {grid-area:specs}
+ .cr-native-product[data-spec-layout=left] .product-content-info-prices {grid-area:prices;padding:18px 22px}
+}
+@media(min-width:768px) and (max-width:1170px) {
+ .cr-native-product[data-spec-layout=left] .product-content {grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:'image image' 'top top' 'specs prices';gap:20px}
+ .cr-native-product[data-spec-layout=left] .product-content__img {max-height:320px}
+}
 @media(max-width:1170px) {
  .cr-native-product .cr-product-benefits {grid-template-columns:1fr;gap:20px}
  .cr-native-product .product-similar-items {margin-top:0}
 }
 @media(max-width:767px) {
  #cr-product-specs .product-content-info-attrs-header {padding:12px 14px}
- #cr-product-specs .cr-spec-toolbar {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px}
+ #cr-product-specs .cr-spec-toolbar,
+ .cr-native-product[data-spec-layout=left] #cr-product-specs .cr-spec-toolbar {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:8px}
  #cr-product-specs .cr-spec-toolbar .a-btn {min-width:0;min-height:44px;padding:6px;font-size:13px;line-height:18px;white-space:normal}
  #cr-product-specs .product-content-info-attrs-row__group,
  #cr-product-specs .product-content-info-attrs-row__value {padding:7px 10px;line-height:19px}
- #cr-product-specs[data-spec-view=grid] .product-content-info-attrs-row {padding:8px 10px}
+ #cr-product-specs:is([data-spec-view=grid],[data-spec-view=left]) .product-content-info-attrs-row {padding:8px 10px}
  #cr-product-specs .cr-spec-vehicle {font-size:16px;line-height:22px}
  #cr-product-specs .cr-spec-code-toggle {font-size:14px;line-height:20px}
  .cr-native-product .cr-product-benefits {margin:30px 0}
  .cr-native-product .cr-product-replacement {margin:30px auto}
  .cr-native-product .cr-product-inline-codes {gap:6px 16px;margin:10px 0 20px;font-size:14px;line-height:20px}
+ .cr-native-product[data-spec-layout=left] .product-content-info-top {margin-bottom:20px}
+ .cr-native-product[data-spec-layout=left] .product-content-info-prices {margin-top:20px}
+}
+@media(max-width:480px) {
+ #cr-product-specs .cr-spec-toolbar .a-btn,
+ .cr-native-product[data-spec-layout=left] #cr-product-specs .cr-spec-toolbar .a-btn {padding:6px 3px;font-size:12px;line-height:16px}
 }

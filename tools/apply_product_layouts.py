@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-layouts-inline-20261209'
+VERSION='product-layouts-left-20261209'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')
@@ -38,6 +38,9 @@ def enhance_product(soup,rel):
  if not toolbar.select_one('[data-spec-view-button=inline]'):
   button=soup.new_tag('button',attrs={'type':'button','class':'a-btn a-btn-outline','data-spec-view-button':'inline','aria-pressed':'false','aria-controls':'cr-product-inline-codes cr-product-specs-body'})
   button.string='Коды сверху';toolbar.append(button)
+ if not toolbar.select_one('[data-spec-view-button=left]'):
+  button=soup.new_tag('button',attrs={'type':'button','class':'a-btn a-btn-outline','data-spec-view-button':'left','aria-pressed':'false','aria-controls':'cr-product-specs-body'})
+  button.string='Слева от цен';toolbar.append(button)
  old_codes=product.select_one('#cr-product-inline-codes')
  if old_codes:old_codes.decompose()
  codes=soup.new_tag('dl',id='cr-product-inline-codes',attrs={'class':'cr-product-inline-codes','aria-label':'Коды стекла','hidden':''})
@@ -70,4 +73,4 @@ def attach_resources(soup,rel):
 if __name__=='__main__':
  target=ROOT/PRODUCT;soup=BeautifulSoup(target.read_text(),'html.parser')
  enhance_product(soup,'../../');attach_resources(soup,'../../');target.write_text(str(soup))
- print('Updated product: 4 attribute views, raised benefits, 9 original replacement steps')
+ print('Updated product: 5 attribute views, raised benefits, 9 original replacement steps')

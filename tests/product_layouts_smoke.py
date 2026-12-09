@@ -33,13 +33,14 @@ async def run(executable=None):
   assert await page.locator('.product-similar .product-similar-side').count()==0
   for width in [1920,1440,1280,768,390,320]:
    await page.set_viewport_size({'width':width,'height':1000});await page.evaluate('document.fonts.ready')
+   await page.locator('[data-spec-view-button=grid]').click()
    assert await page.locator('#cr-product-replacement>.base__title').evaluate('(e)=>getComputedStyle(e).textAlign')=='center'
    baseline=await specs.evaluate('''(current,markup)=>{
      const holder=document.createElement('div');holder.innerHTML=markup;const old=holder.firstElementChild;
      old.style.cssText='position:absolute;visibility:hidden;left:0;top:0;width:'+current.getBoundingClientRect().width+'px';
      current.parentElement.append(old);const height=old.getBoundingClientRect().height;old.remove();return height;
    }''',str(original))
-   for view in ['rows','grid','summary','inline']:
+   for view in ['rows','grid','summary','inline','left']:
     await page.locator(f'[data-spec-view-button={view}]').click()
     assert await specs.get_attribute('data-spec-view')==view
     assert await page.locator('[data-spec-view-button][aria-pressed=true]').count()==1
@@ -51,7 +52,21 @@ async def run(executable=None):
     else:
      assert 'Eurocode' in await page.locator('.product>h1').inner_text()
     height=await specs.evaluate('(e)=>e.getBoundingClientRect().height')
-    assert height<baseline,(width,view,height,baseline)
+    if view!='left':assert height<baseline,(width,view,height,baseline)
+    if view=='left':
+     geometry=await page.evaluate('''()=>{
+       const specs=document.querySelector('#cr-product-specs');
+       const prices=document.querySelector('.product-content-info-prices');
+       const s=specs.getBoundingClientRect(),p=prices.getBoundingClientRect();
+       return {left:s.x,right:s.right,top:s.y,bottom:s.bottom,priceLeft:p.x,priceTop:p.y,beforePrices:specs.nextElementSibling===prices};
+     }''')
+     assert geometry['beforePrices'],geometry
+     if width>=768:
+      assert geometry['right']<geometry['priceLeft'],(width,geometry)
+      assert abs(geometry['top']-geometry['priceTop'])<1,(width,geometry)
+     else:assert geometry['bottom']<geometry['priceTop'],(width,geometry)
+     assert await specs.locator('[data-spec-key=eurocode]').is_visible()
+     assert await specs.locator('[data-spec-key=oem]').is_visible()
     assert await page.evaluate('document.documentElement.scrollWidth===innerWidth'),(width,view)
     assert not await specs.locator('button:visible').evaluate_all('(xs)=>xs.some(x=>{const r=x.getBoundingClientRect();return r.left<0||r.right>innerWidth+1})')
     rows.append({'width':width,'view':view,'height':round(height,1),'originalHeight':round(baseline,1),'overflow':False})
@@ -65,6 +80,19 @@ async def run(executable=None):
   assert await specs.locator('.cr-spec-code-toggle').get_attribute('aria-expanded')=='true'
   await page.goto((ROOT/PRODUCT).as_uri()+'?specs=grid');assert await specs.get_attribute('data-spec-view')=='grid'
   assert await specs.locator('.cr-spec-vehicle a').first.get_attribute('href')=='../../catalog/audi/index.html'
+  # The left-hand variant keeps both purchase modes, discounted prices and local forms.
+  await page.goto((ROOT/PRODUCT).as_uri()+'?specs=left')
+  assert await specs.get_attribute('data-spec-view')=='left'
+  await page.reload();assert await specs.get_attribute('data-spec-view')=='left'
+  for mode,title,total in [('install','Заказать стекло с установкой','50650'),('glass','Заказать стекло без установки','44650')]:
+   await page.locator(f'[data-mode={mode}]').first.click()
+   await page.locator('.cr-native-price .cr-buy [data-order]').click()
+   assert await page.locator('#cr-order-dialog').is_visible()
+   assert await page.locator('#cr-order-title').inner_text()==title
+   assert ''.join(c for c in await page.locator('#cr-order-summary .cr-total dd').inner_text() if c.isdigit())==total
+   await page.keyboard.press('Escape')
+  await page.locator('[data-spec-view-button=grid]').click()
+  assert await specs.evaluate('(e)=>e.previousElementSibling.classList.contains("product-content-info-prices")')
   # The added service button selects this product and its installation price.
   await page.locator('[data-mode=glass]').first.click()
   await page.locator('[data-product-service-order]').click()
@@ -80,7 +108,7 @@ async def run(executable=None):
   assert not await page.locator('#cr-product-replacement img').evaluate_all('(xs)=>xs.some(x=>!x.naturalWidth)')
   assert not errors,errors
   await browser.close()
- result={'passed':True,'sourceAttributesPreserved':len(expected),'sourceReplacementSteps':9,'benefitsBeforeReplacement':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'inlineCodesUnderTitle':True,'savedView':True,'layouts':rows,'javascriptErrors':errors}
+ result={'passed':True,'sourceAttributesPreserved':len(expected),'sourceReplacementSteps':9,'benefitsBeforeReplacement':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'inlineCodesUnderTitle':True,'characteristicsLeftOfPrices':True,'leftViewPurchaseModes':True,'savedView':True,'layouts':rows,'javascriptErrors':errors}
  print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':
