@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-details-fixed-20261209'
+VERSION='product-details-equal-height-20261209'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')

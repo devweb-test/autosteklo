@@ -29,8 +29,11 @@
  .cr-native-product .product-content-info {display:contents}
  .cr-native-product .product-content__img {grid-area:image;width:100%;height:auto;max-height:440px;object-fit:contain}
  .cr-native-product .product-content-info-top {grid-area:top;min-width:0}
- .cr-native-product #cr-product-specs {grid-area:specs}
- .cr-native-product .product-content-info-prices {grid-area:prices;padding:18px 22px}
+ .cr-native-product #cr-product-specs {grid-area:specs;align-self:stretch;display:flex;flex-direction:column}
+ .cr-native-product #cr-product-specs .product-content-info-attrs-header,
+ .cr-native-product #cr-product-specs .cr-spec-vehicle {flex-shrink:0}
+ .cr-native-product #cr-product-specs .cr-spec-body {flex:1;align-content:start}
+ .cr-native-product .product-content-info-prices {grid-area:prices;align-self:stretch;padding:18px 22px}
 }
 @media(min-width:768px) and (max-width:1170px) {
  .cr-native-product .product-content {grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:'image image' 'top top' 'specs prices';gap:20px}
