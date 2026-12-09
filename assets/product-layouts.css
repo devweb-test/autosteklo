@@ -1,4 +1,9 @@
 /* Fixed product layout using the site's native type, controls and colours. */
+.cr-native-product .cr-product-back-link {display:inline-flex;align-self:flex-start;align-items:center;gap:8px;max-width:100%;min-height:32px;margin:0;padding:4px 0;border:0;border-radius:0;background:transparent;color:#5a4c66;font-size:16px;line-height:24px;font-weight:600;text-decoration:none}
+.cr-native-product .cr-product-back-link svg {flex:0 0 16px;width:16px;height:16px}
+.cr-native-product .cr-product-back-link:hover {color:#c92323}
+.cr-native-product .cr-product-back-link:hover span {text-decoration:underline;text-underline-offset:3px}
+.cr-native-product .cr-product-back-link:focus-visible {outline:2px solid #5a4c66;outline-offset:4px;border-radius:2px}
 #cr-product-specs [hidden] {display:none!important}
 #cr-product-specs {min-width:0;margin-top:0}
 #cr-product-specs .product-content-info-attrs-header {font-size:21px;line-height:27px}
@@ -34,6 +39,9 @@ body:has(#serviceRegistrationModalMini.active) #cr-bottom {display:none}
  .cr-native-product #cr-product-specs .product-content-info-attrs-header {flex-shrink:0}
  .cr-native-product #cr-product-specs .product-content-info-attrs-row:last-child {flex:1}
  .cr-native-product .product-content-info-prices {grid-area:prices;align-self:stretch;padding:18px 22px}
+}
+@media(min-width:1171px) {
+ .cr-native-product .product-content__img {height:100%;min-height:0;max-height:none;align-self:stretch;background:#ebf2f8}
 }
 @media(min-width:768px) and (max-width:1170px) {
  .cr-native-product .product-content {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:'image image' 'top top' 'prices specs';gap:20px}

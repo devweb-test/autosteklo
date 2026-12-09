@@ -4,10 +4,16 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-native-service-form-20261209'
+VERSION='product-aligned-image-20261209'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')
+ back=product.select_one('.product-back')
+ back['class']=['product-back','cr-product-back-link'];back.clear()
+ arrow=soup.new_tag('svg',attrs={'viewBox':'0 0 16 16','aria-hidden':'true','focusable':'false','fill':'none','stroke':'currentColor','stroke-width':'1.6','stroke-linecap':'round','stroke-linejoin':'round'})
+ arrow.append(soup.new_tag('path',attrs={'d':'M13 8H3m0 0 5-5M3 8l5 5'}))
+ text=soup.new_tag('span');text.string='Назад в каталог'
+ back.append(arrow);back.append(text)
  attrs=product.select_one('.product-content-info-attrs')
  attrs['id']='cr-product-specs';attrs['data-spec-view']='right'
  soup.select_one('.cr-native-product')['data-spec-layout']='right'

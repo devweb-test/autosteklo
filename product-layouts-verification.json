@@ -20,13 +20,13 @@
       "layout": "fixed-right",
       "left": 1250,
       "right": 1770,
-      "top": 496.96875,
-      "bottom": 944.96875,
+      "top": 460.96875,
+      "bottom": 908.96875,
       "height": 448,
       "priceLeft": 622,
       "priceRight": 1220,
-      "priceTop": 496.96875,
-      "priceBottom": 944.96875,
+      "priceTop": 460.96875,
+      "priceBottom": 908.96875,
       "overflow": false
     },
     {
@@ -34,13 +34,13 @@
       "layout": "fixed-right",
       "left": 955,
       "right": 1365,
-      "top": 461.140625,
-      "bottom": 909.140625,
+      "top": 425.140625,
+      "bottom": 873.140625,
       "height": 448,
       "priceLeft": 453.5,
       "priceRight": 925,
-      "priceTop": 461.140625,
-      "priceBottom": 909.140625,
+      "priceTop": 425.140625,
+      "priceBottom": 873.140625,
       "overflow": false
     },
     {
@@ -48,13 +48,13 @@
       "layout": "fixed-right",
       "left": 850,
       "right": 1210,
-      "top": 457.265625,
-      "bottom": 945.265625,
+      "top": 421.265625,
+      "bottom": 909.265625,
       "height": 488,
       "priceLeft": 406,
       "priceRight": 820,
-      "priceTop": 457.265625,
-      "priceBottom": 945.265625,
+      "priceTop": 421.265625,
+      "priceBottom": 909.265625,
       "overflow": false
     },
     {
@@ -62,13 +62,13 @@
       "layout": "fixed-right",
       "left": 419.03125,
       "right": 752.984375,
-      "top": 787.484375,
-      "bottom": 1299.484375,
+      "top": 777.484375,
+      "bottom": 1289.484375,
       "height": 512,
       "priceLeft": 15,
       "priceRight": 399.03125,
-      "priceTop": 787.484375,
-      "priceBottom": 1299.484375,
+      "priceTop": 777.484375,
+      "priceBottom": 1289.484375,
       "overflow": false
     },
     {
@@ -76,13 +76,13 @@
       "layout": "fixed-right",
       "left": 15,
       "right": 375,
-      "top": 1229.515625,
-      "bottom": 1676.515625,
+      "top": 1219.515625,
+      "bottom": 1666.515625,
       "height": 447,
       "priceLeft": 15,
       "priceRight": 375,
-      "priceTop": 794.671875,
-      "priceBottom": 1209.515625,
+      "priceTop": 784.671875,
+      "priceBottom": 1199.515625,
       "overflow": false
     },
     {
@@ -90,13 +90,13 @@
       "layout": "fixed-right",
       "left": 15,
       "right": 305,
-      "top": 893.890625,
-      "bottom": 1412.890625,
+      "top": 578.40625,
+      "bottom": 1097.40625,
       "height": 519,
       "priceLeft": 15,
       "priceRight": 305,
-      "priceTop": 414,
-      "priceBottom": 873.890625,
+      "priceTop": 98.515625,
+      "priceBottom": 558.40625,
       "overflow": false
     }
   ],
@@ -177,5 +177,748 @@
   ],
   "priceLabel": "Стоимость стекла",
   "catalogRegressionPassed": true,
-  "catalogResponsiveChecks": 20
+  "catalogResponsiveChecks": 20,
+  "backLinkChecks": {
+    "passed": true,
+    "navigation": "local Audi Q8 catalogue",
+    "navigationPassed": true,
+    "layouts": [
+      {
+        "height": 32,
+        "previousHeight": 68,
+        "previousWidth": 177.125,
+        "font": "16px",
+        "border": "0px",
+        "overflow": false,
+        "linkWidth": 141.125,
+        "viewport": 1920
+      },
+      {
+        "height": 32,
+        "previousHeight": 68,
+        "previousWidth": 177.125,
+        "font": "16px",
+        "border": "0px",
+        "overflow": false,
+        "linkWidth": 141.125,
+        "viewport": 1440
+      },
+      {
+        "height": 32,
+        "previousHeight": 68,
+        "previousWidth": 177.125,
+        "font": "16px",
+        "border": "0px",
+        "overflow": false,
+        "linkWidth": 141.125,
+        "viewport": 1280
+      },
+      {
+        "height": 32,
+        "previousHeight": 42,
+        "previousWidth": 177.125,
+        "font": "16px",
+        "border": "0px",
+        "overflow": false,
+        "linkWidth": 141.125,
+        "viewport": 768
+      },
+      {
+        "height": 32,
+        "previousHeight": 42,
+        "previousWidth": 177.125,
+        "font": "16px",
+        "border": "0px",
+        "overflow": false,
+        "linkWidth": 141.125,
+        "viewport": 390
+      },
+      {
+        "height": 32,
+        "previousHeight": 42,
+        "previousWidth": 177.125,
+        "font": "16px",
+        "border": "0px",
+        "overflow": false,
+        "linkWidth": 141.125,
+        "viewport": 320
+      }
+    ]
+  },
+  "imageBlockChecks": {
+    "passed": true,
+    "desktopImageBottomMatchesPriceAndCharacteristics": true,
+    "photoContainedWithoutCrop": true,
+    "tabletAndMobileSizePreserved": true,
+    "compactBackLinkPreserved": true,
+    "layouts": [
+      {
+        "mode": "install",
+        "viewport": 1920,
+        "image": {
+          "x": 150,
+          "y": 406.96875,
+          "width": 442,
+          "height": 502,
+          "bottom": 908.96875
+        },
+        "price": {
+          "x": 622,
+          "y": 460.96875,
+          "width": 598,
+          "height": 448,
+          "bottom": 908.96875
+        },
+        "specs": {
+          "x": 1250,
+          "y": 460.96875,
+          "width": 520,
+          "height": 448,
+          "bottom": 908.96875
+        },
+        "back": {
+          "x": 150,
+          "y": 236.96875,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 268.96875
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "glass",
+        "viewport": 1920,
+        "image": {
+          "x": 150,
+          "y": 406.96875,
+          "width": 442,
+          "height": 502,
+          "bottom": 908.96875
+        },
+        "price": {
+          "x": 622,
+          "y": 460.96875,
+          "width": 598,
+          "height": 448,
+          "bottom": 908.96875
+        },
+        "specs": {
+          "x": 1250,
+          "y": 460.96875,
+          "width": 520,
+          "height": 448,
+          "bottom": 908.96875
+        },
+        "back": {
+          "x": 150,
+          "y": 236.96875,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 268.96875
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "install",
+        "viewport": 1718,
+        "image": {
+          "x": 49,
+          "y": 403.09375,
+          "width": 442,
+          "height": 502,
+          "bottom": 905.09375
+        },
+        "price": {
+          "x": 521,
+          "y": 457.09375,
+          "width": 598,
+          "height": 448,
+          "bottom": 905.09375
+        },
+        "specs": {
+          "x": 1149,
+          "y": 457.09375,
+          "width": 520,
+          "height": 448,
+          "bottom": 905.09375
+        },
+        "back": {
+          "x": 49,
+          "y": 233.09375,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 265.09375
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "glass",
+        "viewport": 1718,
+        "image": {
+          "x": 49,
+          "y": 403.09375,
+          "width": 442,
+          "height": 502,
+          "bottom": 905.09375
+        },
+        "price": {
+          "x": 521,
+          "y": 457.09375,
+          "width": 598,
+          "height": 448,
+          "bottom": 905.09375
+        },
+        "specs": {
+          "x": 1149,
+          "y": 457.09375,
+          "width": 520,
+          "height": 448,
+          "bottom": 905.09375
+        },
+        "back": {
+          "x": 49,
+          "y": 233.09375,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 265.09375
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "install",
+        "viewport": 1440,
+        "image": {
+          "x": 75,
+          "y": 371.140625,
+          "width": 348.5,
+          "height": 502,
+          "bottom": 873.140625
+        },
+        "price": {
+          "x": 453.5,
+          "y": 425.140625,
+          "width": 471.5,
+          "height": 448,
+          "bottom": 873.140625
+        },
+        "specs": {
+          "x": 955,
+          "y": 425.140625,
+          "width": 410,
+          "height": 448,
+          "bottom": 873.140625
+        },
+        "back": {
+          "x": 75,
+          "y": 201.140625,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 233.140625
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "glass",
+        "viewport": 1440,
+        "image": {
+          "x": 75,
+          "y": 371.140625,
+          "width": 348.5,
+          "height": 502,
+          "bottom": 873.140625
+        },
+        "price": {
+          "x": 453.5,
+          "y": 425.140625,
+          "width": 471.5,
+          "height": 448,
+          "bottom": 873.140625
+        },
+        "specs": {
+          "x": 955,
+          "y": 425.140625,
+          "width": 410,
+          "height": 448,
+          "bottom": 873.140625
+        },
+        "back": {
+          "x": 75,
+          "y": 201.140625,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 233.140625
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "install",
+        "viewport": 1280,
+        "image": {
+          "x": 70,
+          "y": 367.265625,
+          "width": 306,
+          "height": 542,
+          "bottom": 909.265625
+        },
+        "price": {
+          "x": 406,
+          "y": 421.265625,
+          "width": 414,
+          "height": 488,
+          "bottom": 909.265625
+        },
+        "specs": {
+          "x": 850,
+          "y": 421.265625,
+          "width": 360,
+          "height": 488,
+          "bottom": 909.265625
+        },
+        "back": {
+          "x": 70,
+          "y": 197.265625,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 229.265625
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "glass",
+        "viewport": 1280,
+        "image": {
+          "x": 70,
+          "y": 367.265625,
+          "width": 306,
+          "height": 542,
+          "bottom": 909.265625
+        },
+        "price": {
+          "x": 406,
+          "y": 421.265625,
+          "width": 414,
+          "height": 488,
+          "bottom": 909.265625
+        },
+        "specs": {
+          "x": 850,
+          "y": 421.265625,
+          "width": 360,
+          "height": 488,
+          "bottom": 909.265625
+        },
+        "back": {
+          "x": 70,
+          "y": 197.265625,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 229.265625
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "install",
+        "viewport": 1171,
+        "image": {
+          "x": 15.5,
+          "y": 360.671875,
+          "width": 306,
+          "height": 542,
+          "bottom": 902.671875
+        },
+        "price": {
+          "x": 351.5,
+          "y": 414.671875,
+          "width": 414,
+          "height": 488,
+          "bottom": 902.671875
+        },
+        "specs": {
+          "x": 795.5,
+          "y": 414.671875,
+          "width": 360,
+          "height": 488,
+          "bottom": 902.671875
+        },
+        "back": {
+          "x": 15.5,
+          "y": 190.671875,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 222.671875
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "glass",
+        "viewport": 1171,
+        "image": {
+          "x": 15.5,
+          "y": 360.671875,
+          "width": 306,
+          "height": 542,
+          "bottom": 902.671875
+        },
+        "price": {
+          "x": 351.5,
+          "y": 414.671875,
+          "width": 414,
+          "height": 488,
+          "bottom": 902.671875
+        },
+        "specs": {
+          "x": 795.5,
+          "y": 414.671875,
+          "width": 360,
+          "height": 488,
+          "bottom": 902.671875
+        },
+        "back": {
+          "x": 15.5,
+          "y": 190.671875,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 222.671875
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgb(235, 242, 248)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "install",
+        "viewport": 1170,
+        "image": {
+          "x": 15,
+          "y": 360.5625,
+          "width": 1140,
+          "height": 320,
+          "bottom": 680.5625
+        },
+        "price": {
+          "x": 15,
+          "y": 754.5625,
+          "width": 599.0625,
+          "height": 448,
+          "bottom": 1202.5625
+        },
+        "specs": {
+          "x": 634.0625,
+          "y": 754.5625,
+          "width": 520.9375,
+          "height": 448,
+          "bottom": 1202.5625
+        },
+        "back": {
+          "x": 15,
+          "y": 190.5625,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 222.5625
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgba(0, 0, 0, 0)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "glass",
+        "viewport": 1170,
+        "image": {
+          "x": 15,
+          "y": 361.5625,
+          "width": 1140,
+          "height": 320,
+          "bottom": 681.5625
+        },
+        "price": {
+          "x": 15,
+          "y": 755.5625,
+          "width": 599.0625,
+          "height": 448,
+          "bottom": 1203.5625
+        },
+        "specs": {
+          "x": 634.0625,
+          "y": 755.5625,
+          "width": 520.9375,
+          "height": 448,
+          "bottom": 1203.5625
+        },
+        "back": {
+          "x": 15,
+          "y": 191.5625,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 223.5625
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgba(0, 0, 0, 0)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "install",
+        "viewport": 768,
+        "image": {
+          "x": 15,
+          "y": 426.6875,
+          "width": 737.984375,
+          "height": 320,
+          "bottom": 746.6875
+        },
+        "price": {
+          "x": 15,
+          "y": 820.6875,
+          "width": 384.03125,
+          "height": 512,
+          "bottom": 1332.6875
+        },
+        "specs": {
+          "x": 419.03125,
+          "y": 820.6875,
+          "width": 333.953125,
+          "height": 512,
+          "bottom": 1332.6875
+        },
+        "back": {
+          "x": 15,
+          "y": 208.6875,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 240.6875
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgba(0, 0, 0, 0)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "glass",
+        "viewport": 768,
+        "image": {
+          "x": 15,
+          "y": 426.6875,
+          "width": 737.984375,
+          "height": 320,
+          "bottom": 746.6875
+        },
+        "price": {
+          "x": 15,
+          "y": 820.6875,
+          "width": 384.03125,
+          "height": 512,
+          "bottom": 1332.6875
+        },
+        "specs": {
+          "x": 419.03125,
+          "y": 820.6875,
+          "width": 333.953125,
+          "height": 512,
+          "bottom": 1332.6875
+        },
+        "back": {
+          "x": 15,
+          "y": 208.6875,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 240.6875
+        },
+        "imageFit": "contain",
+        "imageBackground": "rgba(0, 0, 0, 0)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "install",
+        "viewport": 390,
+        "image": {
+          "x": 15,
+          "y": 435.5,
+          "width": 360,
+          "height": 248.78125,
+          "bottom": 684.28125
+        },
+        "price": {
+          "x": 15,
+          "y": 784.671875,
+          "width": 360,
+          "height": 447.375,
+          "bottom": 1232.046875
+        },
+        "specs": {
+          "x": 15,
+          "y": 1252.046875,
+          "width": 360,
+          "height": 447,
+          "bottom": 1699.046875
+        },
+        "back": {
+          "x": 15,
+          "y": 249.5,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 281.5
+        },
+        "imageFit": "cover",
+        "imageBackground": "rgba(0, 0, 0, 0)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "glass",
+        "viewport": 390,
+        "image": {
+          "x": 15,
+          "y": 435.5,
+          "width": 360,
+          "height": 248.78125,
+          "bottom": 684.28125
+        },
+        "price": {
+          "x": 15,
+          "y": 784.671875,
+          "width": 360,
+          "height": 415.375,
+          "bottom": 1200.046875
+        },
+        "specs": {
+          "x": 15,
+          "y": 1220.046875,
+          "width": 360,
+          "height": 447,
+          "bottom": 1667.046875
+        },
+        "back": {
+          "x": 15,
+          "y": 249.5,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 281.5
+        },
+        "imageFit": "cover",
+        "imageBackground": "rgba(0, 0, 0, 0)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "install",
+        "viewport": 320,
+        "image": {
+          "x": 15,
+          "y": 463,
+          "width": 290,
+          "height": 203,
+          "bottom": 666
+        },
+        "price": {
+          "x": 15,
+          "y": 765,
+          "width": 290,
+          "height": 491.890625,
+          "bottom": 1256.890625
+        },
+        "specs": {
+          "x": 15,
+          "y": 1276.890625,
+          "width": 290,
+          "height": 519,
+          "bottom": 1795.890625
+        },
+        "back": {
+          "x": 15,
+          "y": 249,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 281
+        },
+        "imageFit": "cover",
+        "imageBackground": "rgba(0, 0, 0, 0)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      },
+      {
+        "mode": "glass",
+        "viewport": 320,
+        "image": {
+          "x": 15,
+          "y": 463,
+          "width": 290,
+          "height": 203,
+          "bottom": 666
+        },
+        "price": {
+          "x": 15,
+          "y": 765,
+          "width": 290,
+          "height": 459.890625,
+          "bottom": 1224.890625
+        },
+        "specs": {
+          "x": 15,
+          "y": 1244.890625,
+          "width": 290,
+          "height": 519,
+          "bottom": 1763.890625
+        },
+        "back": {
+          "x": 15,
+          "y": 249,
+          "width": 141.125,
+          "height": 32,
+          "bottom": 281
+        },
+        "imageFit": "cover",
+        "imageBackground": "rgba(0, 0, 0, 0)",
+        "backFont": "16px",
+        "loaded": true,
+        "overflow": false
+      }
+    ],
+    "javascriptErrors": []
+  }
 }
