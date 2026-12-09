@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-aligned-image-20261209'
+VERSION='product-pages-20261209'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')
@@ -40,6 +40,13 @@ def enhance_product(soup,rel):
  wrapper.append(steps)
  centers=soup.select_one('.cr-native-product .departments').find_parent('div',class_='base-wrapper')
  centers.insert_after(wrapper)
+ # Replace the lower introductory text with the homepage callback block.
+ questions=BeautifulSoup((ROOT/'tools/product_questions.html.txt').read_text().replace('{{ROOT}}',rel),'html.parser').select_one('#cr-product-questions')
+ old_questions=soup.select_one('#cr-product-questions')
+ seo=soup.select_one('.cr-native-product .seo')
+ if seo:seo.find_parent('div',class_='base-wrapper').replace_with(questions)
+ elif old_questions:old_questions.replace_with(questions)
+ else:soup.select_one('.cr-native-product').append(questions)
  # Use the original short service form. Associate its separate consent with the form.
  modal=soup.select_one('#serviceRegistrationModalMini')
  form=modal.select_one('form');form['id']='product-service-registration-form'
@@ -53,8 +60,14 @@ def attach_resources(soup,rel):
  native=soup.new_tag('link',rel='stylesheet',href=rel+'assets/product-replacement-native.css?v='+VERSION,attrs={'data-product-layouts-resource':'true','data-cro-resource':'true'})
  css=soup.new_tag('link',rel='stylesheet',href=rel+'assets/product-layouts.css?v='+VERSION,attrs={'data-product-layouts-resource':'true','data-cro-resource':'true'})
  soup.head.append(native);soup.head.append(css)
+ for script in soup.select('script[src]'):
+  if script['src'].split('?')[0].endswith(('/assets/catalog-experience.js','/assets/product-native.js')):
+   script['src']=script['src'].split('?')[0]+'?v='+VERSION
 
 if __name__=='__main__':
- target=ROOT/PRODUCT;soup=BeautifulSoup(target.read_text(),'html.parser')
- enhance_product(soup,'../../');attach_resources(soup,'../../');target.write_text(str(soup))
- print('Updated product: fixed right attributes, 3 benefits, 9 original replacement steps')
+ count=0
+ for target in sorted((ROOT/'product').glob('*/index.html')):
+  soup=BeautifulSoup(target.read_text(),'html.parser')
+  if not soup.select_one('.cr-native-product'):continue
+  enhance_product(soup,'../../');attach_resources(soup,'../../');target.write_text(str(soup));count+=1
+ print('Updated',count,'products: fixed right attributes, 3 benefits, 9 original replacement steps')

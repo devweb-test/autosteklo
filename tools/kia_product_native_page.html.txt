@@ -1,0 +1,930 @@
+<div class="main" id="main" style="margin-bottom: 75px; padding: 0px;">
+<div class="page">
+<div class="page-wrapper">
+<div class="breadcrumbs" itemscope="" itemtype="http://schema.org/BreadcrumbList">
+<div class="breadcrumbs-item" itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+<meta content="Главная" itemprop="name"/>
+<a class="breadcrumbs-item__text breadcrumbs-item__link" href="{{ROOT}}index.html" itemprop="item">
+            
+            Главная 
+        </a>
+<meta content="1" itemprop="position"/>
+</div>
+<div class="breadcrumbs-item" itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+<meta content="Каталог автостекол" itemprop="name"/>
+<a class="breadcrumbs-item__text breadcrumbs-item__link" href="{{ROOT}}catalog/index.html" itemprop="item">
+            
+            Каталог автостекол 
+        </a>
+<meta content="2" itemprop="position"/>
+</div>
+<div class="breadcrumbs-item" itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+<meta content="Kia" itemprop="name"/>
+<a class="breadcrumbs-item__text breadcrumbs-item__link" href="https://autosteklo.pro/catalog/kia/" itemprop="item">
+            
+            Kia 
+        </a>
+<meta content="3" itemprop="position"/>
+</div>
+<div class="breadcrumbs-item" itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+<meta content="Kia CEED" itemprop="name"/>
+<a class="breadcrumbs-item__text breadcrumbs-item__link" href="https://autosteklo.pro/catalog/kia/ceed/" itemprop="item">
+            
+            Kia CEED 
+        </a>
+<meta content="4" itemprop="position"/>
+</div>
+<div class="breadcrumbs-item" itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+<meta content="Лобовые стекла Kia CEED" itemprop="name"/>
+<a class="breadcrumbs-item__text breadcrumbs-item__link" href="https://autosteklo.pro/catalog/kia/ceed/lobovye-stekla/" itemprop="item">
+            
+            Лобовые стекла Kia CEED 
+        </a>
+<meta content="5" itemprop="position"/>
+</div>
+<div class="breadcrumbs-item" itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+<meta content="https://autosteklo.pro/product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/" itemprop="item"/>
+<span class="breadcrumbs-item__text breadcrumbs-item__current" itemprop="name">        
+            
+            KIA CEED 2006- KIA CEED 2010- Лобовое зеленое, обогрев щеток, ДД, VIN от AGC 
+        </span>
+<meta content="6" itemprop="position"/>
+</div>
+</div>
+<div content="page-content">
+<div class="product" itemscope="" itemtype="https://schema.org/Product">
+<meta content="KIA CEED 2006- KIA CEED 2010- Лобовое зеленое, обогрев щеток, ДД, VIN от AGC" itemprop="name"/>
+<meta content="More information on site" itemprop="description"/>
+<a class="product-back a-btn a-btn-outline" href="https://autosteklo.pro/catalog/kia/ceed/">
+            Назад в каталог
+        </a>
+<h1 class="product__title base__title">KIA CEED 2006- KIA CEED 2010- Лобовое зеленое, обогрев щеток, ДД, VIN от AGC Eurocode 4431AGSHMV1P</h1>
+<div class="product-content">
+<!-- <img class="product-content__img" src="/media/products/import_files/0a/0a7f53fd20c911ea9f3c7085c2ca9487_34454746d75911f08ab8047c163dd0c4.jpg" alt="KIA CEED 2006- KIA CEED 2010- Лобовое зеленое, обогрев щеток, ДД, VIN от AGC"> -->
+<img alt="KIA CEED 2006- KIA CEED 2010- Лобовое зеленое, обогрев щеток, ДД, VIN от AGC" class="product-content__img" loading="eager" src="{{ROOT}}assets/5bc7b42cce27fa700a81154c3fd1ddae-3a0af19a19f5.webp" title="KIA CEED 2006- KIA CEED 2010- Лобовое зеленое, обогрев щеток, ДД, VIN от AGC"/>
+<div class="product-content-info">
+<div class="product-content-info-top">
+<div class="product-content-info-available active">В наличии</div>
+<div class="product-content-info-top-wrap">
+<div class="product-content-info-manufacturer">
+                            Производитель:
+                            <div class="product-content-info-manufacturer-block">
+<img alt="AGC" class="product-content-info-manufacturer-block__img" loading="eager" src="{{ROOT}}assets/AGC__------f51985ab0dd4.jpg"/>
+</div>
+</div>
+<!-- вывод средней оценки товара исходя из отзывов -->
+<div class="product-content-info-rating">
+<!-- <div>рейтинг: 5.0</div> -->
+<div class="reviews-product__star">
+<div class="star">
+<svg class="star-icon full">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon full">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon full">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon full">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon full">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+</div>
+</div>
+<!-- конец вывода среднего рейтинга -->
+</div>
+</div>
+<div class="product-content-info-attrs">
+<div class="product-content-info-attrs-header">
+                        Характеристики
+                    </div>
+<div class="product-content-info-attrs-row">
+<div class="product-content-info-attrs-row__group">Марка</div>
+<div class="product-content-info-attrs-row__value"><a href="https://autosteklo.pro/catalog/kia/">KIA</a></div>
+</div>
+<div class="product-content-info-attrs-row">
+<div class="product-content-info-attrs-row__group">Модель</div>
+<div class="product-content-info-attrs-row__value"><a href="https://autosteklo.pro/catalog/kia/ceed/">CEED</a></div>
+</div>
+<div class="product-content-info-attrs-row">
+<div class="product-content-info-attrs-row__group">Год выпуска</div>
+<div class="product-content-info-attrs-row__value">2006</div>
+</div>
+<div class="product-content-info-attrs-row">
+<div class="product-content-info-attrs-row__group">Eurocode</div>
+<div class="product-content-info-attrs-row__value">4431AGSHMV1P</div>
+</div>
+<div class="product-content-info-attrs-row">
+<div class="product-content-info-attrs-row__group">Каталожный номер</div>
+<div class="product-content-info-attrs-row__value">861101H070</div>
+</div>
+</div>
+<div class="product-content-info-prices" itemprop="offers" itemscope="" itemtype="https://schema.org/Offer">
+<meta content="RUB" itemprop="priceCurrency"/>
+<link href="https://schema.org/InStock" itemprop="availability"/>
+<div class="product-content-info-prices-left">
+<div class="product-price">
+<p class="product-price__discount">12 155 ₽</p>
+<p class="product-price__default" itemprop="price">11 050 ₽</p>
+</div>
+<p class="product__service">Услуга по замене: 3 000 ₽</p>
+</div>
+<div class="product-order --product-order a-btn a-btn-red2" data-id="80261">
+<p>Заказать стекло</p>
+</div>
+</div>
+</div>
+</div>
+<div class="product-similar">
+<p class="product-similar__title base__title">Похожее стекло от других производителей</p>
+<div class="product-similar__content">
+<div class="product-similar-items">
+<div class="product-card">
+<div class="product-card-main">
+<a class="product-card-image" href="https://autosteklo.pro/product/kia-ceed-2012-2018-steklo-vetrovoe-zelenoe-vin-okno-ot-agc/">
+<div class="product-card-guarantee">
+<div class="product-card-guarantee__inner">1 год гарантия</div>
+</div>
+<img alt="KIA CEED 2012-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ -VIN ОКНО от AGC" class="product-card-image__img" loading="lazy" src="{{ROOT}}assets/ph-05c7eb3402ec.png" title="KIA CEED 2012-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ -VIN ОКНО от AGC"/>
+</a>
+<div class="product-card-content">
+<div class="product-card-content__top">
+<p class="product-card-content-available">
+                
+                    Под заказ
+                
+            </p>
+<div class="product-card__question">
+<svg class="product-card__question__icon">
+<use xlink:href="#offline-sprite-question"></use>
+</svg>
+<div class="product-card__question__inner">
+<div class="product-card__question__content">
+                        При замене стекла могут потребоваться дополнительные крепления и материалы.
+                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте
+                    </div>
+</div>
+</div>
+</div>
+<a class="product-card__title" href="https://autosteklo.pro/product/kia-ceed-2012-2018-steklo-vetrovoe-zelenoe-vin-okno-ot-agc/">
+            KIA CEED 2012-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ -VIN ОКНО от AGC
+        </a>
+<div>
+<div class="product-card-content-attr">
+<p class="product-card-content-attr__title">Производитель:</p>
+<div class="product-card-content-brand">
+<img alt="AGC" class="product-card-content-brand__img" loading="lazy" src="{{ROOT}}assets/AGC__------f51985ab0dd4.jpg"/>
+</div>
+</div>
+<div class="product-card-content-attr euro">
+<p class="product-card-content-attr__title">Eurocode:</p>
+<p class="product-card-content-eurocode">4442AGNV</p>
+</div>
+<div class="product-card-content-attr euro">
+<p class="product-card-content-attr__title">Каталожный номер:</p>
+<p class="product-card-content-eurocode">86110A2000</p>
+</div>
+<div class="product-card-content-attr">
+<p class="product-card-content-attr__title">Комплектация:</p>
+<a class="product-card-content-link" href="https://autosteklo.pro/product/kia-ceed-2012-2018-steklo-vetrovoe-zelenoe-vin-okno-ot-agc/">Окно под VIN...</a>
+</div>
+</div>
+</div>
+</div>
+<div class="product-card__order">
+<div class="product-card__prices">
+<p class="product-card__prices__none">Цена по запросу</p>
+</div>
+<div class="product-card__order__callback a-btn a-btn-outline --product-price" data-id="90926">
+                Узнать стоимость стекла
+            </div>
+<p class="product-card__replace">Услуга по замене: Цена по запросу</p>
+</div>
+</div>
+<div class="product-card">
+<div class="product-card-main">
+<a class="product-card-image" href="https://autosteklo.pro/product/kia-ceed-2012-2018-steklo-vetrovoe-zelenoe-s-obogrevom-zony-dvornikov-vin-okno-ot-fuyao/">
+<img alt="KIA CEED 2012-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ -С ОБОГРЕВОМ ЗОНЫ ДВОРНИКОВ-VIN ОКНО от Fuyao" class="product-card-image__img" loading="lazy" src="{{ROOT}}assets/ff655a0d732eee008cadd01f3a35c621-5d18c57c53ff.webp" title="KIA CEED 2012-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ -С ОБОГРЕВОМ ЗОНЫ ДВОРНИКОВ-VIN ОКНО от Fuyao"/>
+<!-- <img class="product-card-image__img" src="/media/products/import_files/40/40c8d99c20c911ea9f3c7085c2ca9487_e326957de4c511ed8a53047c163dd0c4.jpg" alt="KIA CEED 2012-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ -С ОБОГРЕВОМ ЗОНЫ ДВОРНИКОВ-VIN ОКНО от Fuyao"> -->
+</a>
+<div class="product-card-content">
+<div class="product-card-content__top">
+<p class="product-card-content-available active">
+                
+                    В наличии
+                
+            </p>
+<div class="product-card__question">
+<svg class="product-card__question__icon">
+<use xlink:href="#offline-sprite-question"></use>
+</svg>
+<div class="product-card__question__inner">
+<div class="product-card__question__content">
+                        При замене стекла могут потребоваться дополнительные крепления и материалы.
+                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте
+                    </div>
+</div>
+</div>
+</div>
+<a class="product-card__title" href="https://autosteklo.pro/product/kia-ceed-2012-2018-steklo-vetrovoe-zelenoe-s-obogrevom-zony-dvornikov-vin-okno-ot-fuyao/">
+            KIA CEED 2012-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ -С ОБОГРЕВОМ ЗОНЫ ДВОРНИКОВ-VIN ОКНО от Fuyao
+        </a>
+<div>
+<div class="product-card-content-attr">
+<p class="product-card-content-attr__title">Производитель:</p>
+<div class="product-card-content-brand">
+<img alt="Fuyao" class="product-card-content-brand__img" loading="lazy" src="{{ROOT}}assets/5267383544794182490-cabbfa785080.jpg"/>
+</div>
+</div>
+<div class="product-card-content-attr euro">
+<p class="product-card-content-attr__title">Eurocode:</p>
+<p class="product-card-content-eurocode">4442AGNHV</p>
+</div>
+<div class="product-card-content-attr euro">
+<p class="product-card-content-attr__title">Каталожный номер:</p>
+<p class="product-card-content-eurocode">86110A2130</p>
+</div>
+<div class="product-card-content-attr">
+<p class="product-card-content-attr__title">Комплектация:</p>
+<a class="product-card-content-link" href="https://autosteklo.pro/product/kia-ceed-2012-2018-steklo-vetrovoe-zelenoe-s-obogrevom-zony-dvornikov-vin-okno-ot-fuyao/">Обогрев, Окно под VIN...</a>
+</div>
+</div>
+</div>
+</div>
+<div class="product-card__order">
+<div class="product-card__prices">
+<div class="product-card__prices__main">
+                8 850 ₽
+            </div>
+<div class="product-card__prices__old">
+                        9 735 ₽
+                    </div>
+</div>
+<div class="product-card__order__main-btn a-btn a-btn-red2 --product-order" data-id="90925">
+            Заказать стекло
+            <span class="product-card__order__main-btn__description">+ с установкой</span>
+</div>
+<p class="product-card__replace">Услуга по замене: 3 500 ₽</p>
+</div>
+</div>
+<div class="product-card">
+<div class="product-card-main">
+<a class="product-card-image" href="https://autosteklo.pro/product/kia-ceed-2015-2018-steklo-vetrovoe-zelenoe-golubaia-polosa-s-obogrevom-zony-dvornikov-okno-v-shelkografii-vin-okno-izmenenie-ot-fuyao/">
+<img alt="KIA CEED 2015-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ/ГОЛУБАЯ ПОЛОСА -С ОБОГРЕВОМ ЗОНЫ ДВОРНИКОВ- ОКНО В ШЕЛКОГРАФИИ -VIN ОКНО- ИЗМЕНЕНИЕ  от Fuyao" class="product-card-image__img" loading="lazy" src="{{ROOT}}assets/ph-05c7eb3402ec.png" title="KIA CEED 2015-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ/ГОЛУБАЯ ПОЛОСА -С ОБОГРЕВОМ ЗОНЫ ДВОРНИКОВ- ОКНО В ШЕЛКОГРАФИИ -VIN ОКНО- ИЗМЕНЕНИЕ  от Fuyao"/>
+</a>
+<div class="product-card-content">
+<div class="product-card-content__top">
+<p class="product-card-content-available active">
+                
+                    В наличии
+                
+            </p>
+<div class="product-card__question">
+<svg class="product-card__question__icon">
+<use xlink:href="#offline-sprite-question"></use>
+</svg>
+<div class="product-card__question__inner">
+<div class="product-card__question__content">
+                        При замене стекла могут потребоваться дополнительные крепления и материалы.
+                        Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте
+                    </div>
+</div>
+</div>
+</div>
+<a class="product-card__title" href="https://autosteklo.pro/product/kia-ceed-2015-2018-steklo-vetrovoe-zelenoe-golubaia-polosa-s-obogrevom-zony-dvornikov-okno-v-shelkografii-vin-okno-izmenenie-ot-fuyao/">
+            KIA CEED 2015-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ/ГОЛУБАЯ ПОЛОСА -С ОБОГРЕВОМ ЗОНЫ ДВОРНИКОВ- ОКНО В ШЕЛКОГРАФИИ -VIN ОКНО- ИЗМЕНЕНИЕ  от Fuyao
+        </a>
+<div>
+<div class="product-card-content-attr">
+<p class="product-card-content-attr__title">Производитель:</p>
+<div class="product-card-content-brand">
+<img alt="Fuyao" class="product-card-content-brand__img" loading="lazy" src="{{ROOT}}assets/5267383544794182490-cabbfa785080.jpg"/>
+</div>
+</div>
+<div class="product-card-content-attr euro">
+<p class="product-card-content-attr__title">Eurocode:</p>
+<p class="product-card-content-eurocode">4442AGNBLHPV1B</p>
+</div>
+<div class="product-card-content-attr euro">
+<p class="product-card-content-attr__title">Каталожный номер:</p>
+<p class="product-card-content-eurocode">86110A2140</p>
+</div>
+</div>
+</div>
+</div>
+<div class="product-card__order">
+<div class="product-card__prices">
+<div class="product-card__prices__main">
+                9 100 ₽
+            </div>
+<div class="product-card__prices__old">
+                        10 010 ₽
+                    </div>
+</div>
+<div class="product-card__order__main-btn a-btn a-btn-red2 --product-order" data-id="90923">
+            Заказать стекло
+            <span class="product-card__order__main-btn__description">+ с установкой</span>
+</div>
+<p class="product-card__replace">Услуга по замене: 3 500 ₽</p>
+</div>
+</div>
+</div>
+<div class="product-similar-side">
+<div class="product-similar-side-item">
+<div class="product-similar-side__head">
+<svg class="product-similar-side__icon">
+<use xlink:href="#offline-sprite-logo_mini"></use>
+</svg>
+<p class="product-similar-side__title">Экономия времени</p>
+</div>
+<p class="product-similar-side__content">
+                                У нас нет скрытых комиссий или накруток — Вы всегда знаете, за что и сколько платите. Являясь надежным партнером ведущих производителей автомобильного стекла, мы стабильно держим цены на приемлемом уровне
+                            </p>
+</div>
+<div class="product-similar-side-item">
+<div class="product-similar-side__head">
+<svg class="product-similar-side__icon">
+<use xlink:href="#offline-sprite-logo_mini"></use>
+</svg>
+<p class="product-similar-side__title">Заботимся о вашей безопасности</p>
+</div>
+<p class="product-similar-side__content">
+                                Используем герметики, соответствующие американскому стандарту FMVSS 212/208 (США)  — не снижают прочность кузова и выдерживают сработавшую подушку безопасности, в отличие от большинства аналогов. Автомобиль можно эксплуатировать сразу после установки стекла.
+                            </p>
+</div>
+<div class="product-similar-side-item">
+<div class="product-similar-side__head">
+<svg class="product-similar-side__icon">
+<use xlink:href="#offline-sprite-logo_mini"></use>
+</svg>
+<p class="product-similar-side__title">Расширенная гарантия</p>
+</div>
+<p class="product-similar-side__content">
+                                На стекла производства AGC действует расширенная гарантия (1 год): замените автостекло марки AGC, а при повторном обращении, второе получите бесплатно. Гарантия на работы от Автостекла до 3 лет
+                            </p>
+</div>
+</div>
+</div>
+</div>
+<div class="base-wrapper">
+<div class="additional base-container">
+<p class="base__title">Дополнительные услуги</p>
+<p class="additional__description">
+</p>
+<div class="additional-selected" style="display: none;">
+<img alt="additional service image" class="additional-selected__img" id="additionalSI" loading="lazy" src="{{ROOT}}assets/ph-05c7eb3402ec.png"/>
+<div class="additional-selected-content">
+<div class="additional-selected-content__info">
+<p class="additional-selected__title" id="additionalTitle">...</p>
+<p class="additional-selected__description" id="additionalDescription">
+                        ...
+                    </p>
+</div>
+<a class="additional-selected__btn a-btn a-btn-red2" href="#" id="additionalBtn">Узнать подробнее</a>
+</div>
+</div>
+<div class="additional-slider">
+<div class="swiper-wrapper">
+<a class="additional-slider-slide swiper-slide additional-slide" data-id="10" data-index="0" href="https://autosteklo.pro/dopolnitelnye-uslugi/udalennoe-uregulirovanie-ubytkov/">
+<div class="additional-slide__title">
+<img alt="Удаленное урегулирование убытков" class="additional-slider__img js_lazy-load" height="112" loading="lazy" src="{{ROOT}}assets/6641af5e699d37743d36b904863aaad5-e1952e6ec876.webp" width="200"/>
+<p class="additional-slider__title">Удаленное урегулирование убытков</p>
+</div>
+<div class="additional-slide__text">
+<span>
+                                    
+                                        Удаленное урегулирование убытков – востребованная услуга от сети установочных центров «Автостекла». Мы ценим время клиентов, поэтому стремимся максимально упростить процесс ремонта и замены автомобильного стекла по КАСКО
+                                    
+                                </span>
+</div>
+</a>
+<a class="additional-slider-slide swiper-slide additional-slide" data-id="11" data-index="1" href="https://autosteklo.pro/dopolnitelnye-uslugi/nanesenie-antidozhd/">
+<div class="additional-slide__title">
+<img alt="Нанесение Антидождь" class="additional-slider__img js_lazy-load" height="100" loading="lazy" src="{{ROOT}}assets/3c5e67c0c5bf3e611eace2c50decb2fe-f69f74775d74.webp" width="200"/>
+<p class="additional-slider__title">Нанесение Антидождь</p>
+</div>
+<div class="additional-slide__text">
+<span>
+                                    
+                                        Установочный центр «Автостекла» оказывает услуги по нанесению гидрофобного покрытия на стекло автомобиля, улучшающего видимость в дождливую погоду. Предоставляем гарантию на все виды работ.
+                                    
+                                </span>
+</div>
+</a>
+<a class="additional-slider-slide swiper-slide additional-slide" data-id="12" data-index="2" href="https://autosteklo.pro/dopolnitelnye-uslugi/zamena-stekloochistitelej/">
+<div class="additional-slide__title">
+<img alt="Замена стеклоочистителей" class="additional-slider__img js_lazy-load" height="133" loading="lazy" src="{{ROOT}}assets/01684c95b0362efda2a123d2dba721a9-607bfefe0173.webp" width="199"/>
+<p class="additional-slider__title">Замена стеклоочистителей</p>
+</div>
+<div class="additional-slide__text">
+<span>
+                                    
+                                        Установочный центр «Автостекла» предлагает замену щеток стеклоочистителей (дворников) в Ярославле. Эта услуга особенно важна при установке нового лобового стекла. Предоставляем гарантию на все выполненные работы.
+                                    
+                                </span>
+</div>
+</a>
+<a class="additional-slider-slide swiper-slide additional-slide" data-id="14" data-index="3" href="https://autosteklo.pro/dopolnitelnye-uslugi/tonirovka-avtostekol/">
+<div class="additional-slide__title">
+<img alt="Тонировка автостекол" class="additional-slider__img js_lazy-load" height="100" loading="lazy" src="{{ROOT}}assets/cf96539665468e147271d9842513f93a-5c42c3001524.webp" width="200"/>
+<p class="additional-slider__title">Тонировка автостекол</p>
+</div>
+<div class="additional-slide__text">
+<span>
+                                    
+                                        В установочном центре «Автостекла» в Ярославле вам установят тонировку автостекол в соответствиями со всеми ГОСТами. Используем только проверенные бренды тонировочной пленки.
+                                    
+                                </span>
+</div>
+</a>
+<a class="additional-slider-slide swiper-slide additional-slide" data-id="16" data-index="4" href="https://autosteklo.pro/dopolnitelnye-uslugi/mobilnyj-servis/">
+<div class="additional-slide__title">
+<img alt="Мобильный сервис" class="additional-slider__img js_lazy-load" height="150" loading="lazy" src="{{ROOT}}assets/f5bc390a142d99be8789c9030749d43b-89b9fd406c4b.webp" width="200"/>
+<p class="additional-slider__title">Мобильный сервис</p>
+</div>
+<div class="additional-slide__text">
+<span>
+                                    
+                                        Услуга мобильный сервис в Ярославле — это проведение ремонтных работ силами выездной бригады, которая приедет для замены стекла оперативно и точно по указанному вами адресу.
+                                    
+                                </span>
+</div>
+</a>
+<a class="additional-slider-slide swiper-slide additional-slide" data-id="17" data-index="5" href="https://autosteklo.pro/dopolnitelnye-uslugi/polirovka-avtostekol/">
+<div class="additional-slide__title">
+<img alt="Полировка автостекол" class="additional-slider__img js_lazy-load" height="85" loading="lazy" src="{{ROOT}}assets/a2516d282ea29378786321be8f9c9413-ef8f8b7b7509.webp" width="200"/>
+<p class="additional-slider__title">Полировка автостекол</p>
+</div>
+<div class="additional-slide__text">
+<span>
+                                    
+                                        Полировка автостекол в Ярославле — востребованная услуга, позволяющая восстановить прозрачность, избавившись от помутнения и царапин. Гарантируем, что после полировки на стекле не появится искажения.
+                                    
+                                </span>
+</div>
+</a>
+<a class="additional-slider-slide swiper-slide additional-slide" data-id="18" data-index="6" href="https://autosteklo.pro/dopolnitelnye-uslugi/bronirovanie-far/">
+<div class="additional-slide__title">
+<img alt="Бронирование фар автомобиля" class="additional-slider__img js_lazy-load" height="134" loading="lazy" src="{{ROOT}}assets/8e4319e083c259127606f1f72859ef1b-fa5511a60037.webp" width="200"/>
+<p class="additional-slider__title">Бронирование фар автомобиля</p>
+</div>
+<div class="additional-slide__text">
+<span>
+                                    
+                                        Установочный центр «Автостекла» в Ярославле предлагает услуги по бронированию фар пленкой по привлекательным ценам. Используем только проверенные бренды. Предоставляем гарантию..
+                                    
+                                </span>
+</div>
+</a>
+<a class="additional-slider-slide swiper-slide additional-slide" data-id="19" data-index="7" href="https://autosteklo.pro/dopolnitelnye-uslugi/regulirovka-far/">
+<div class="additional-slide__title">
+<img alt="Регулировка фар" class="additional-slider__img js_lazy-load" height="150" loading="lazy" src="{{ROOT}}assets/1066cb142bd6dcc797c32556bfbf670e-2221677edcde.webp" width="200"/>
+<p class="additional-slider__title">Регулировка фар</p>
+</div>
+<div class="additional-slide__text">
+<span>
+                                    
+                                        Качественная регулировка фар позволяет добиться оптимального освещения дороги и повысить безопасность движения. Наши специалисты точно настраивают световой поток в соответствии с установленными требованиями, обеспечивая хорошую видимость в тёмное время суток и при сложных погодных условиях.
+                                    
+                                </span>
+</div>
+</a>
+</div>
+<div class="additional-slider-scrollbar"></div>
+<div class="additional-slider__nav">
+<div class="additional-slider__nav-btn additional-slider__nav-btn--prev">
+<svg><use xlink:href="#offline-sprite-arrow_down"></use></svg>
+</div>
+<div class="additional-slider__nav-btn additional-slider__nav-btn--next">
+<svg><use xlink:href="#offline-sprite-arrow_down"></use></svg>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script defer="">try{
+    sessionStorage.setItem('additionalData', JSON.stringify({
+        
+            
+
+                10: {
+                    
+                        
+                    
+
+                    title: "Удаленное урегулирование убытков",
+                    description: "Удаленное урегулирование убытков – востребованная услуга от сети установочных центров «Автостекла». Мы ценим время клиентов, поэтому стремимся максимально упростить процесс ремонта и замены автомобильного стекла по КАСКО",
+                    raw_description1: "",
+                    raw_description2: "Удаленное урегулирование убытков – востребованная услуга от сети установочных центров «Автостекла». Мы ценим время клиентов, поэтому стремимся максимально упростить процесс ремонта и замены автомобильного стекла по КАСКО",
+                    src: "{{ROOT}}assets/--------------------------------_4-3385ae6d87ae.webp",
+                    href: "https://autosteklo.pro/dopolnitelnye-uslugi/udalennoe-uregulirovanie-ubytkov/",
+
+                },
+
+            
+
+        
+            
+
+                11: {
+                    
+                        
+                    
+
+                    title: "Нанесение Антидождь",
+                    description: "Установочный центр «Автостекла» оказывает услуги по нанесению гидрофобного покрытия на стекло автомобиля, улучшающего видимость в дождливую погоду. Предоставляем гарантию на все виды работ.",
+                    raw_description1: "",
+                    raw_description2: "Установочный центр «Автостекла» оказывает услуги по нанесению гидрофобного покрытия на стекло автомобиля, улучшающего видимость в дождливую погоду. Предоставляем гарантию на все виды работ.",
+                    src: "{{ROOT}}assets/banner-antidozhd-519075376798.webp",
+                    href: "https://autosteklo.pro/dopolnitelnye-uslugi/nanesenie-antidozhd/",
+
+                },
+
+            
+
+        
+            
+
+                12: {
+                    
+                        
+                    
+
+                    title: "Замена стеклоочистителей",
+                    description: "Установочный центр «Автостекла» предлагает замену щеток стеклоочистителей (дворников) в Ярославле. Эта услуга особенно важна при установке нового лобового стекла. Предоставляем гарантию на все выполненные работы.",
+                    raw_description1: "",
+                    raw_description2: "Установочный центр «Автостекла» предлагает замену щеток стеклоочистителей (дворников) в ||city1||. Эта услуга особенно важна при установке нового лобового стекла. Предоставляем гарантию на все выполненные работы.",
+                    src: "{{ROOT}}assets/zamena_chetok_11zon-632db7768fe8.webp",
+                    href: "https://autosteklo.pro/dopolnitelnye-uslugi/zamena-stekloochistitelej/",
+
+                },
+
+            
+
+        
+            
+
+                14: {
+                    
+                        
+                    
+
+                    title: "Тонировка автостекол",
+                    description: "В установочном центре «Автостекла» в Ярославле вам установят тонировку автостекол в соответствиями со всеми ГОСТами. Используем только проверенные бренды тонировочной пленки.",
+                    raw_description1: "",
+                    raw_description2: "В установочном центре «Автостекла» в ||city1|| вам установят тонировку автостекол в соответствиями со всеми ГОСТами. Используем только проверенные бренды тонировочной пленки.",
+                    src: "{{ROOT}}assets/banner-tonirovka_1_11zon-8a7f6137843f.webp",
+                    href: "https://autosteklo.pro/dopolnitelnye-uslugi/tonirovka-avtostekol/",
+
+                },
+
+            
+
+        
+            
+
+                16: {
+                    
+                        
+                    
+
+                    title: "Мобильный сервис",
+                    description: "Услуга мобильный сервис в Ярославле — это проведение ремонтных работ силами выездной бригады, которая приедет для замены стекла оперативно и точно по указанному вами адресу.",
+                    raw_description1: "",
+                    raw_description2: "Услуга мобильный сервис в ||city1|| — это проведение ремонтных работ силами выездной бригады, которая приедет для замены стекла оперативно и точно по указанному вами адресу.",
+                    src: "{{ROOT}}assets/zamena-avtostekol_1_11zon-95625fe18531.webp",
+                    href: "https://autosteklo.pro/dopolnitelnye-uslugi/mobilnyj-servis/",
+
+                },
+
+            
+
+        
+            
+
+                17: {
+                    
+                        
+                    
+
+                    title: "Полировка автостекол",
+                    description: "Полировка автостекол в Ярославле — востребованная услуга, позволяющая восстановить прозрачность, избавившись от помутнения и царапин. Гарантируем, что после полировки на стекле не появится искажения.",
+                    raw_description1: "",
+                    raw_description2: "Полировка автостекол в ||city1|| — востребованная услуга, позволяющая восстановить прозрачность, избавившись от помутнения и царапин. Гарантируем, что после полировки на стекле не появится искажения.",
+                    src: "{{ROOT}}assets/5397699720211273365_l2WGm8l-b53e8bc47df4.webp",
+                    href: "https://autosteklo.pro/dopolnitelnye-uslugi/polirovka-avtostekol/",
+
+                },
+
+            
+
+        
+            
+
+                18: {
+                    
+                        
+                    
+
+                    title: "Бронирование фар автомобиля",
+                    description: "Установочный центр «Автостекла» в Ярославле предлагает услуги по бронированию фар пленкой по привлекательным ценам. Используем только проверенные бренды. Предоставляем гарантию..",
+                    raw_description1: "",
+                    raw_description2: "Установочный центр «Автостекла» в ||city1|| предлагает услуги по бронированию фар пленкой по привлекательным ценам. Используем только проверенные бренды. Предоставляем гарантию..",
+                    src: "{{ROOT}}assets/bronirovanie_1_11zon-4c582ddd83f9.webp",
+                    href: "https://autosteklo.pro/dopolnitelnye-uslugi/bronirovanie-far/",
+
+                },
+
+            
+
+        
+            
+
+                19: {
+                    
+                        
+                    
+
+                    title: "Регулировка фар",
+                    description: "Качественная регулировка фар позволяет добиться оптимального освещения дороги и повысить безопасность движения. Наши специалисты точно настраивают световой поток в соответствии с установленными требованиями, обеспечивая хорошую видимость в тёмное время суток и при сложных погодных условиях.",
+                    raw_description1: "",
+                    raw_description2: "Качественная регулировка фар позволяет добиться оптимального освещения дороги и повысить безопасность движения. Наши специалисты точно настраивают световой поток в соответствии с установленными требованиями, обеспечивая хорошую видимость в тёмное время суток и при сложных погодных условиях.",
+                    src: "{{ROOT}}assets/regulirovka-far-2-b0c70a59e1bc.webp",
+                    href: "https://autosteklo.pro/dopolnitelnye-uslugi/regulirovka-far/",
+
+                },
+
+            
+
+        
+    }))
+}catch(e){console.warn("Local demo state unavailable",e);}</script>
+<!-- блок отзывы -->
+<div class="reviews-product">
+<p class="reviews-product__title base__title">Отзывы</p>
+<div class="reviews-product__wrap">
+<!-- форма отправки -->
+<div>
+<form action="https://autosteklo.pro/review/" class="reviews-product__form" data-product="80261" method="post">
+
+<p class="reviews-product__subtitle">Добавить отзыв</p>
+<input name="product" type="hidden" value="80261"/>
+<input class="form-group__input" name="name" placeholder="Ваше имя" required="" type="text"/>
+<input class="form-group__input" name="email" placeholder="Email" required="" type="email"/>
+<p class="reviews-product__subtitle">Оцените</p>
+<div class="reviews-product__rating" id="rating-stars">
+<input id="rating-value" name="rating" type="hidden" value="5"/>
+<div class="star" data-value="1">
+<svg class="star-icon active"><use xlink:href="#offline-sprite-star"></use></svg>
+</div>
+<div class="star" data-value="2">
+<svg class="star-icon active"><use xlink:href="#offline-sprite-star"></use></svg>
+</div>
+<div class="star" data-value="3">
+<svg class="star-icon active"><use xlink:href="#offline-sprite-star"></use></svg>
+</div>
+<div class="star" data-value="4">
+<svg class="star-icon active"><use xlink:href="#offline-sprite-star"></use></svg>
+</div>
+<div class="star" data-value="5">
+<svg class="star-icon active"><use xlink:href="#offline-sprite-star"></use></svg>
+</div>
+</div>
+<textarea class="form-group__input form-group__textarea" name="text" placeholder="Текст отзыва" required=""></textarea>
+<span class="reviews-product__wrap-checkbox">
+<label class="custom-checkbox">
+<input class="reviews-product__checkbox agree-checkbox" required="" type="checkbox"/>
+<span class="checkmark"></span>
+<span class="reviews-product__text-checkbox">Нажимая на кнопку вы даёте согласие <br/> <a href="https://autosteklo.pro/personal-data/" target="_blank"> на обработку персональных данных</a></span>
+</label>
+</span>
+<div class="reviews-product__thanks d-none">
+<span class="reviews-product__thanks-title">Благодарим за отзыв!</span>
+<p>Ваше мнение очень важно для нас</p>
+</div>
+<button class="a-btn a-btn-red2 btn-disabled" type="submit">Оставить отзыв</button>
+</form>
+</div>
+<!-- сами отзывы -->
+<div class="reviews-product__reviews" id="reviews-container">
+<div class="reviews-product__review">
+<div class="reviews-product__review-info">
+<span class="reviews-product__name">Анатолий</span>
+<div class="reviews-product__star">
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+</div>
+<span class="reviews-product__date">22-06-2026</span>
+</div>
+<p class="reviews-product__text">Поменял стекло, очень доволен результатом! Всё сделали чётко, быстро, без нареканий. Видно, что мастера опытные, не первый год в деле. Приятное обслуживание, цена адекватная. Теперь, если что – только сюда!</p>
+</div>
+<div class="reviews-product__review">
+<div class="reviews-product__review-info">
+<span class="reviews-product__name">Михаил</span>
+<div class="reviews-product__star">
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+</div>
+<span class="reviews-product__date">06-12-2025</span>
+</div>
+<p class="reviews-product__text">Записался на замену стекла, всё сделали на высшем уровне! Работают быстро, без суеты, стекло встало идеально ровно. Видно, что мастера с опытом, уделяют внимание деталям. Работой остался очень доволен, теперь только сюда. Отличный сервис!</p>
+</div>
+<div class="reviews-product__review">
+<div class="reviews-product__review-info">
+<span class="reviews-product__name">Никита</span>
+<div class="reviews-product__star">
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+</div>
+<span class="reviews-product__date">28-11-2025</span>
+</div>
+<p class="reviews-product__text">Приехал на замену стекла, ожидал долгую работу, но ребята справились быстро. Всё сделали чисто, аккуратно, никаких следов клея. Видно, что работают профессионалы.</p>
+</div>
+<div class="reviews-product__review">
+<div class="reviews-product__review-info">
+<span class="reviews-product__name">Владислав</span>
+<div class="reviews-product__star">
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+</div>
+<span class="reviews-product__date">16-10-2025</span>
+</div>
+<p class="reviews-product__text">Обратился за заменой стекла, и не пожалел. Всё сделали аккуратно, установили идеально ровно. К тому же, мастера вежливые, всё подробно объяснили. Спасибо!</p>
+</div>
+<div class="reviews-product__review">
+<div class="reviews-product__review-info">
+<span class="reviews-product__name">Иван</span>
+<div class="reviews-product__star">
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+<div class="star">
+<svg class="star-icon active">
+<use xlink:href="#offline-sprite-star"></use>
+</svg>
+</div>
+</div>
+<span class="reviews-product__date">15-10-2025</span>
+</div>
+<p class="reviews-product__text">Быстрое обслуживание, хорошая цена, отличное качество работы. Всё сделали профессионально, стекло установили идеально. Теперь езжу спокойно, без трещин и сколов. Спасибо за отличный сервис!</p>
+</div>
+<button class="a-btn reviews-product__show-more" data-page="2" data-product="kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc">
+        Показать ещё
+    </button>
+</div>
+</div>
+</div>
+<!-- отзывы-конец -->
+</div>
+</div>
+</div>
+</div>
+<div class="base-wrapper">
+<div class="departments base-container">
+<div class="base__title">Адреса центров и мобильных бригад в городе <b>Ярославль</b></div>
+<div class="departments__description">
+            Найдите ближайший сервисный центр ремонта автостекол по вашему адресу
+        </div>
+<div class="departments-map" id="dynamicDepartmentsMap">
+<div class="departments-map-list --departments-shops">
+</div>
+<div class="departments-map__map" id="departmentsMap">
+</div>
+</div>
+</div>
+</div>
+<div class="base-wrapper">
+<div class="seo base-container">
+<div class="seo__list">
+<div class="seo__item">
+<img alt="" class="seo__image" loading="lazy" src="{{ROOT}}assets/seo-b7c6328587e9.png"/>
+<div class="content-text" id="seoBlock">
+<p>Наша сеть центров Автостекла, оказывающих услуги по замене автомобильных стекол и их ремонту, предлагает владельцам транспортных средств купить автостекло в ассортименте. Установим их по цене, доступной любому водителю.</p>
+<p> </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>

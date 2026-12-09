@@ -10,7 +10,8 @@
     "https://autosteklo.pro/blog/broneplenka-ili-keramika-na-avto-chto-vybrat/": "blog/broneplenka-ili-keramika-na-avto-chto-vybrat/index.html",
     "https://autosteklo.pro/blog/kak-vybrat-lobovoe-steklo-dlya-avtomobilya-i-prove/": "blog/kak-vybrat-lobovoe-steklo-dlya-avtomobilya-i-prove/index.html",
     "https://autosteklo.pro/catalog/bmw/": "catalog/bmw/index.html",
-    "https://autosteklo.pro/catalog/bmw/3-series/": "catalog/bmw/3-series/index.html"
+    "https://autosteklo.pro/catalog/bmw/3-series/": "catalog/bmw/3-series/index.html",
+    "https://autosteklo.pro/product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/": "product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/index.html"
   },
   "assets": {
     "https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;700&display=swap": "assets/source-sans-pro-99b4a2787fa4.css",
@@ -388,7 +389,9 @@
     "https://autosteklo.pro/media/cache/dc/84/dc8429e6eb94c4178d1f32e8a472376a.webp": "assets/replacement-step-06-a96990238570.webp",
     "https://autosteklo.pro/media/cache/82/35/82355ed9d1e486849cbe3f06b643d1ce.webp": "assets/replacement-step-07-c5ef5de27e33.webp",
     "https://autosteklo.pro/media/cache/08/0a/080ab1acb0ed6ae2669bf3aed7151c42.webp": "assets/replacement-step-08-68fd63b2c7f3.webp",
-    "https://autosteklo.pro/media/cache/2d/0d/2d0db10882acab0116ec8a30b4cf11a7.webp": "assets/replacement-step-09-cf410643515e.webp"
+    "https://autosteklo.pro/media/cache/2d/0d/2d0db10882acab0116ec8a30b4cf11a7.webp": "assets/replacement-step-09-cf410643515e.webp",
+    "https://autosteklo.pro/media/cache/5b/c7/5bc7b42cce27fa700a81154c3fd1ddae.webp": "assets/5bc7b42cce27fa700a81154c3fd1ddae-3a0af19a19f5.webp",
+    "https://autosteklo.pro/media/cache/ff/65/ff655a0d732eee008cadd01f3a35c621.webp": "assets/ff655a0d732eee008cadd01f3a35c621-5d18c57c53ff.webp"
   },
   "failed": {}
 }

@@ -255,3 +255,8 @@ bmw_builder=ROOT/'tools/apply_bmw_experience.py'
 if bmw_builder.exists():
     import runpy
     runpy.run_path(str(bmw_builder),run_name='__main__')
+
+kia_builder=ROOT/'tools/apply_kia_product.py'
+if kia_builder.exists():
+    import runpy
+    runpy.run_path(str(kia_builder),run_name='__main__')

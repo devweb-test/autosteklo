@@ -1,0 +1,32 @@
+<div class="questions" id="cr-product-questions">
+<div class="base-wrapper">
+<div class="questions__container base-container --cb-form-block">
+<img alt="autosteklo.pro" class="questions__car js_lazy-load" data-src="{{ROOT}}assets/55617b05705e669a591e7aeb3af25aeb-da15c5632546.webp" loading="eager" src="{{ROOT}}assets/55617b05705e669a591e7aeb3af25aeb-da15c5632546.webp"/>
+<div class="questions__content">
+<p class="questions__title">
+                    Остались вопросы?
+                </p>
+<p class="questions__description">
+                    Мы перезвоним и детально вас проконсультируем
+                </p>
+<form action="#" class="questions-form --cb-form" data-offline-form="true" id="product-questions-form">
+<input name="dataFormName" type="hidden" value="Форма остались вопросы"/>
+<input name="event" type="hidden" value="form_zakazZvonok"/>
+<div class="questions-form-input form-input">
+<input class="questions-form-input__input form-input__input" name="name" placeholder="Ваше имя" required="" type="text"/>
+</div>
+<div class="questions-form-input questions-form-input_phone form-input">
+<input class="questions-form-input__input form-input__input" name="phone" placeholder="+7 (___) ___-__-__" required="" type="tel"/>
+</div>
+<button class="questions-form__btn a-btn a-btn-black --cb-form__btn btn-disabled disabled" disabled="" type="submit">
+                        Отправить заявку
+                    </button>
+</form>
+<p class="questions__personal">
+<input aria-label="Я согласен(на) на обработку моих персональных данных" class="agree-checkbox" form="product-questions-form" id="product-questions-consent" name="consent" required="" type="checkbox"/>
+                    Я согласен(на) на  <a class="question-personal__link" href="https://autosteklo.pro/personal-data/">обработку моих персональных данных</a>
+</p>
+</div>
+</div>
+</div>
+</div>

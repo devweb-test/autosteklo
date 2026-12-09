@@ -3,7 +3,9 @@
   'use strict';
   const root = document.querySelector('.cr-root');
   if (!root || !window.CRO_DATA) return;
-  const data = window.CRO_DATA, base = root.dataset.root, kind = root.dataset.kind;
+  const productSnapshot = document.querySelector('#cr-product-data');
+  const data = productSnapshot ? {...window.CRO_DATA,...JSON.parse(productSnapshot.textContent)} : window.CRO_DATA;
+  const base = root.dataset.root, kind = root.dataset.kind;
   const nativeProducts = data.nativeProducts?.[root.dataset.nativeProducts] || data.brandProducts;
   const nativeGeneration = kind === 'generation' ? window.CRO_GENERATION : null;
   const nativeProduct = kind === 'product' && root.classList.contains('cr-native-price');
@@ -37,7 +39,7 @@
   const candidates = params.has('compare') ? params.get('compare').split(',') : read('compare') || [];
   let compared = [...new Set(candidates)].filter(id => data.products.some(p => p.id === id)).slice(0,3);
   const get = id => data.products.find(p => p.id === String(id));
-  const current = get('92644');
+  const current = get(root.dataset.productId || '92644');
   // The legacy URL key "athermal" maps to original option 8, labelled "Обогрев".
   const labels = {hud:'HUD',camera:'Камера',rain:'Датчик дождя',heating:'Пленочный обогрев',athermal:'Обогрев',vin:'Окно VIN'};
   const optionText = value => value === true ? 'Есть по каталогу' : value === false ? 'Нет по каталогу' : 'Не подтверждено';
@@ -129,7 +131,7 @@
   function renderProduct() {
     if (kind !== 'product') return;
     $('#cr-product-estimate').innerHTML = estimate(current);
-    $('[data-order="92644"]', $('.cr-buy')).textContent = actionLabel(current);
+    $('[data-order]', $('.cr-buy')).textContent = actionLabel(current);
     if ($('#cr-alternatives')) {
       const alternatives = data.products.filter(p => p.id !== current.id && p.eurocode === current.eurocode && p.oem === current.oem).sort((a,b) => (a.price ?? Infinity)-(b.price ?? Infinity));
       $('#cr-alternatives').innerHTML = alternatives.slice(0,3).map(card).join('');
@@ -149,7 +151,7 @@
       bottom.innerHTML = `<div><strong>В сравнении: ${compared.length} из 3</strong><span class="cr-small">${compared.map(id => escape(get(id).brand)).join(' · ')}</span></div><button type="button" class="cr-btn a-btn a-btn-red2" data-open-compare ${compared.length < 2 ? 'disabled' : ''}>Сравнить${compared.length < 2 ? ' · выберите ещё' : ''}</button><button type="button" class="cr-clear-compare" data-clear-compare aria-label="Очистить сравнение">×</button>`;
     } else if (kind === 'product') {
       bottom.hidden = false; bottom.classList.add('cr-product-bar');
-      bottom.innerHTML = `<div><span class="cr-small">${mode === 'install' ? 'Стекло + установка' : 'Только стекло'}</span><strong>${money(total(current))}</strong></div><button type="button" class="cr-btn a-btn a-btn-red2" data-order="92644">${actionLabel(current)}</button>`;
+      bottom.innerHTML = `<div><span class="cr-small">${mode === 'install' ? 'Стекло + установка' : 'Только стекло'}</span><strong>${money(total(current))}</strong></div><button type="button" class="cr-btn a-btn a-btn-red2" data-order="${escape(current.id)}">${actionLabel(current)}</button>`;
     } else bottom.hidden = true;
     document.body.classList.toggle('cr-has-bottom',!bottom.hidden);
   }

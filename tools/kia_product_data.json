@@ -1,0 +1,93 @@
+{
+  "source": "https://autosteklo.pro/product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/",
+  "snapshotDate": "09.12.2026",
+  "path": "product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/index.html",
+  "metadata": {
+    "title": "KIA CEED 2006- KIA CEED 2010- Лобовое зеленое, обогрев щеток, ДД, VIN от AGC | Ярославль Eurocode 4431AGSHMV1P",
+    "description": "KIA CEED 2006- KIA CEED 2010- Лобовое зеленое, обогрев щеток, ДД, VIN от AGC. Подробнее узнавайте на сайте или по телефону."
+  },
+  "products": [
+    {
+      "id": "80261",
+      "title": "KIA CEED 2006- KIA CEED 2010- Лобовое зеленое, обогрев щеток, ДД, VIN от AGC",
+      "path": "/product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/",
+      "brand": "AGC",
+      "price": 11050,
+      "oldPrice": 12155,
+      "service": 3000,
+      "stock": true,
+      "eurocode": "4431AGSHMV1P",
+      "oem": "861101H070",
+      "brandImage": "assets/AGC__------f51985ab0dd4.jpg",
+      "options": {},
+      "native": true
+    },
+    {
+      "id": "90926",
+      "title": "KIA CEED 2012-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ -VIN ОКНО от AGC",
+      "path": "/product/kia-ceed-2012-2018-steklo-vetrovoe-zelenoe-vin-okno-ot-agc/",
+      "brand": "AGC",
+      "price": null,
+      "oldPrice": null,
+      "service": null,
+      "stock": false,
+      "eurocode": "4442AGNV",
+      "oem": "86110A2000",
+      "brandImage": "assets/AGC__------f51985ab0dd4.jpg",
+      "options": {},
+      "native": true
+    },
+    {
+      "id": "90925",
+      "title": "KIA CEED 2012-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ -С ОБОГРЕВОМ ЗОНЫ ДВОРНИКОВ-VIN ОКНО от Fuyao",
+      "path": "/product/kia-ceed-2012-2018-steklo-vetrovoe-zelenoe-s-obogrevom-zony-dvornikov-vin-okno-ot-fuyao/",
+      "brand": "Fuyao",
+      "price": 8850,
+      "oldPrice": 9735,
+      "service": 3500,
+      "stock": true,
+      "eurocode": "4442AGNHV",
+      "oem": "86110A2130",
+      "brandImage": "assets/5267383544794182490-cabbfa785080.jpg",
+      "options": {},
+      "native": true
+    },
+    {
+      "id": "90923",
+      "title": "KIA CEED 2015-2018 СТЕКЛО ВЕТРОВОЕ ЗЕЛЕНОЕ/ГОЛУБАЯ ПОЛОСА -С ОБОГРЕВОМ ЗОНЫ ДВОРНИКОВ- ОКНО В ШЕЛКОГРАФИИ -VIN ОКНО- ИЗМЕНЕНИЕ  от Fuyao",
+      "path": "/product/kia-ceed-2015-2018-steklo-vetrovoe-zelenoe-golubaia-polosa-s-obogrevom-zony-dvornikov-okno-v-shelkografii-vin-okno-izmenenie-ot-fuyao/",
+      "brand": "Fuyao",
+      "price": 9100,
+      "oldPrice": 10010,
+      "service": 3500,
+      "stock": true,
+      "eurocode": "4442AGNBLHPV1B",
+      "oem": "86110A2140",
+      "brandImage": "assets/5267383544794182490-cabbfa785080.jpg",
+      "options": {},
+      "native": true
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Марка",
+      "value": "KIA"
+    },
+    {
+      "name": "Модель",
+      "value": "CEED"
+    },
+    {
+      "name": "Год выпуска",
+      "value": "2006"
+    },
+    {
+      "name": "Eurocode",
+      "value": "4431AGSHMV1P"
+    },
+    {
+      "name": "Каталожный номер",
+      "value": "861101H070"
+    }
+  ]
+}

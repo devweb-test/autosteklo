@@ -3,6 +3,12 @@
   'use strict';
   const page=document.querySelector('.cr-native-product'),root=page?.querySelector('.cr-native-price');
   if (!root) return;
+  const questions=page.querySelector('#product-questions-form');
+  if (questions) {
+    const consent=page.querySelector('#product-questions-consent'),submit=questions.querySelector('button');
+    const syncConsent=()=>{submit.disabled=!consent.checked;submit.classList.toggle('disabled',submit.disabled);};
+    consent.addEventListener('change',syncConsent);syncConsent();
+  }
   const controls=page.querySelectorAll('.--product-order,.--product-price');
   controls.forEach(el=>{el.setAttribute('role','button');el.tabIndex=0;});
   document.addEventListener('click',event=>{
@@ -14,7 +20,7 @@
       if (!notice) {
         notice=document.createElement('p');notice.id='product-reviews-offline-notice';notice.className='offline-form-notice';notice.setAttribute('role','status');notice.tabIndex=-1;
         notice.append('В копии сохранены пять отзывов. Другие отзывы доступны на сайте: ');
-        const link=document.createElement('a');link.href='https://autosteklo.pro/product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/#reviews-container';link.textContent='Открыть отзывы';link.target='_blank';link.rel='noopener';notice.append(link);button.after(notice);
+        const link=document.createElement('a');link.href=(document.querySelector('link[rel="canonical"]')?.href || location.href).split('#')[0]+'#reviews-container';link.textContent='Открыть отзывы';link.target='_blank';link.rel='noopener';notice.append(link);button.after(notice);
       }
       notice.focus({preventScroll:true});return;
     }

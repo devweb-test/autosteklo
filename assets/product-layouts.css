@@ -28,6 +28,10 @@
 .cr-native-product .cr-product-replacement {padding:0;margin:40px auto}
 .cr-native-product .cr-product-replacement>.base__title {width:100%;text-align:center}
 .cr-native-product .cr-product-replacement .typical2-steps-item__img {height:auto}
+.cr-native-product #cr-product-questions .questions-form {flex-wrap:wrap}
+.cr-native-product #cr-product-questions .questions-form__btn {font-size:16px!important}
+.cr-native-product #cr-product-questions .questions-form__btn:disabled {background:#ddd;border-color:transparent;color:#fff;opacity:.5;cursor:default}
+.cr-native-product #cr-product-questions .offline-form-notice {flex:0 0 100%;width:100%;margin:16px 0 0;color:#fff}
 body:has(#serviceRegistrationModalMini.active) #cr-bottom {display:none}
 @media(min-width:768px) {
  .cr-native-product .product>h1 {font-size:40px;line-height:48px}
@@ -42,6 +46,7 @@ body:has(#serviceRegistrationModalMini.active) #cr-bottom {display:none}
 }
 @media(min-width:1171px) {
  .cr-native-product .product-content__img {height:100%;min-height:0;max-height:none;align-self:stretch;background:#ebf2f8}
+ .cr-native-product .product-content__img.cr-product-photo {background:#fff}
 }
 @media(min-width:768px) and (max-width:1170px) {
  .cr-native-product .product-content {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:'image image' 'top top' 'prices specs';gap:20px}

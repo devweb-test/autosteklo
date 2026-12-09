@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "source": "https://autosteklo.pro/product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/",
+  "sourceAttributesPreserved": 5,
+  "sourceSimilarProductsPreserved": 3,
+  "kiaPricesIndependentOfAudi": true,
+  "discountsAndPurchaseModesPassed": true,
+  "similarProductOrdersPassed": true,
+  "worksWithoutJavaScript": true,
+  "questionsReplacesTextOnBothProducts": true,
+  "questionsConsentValidated": true,
+  "allKiaImagesLoadLocally": true,
+  "layouts": [
+    {
+      "width": 1920,
+      "mode": "install",
+      "imageHeight": 467,
+      "imageBottom": 873.96875,
+      "priceBottom": 873.96875,
+      "specsBottom": 873.96875,
+      "priceRight": 1220,
+      "specsLeft": 1250,
+      "priceTop": 460.96875,
+      "specsTop": 460.96875,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "mode": "glass",
+      "imageHeight": 435,
+      "imageBottom": 841.96875,
+      "priceBottom": 841.96875,
+      "specsBottom": 841.96875,
+      "priceRight": 1220,
+      "specsLeft": 1250,
+      "priceTop": 460.96875,
+      "specsTop": 460.96875,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "mode": "install",
+      "imageHeight": 492.65625,
+      "imageBottom": 863.796875,
+      "priceBottom": 863.796875,
+      "specsBottom": 863.796875,
+      "priceRight": 925,
+      "specsLeft": 955,
+      "priceTop": 425.140625,
+      "specsTop": 425.140625,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "mode": "glass",
+      "imageHeight": 460.65625,
+      "imageBottom": 831.796875,
+      "priceBottom": 831.796875,
+      "specsBottom": 831.796875,
+      "priceRight": 925,
+      "specsLeft": 955,
+      "priceTop": 425.140625,
+      "specsTop": 425.140625,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "mode": "install",
+      "imageHeight": 491.546875,
+      "imageBottom": 858.8125,
+      "priceBottom": 858.8125,
+      "specsBottom": 858.8125,
+      "priceRight": 820,
+      "specsLeft": 850,
+      "priceTop": 421.265625,
+      "specsTop": 421.265625,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "mode": "glass",
+      "imageHeight": 459.546875,
+      "imageBottom": 826.8125,
+      "priceBottom": 826.8125,
+      "specsBottom": 826.8125,
+      "priceRight": 820,
+      "specsLeft": 850,
+      "priceTop": 421.265625,
+      "specsTop": 421.265625,
+      "overflow": false
+    },
+    {
+      "width": 1171,
+      "mode": "install",
+      "imageHeight": 490.796875,
+      "imageBottom": 851.46875,
+      "priceBottom": 851.46875,
+      "specsBottom": 851.46875,
+      "priceRight": 765.5,
+      "specsLeft": 795.5,
+      "priceTop": 414.671875,
+      "specsTop": 414.671875,
+      "overflow": false
+    },
+    {
+      "width": 1171,
+      "mode": "glass",
+      "imageHeight": 458.796875,
+      "imageBottom": 819.46875,
+      "priceBottom": 819.46875,
+      "specsBottom": 819.46875,
+      "priceRight": 765.5,
+      "specsLeft": 795.5,
+      "priceTop": 414.671875,
+      "specsTop": 414.671875,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "mode": "install",
+      "imageHeight": 320,
+      "imageBottom": 722.96875,
+      "priceBottom": 1266.3125,
+      "specsBottom": 1266.3125,
+      "priceRight": 399.03125,
+      "specsLeft": 419.03125,
+      "priceTop": 796.96875,
+      "specsTop": 796.96875,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "mode": "glass",
+      "imageHeight": 320,
+      "imageBottom": 373.6875,
+      "priceBottom": 875.71875,
+      "specsBottom": 875.71875,
+      "priceRight": 399.03125,
+      "specsLeft": 419.03125,
+      "priceTop": 447.6875,
+      "specsTop": 447.6875,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "mode": "install",
+      "imageHeight": 248.78125,
+      "imageBottom": 311.28125,
+      "priceBottom": 859.046875,
+      "specsBottom": 1207.046875,
+      "priceRight": 375,
+      "specsLeft": 15,
+      "priceTop": 411.671875,
+      "specsTop": 879.046875,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "mode": "glass",
+      "imageHeight": 248.78125,
+      "imageBottom": 311.28125,
+      "priceBottom": 827.046875,
+      "specsBottom": 1175.046875,
+      "priceRight": 375,
+      "specsLeft": 15,
+      "priceTop": 411.671875,
+      "specsTop": 847.046875,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "mode": "install",
+      "imageHeight": 203,
+      "imageBottom": 666,
+      "priceBottom": 1256.890625,
+      "specsBottom": 1604.890625,
+      "priceRight": 305,
+      "specsLeft": 15,
+      "priceTop": 765,
+      "specsTop": 1276.890625,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "mode": "glass",
+      "imageHeight": 203,
+      "imageBottom": 666,
+      "priceBottom": 1224.890625,
+      "specsBottom": 1572.890625,
+      "priceRight": 305,
+      "specsLeft": 15,
+      "priceTop": 765,
+      "specsTop": 1244.890625,
+      "overflow": false
+    }
+  ],
+  "questions": [
+    {
+      "page": "product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/index.html",
+      "width": 1920,
+      "passed": true
+    },
+    {
+      "page": "product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/index.html",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "page": "product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/index.html",
+      "width": 1280,
+      "passed": true
+    },
+    {
+      "page": "product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/index.html",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "page": "product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/index.html",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "page": "product/kia-cee-d-2006-steklo-vetrovoe-zelenoe-solar-control-s-obogrevom-datchik-sveta-dozhdia-vin-okno-izmenenie-shelkografii-ot-agc/index.html",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 1920,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 1280,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 320,
+      "passed": true
+    }
+  ],
+  "javascriptErrors": [],
+  "posts": [],
+  "builderIdempotent": true
+}

@@ -76,13 +76,13 @@
       "layout": "fixed-right",
       "left": 15,
       "right": 375,
-      "top": 1219.515625,
-      "bottom": 1666.515625,
+      "top": 1218.921875,
+      "bottom": 1665.921875,
       "height": 447,
       "priceLeft": 15,
       "priceRight": 375,
-      "priceTop": 784.671875,
-      "priceBottom": 1199.515625,
+      "priceTop": 784.203125,
+      "priceBottom": 1198.921875,
       "overflow": false
     },
     {
@@ -90,13 +90,13 @@
       "layout": "fixed-right",
       "left": 15,
       "right": 305,
-      "top": 578.40625,
-      "bottom": 1097.40625,
+      "top": 576.21875,
+      "bottom": 1095.21875,
       "height": 519,
       "priceLeft": 15,
       "priceRight": 305,
-      "priceTop": 98.515625,
-      "priceBottom": 558.40625,
+      "priceTop": 96.328125,
+      "priceBottom": 556.21875,
       "overflow": false
     }
   ],
@@ -920,5 +920,39 @@
       }
     ],
     "javascriptErrors": []
-  }
+  },
+  "questionsReplacesLowerText": true,
+  "questionsFormConsentValidated": true,
+  "questionsResponsiveChecks": [
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 1920,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 1280,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 768,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "page": "product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html",
+      "width": 320,
+      "passed": true
+    }
+  ]
 }
