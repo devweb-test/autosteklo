@@ -3,6 +3,8 @@
   "sourceAttributesPreserved": 6,
   "sourceReplacementSteps": 9,
   "benefitsBeforeReplacement": true,
+  "replacementAfterCenters": true,
+  "replacementHeadingCentered": true,
   "serviceButtonOpensCorrectOrder": true,
   "savedView": true,
   "layouts": [

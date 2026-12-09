@@ -27,10 +27,11 @@ async def run(executable=None):
   assert await page.locator('#cr-product-replacement .typical2-steps-items').evaluate('(e)=>getComputedStyle(e).display')=='flex'
   assert await page.locator('#cr-product-replacement .typical2-steps-item').first.evaluate('(e)=>parseFloat(getComputedStyle(e).borderTopWidth)')==2
   assert await page.evaluate('document.querySelector(".product-content").nextElementSibling.id==="cr-product-benefits"')
-  assert await page.evaluate('document.querySelector("#cr-product-benefits").nextElementSibling.id==="cr-product-replacement"')
+  assert await page.evaluate('document.querySelector(".departments").closest(".base-wrapper").nextElementSibling.id==="cr-product-replacement-wrapper"')
   assert await page.locator('.product-similar .product-similar-side').count()==0
   for width in [1920,1440,1280,768,390,320]:
    await page.set_viewport_size({'width':width,'height':1000});await page.evaluate('document.fonts.ready')
+   assert await page.locator('#cr-product-replacement>.base__title').evaluate('(e)=>getComputedStyle(e).textAlign')=='center'
    baseline=await specs.evaluate('''(current,markup)=>{
      const holder=document.createElement('div');holder.innerHTML=markup;const old=holder.firstElementChild;
      old.style.cssText='position:absolute;visibility:hidden;left:0;top:0;width:'+current.getBoundingClientRect().width+'px';
@@ -69,7 +70,7 @@ async def run(executable=None):
   assert not await page.locator('#cr-product-replacement img').evaluate_all('(xs)=>xs.some(x=>!x.naturalWidth)')
   assert not errors,errors
   await browser.close()
- result={'passed':True,'sourceAttributesPreserved':len(expected),'sourceReplacementSteps':9,'benefitsBeforeReplacement':True,'serviceButtonOpensCorrectOrder':True,'savedView':True,'layouts':rows,'javascriptErrors':errors}
+ result={'passed':True,'sourceAttributesPreserved':len(expected),'sourceReplacementSteps':9,'benefitsBeforeReplacement':True,'replacementAfterCenters':True,'replacementHeadingCentered':True,'serviceButtonOpensCorrectOrder':True,'savedView':True,'layouts':rows,'javascriptErrors':errors}
  print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':

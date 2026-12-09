@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-layouts-20261209'
+VERSION='product-layouts-placement-20261209'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')
@@ -38,10 +38,13 @@ def enhance_product(soup,rel):
  benefits['class']=list(dict.fromkeys([*benefits.get('class',[]),'cr-product-benefits']))
  benefits['id']='cr-product-benefits'
  product.select_one('.product-content').insert_after(benefits.extract())
- old=product.select_one('#cr-product-replacement')
+ old=soup.select_one('#cr-product-replacement-wrapper') or soup.select_one('#cr-product-replacement')
  if old:old.decompose()
  steps=BeautifulSoup((ROOT/'tools/product_replacement_steps.html.txt').read_text().replace('{{ROOT}}',rel),'html.parser').select_one('.typical2-steps')
- benefits.insert_after(steps)
+ wrapper=soup.new_tag('div',id='cr-product-replacement-wrapper',attrs={'class':'base-wrapper'})
+ wrapper.append(steps)
+ centers=soup.select_one('.cr-native-product .departments').find_parent('div',class_='base-wrapper')
+ centers.insert_after(wrapper)
 
 def attach_resources(soup,rel):
  for node in soup.select('[data-product-layouts-resource]'):node.decompose()
