@@ -246,13 +246,13 @@
         if (!generations?.length) return [];
         if (key === 'year') {
           const first = Math.min(...generations.map(g=>g.start)), last = catalogue.year;
-          return [{value:'unknown',label:'Год не указан'},...Array.from({length:last-first+1},(_,i)=>({value:String(last-i),label:String(last-i)}))];
+          return [{value:'unknown',label:'Год не известен'},...Array.from({length:last-first+1},(_,i)=>({value:String(last-i),label:String(last-i)}))];
         }
-        return values.year ? [{value:'unknown',label:'Кузов не указан'},...generations.filter(g=>values.year==='unknown'||(Number(values.year)>=g.start&&(!g.end||Number(values.year)<=g.end))).map(g=>({value:g.value,label:g.name}))] : [];
+        return values.year ? [{value:'unknown',label:'Кузов не известен'},...generations.filter(g=>values.year==='unknown'||(Number(values.year)>=g.start&&(!g.end||Number(values.year)<=g.end))).map(g=>({value:g.value,label:g.name}))] : [];
       }
       if (values.brand !== 'AUDI' || values.model !== 'Q8') return [];
-      if (key === 'year') return [{value:'unknown',label:'Год не указан'},...Array.from({length:9},(_,i) => ({value:String(2026-i),label:String(2026-i)}))];
-      return values.year ? [{value:'unknown',label:'Кузов не указан'},{value:'5d-ranger-2018',label:'5D RANGER (2018 - )'}] : [];
+      if (key === 'year') return [{value:'unknown',label:'Год не известен'},...Array.from({length:9},(_,i) => ({value:String(2026-i),label:String(2026-i)}))];
+      return values.year ? [{value:'unknown',label:'Кузов не известен'},{value:'5d-ranger-2018',label:'5D RANGER (2018 - )'}] : [];
     }
     function destination() {
       if (!values.glass || !values.brand) return null;

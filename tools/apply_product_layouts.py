@@ -62,7 +62,8 @@ def attach_resources(soup,rel):
  soup.head.append(native);soup.head.append(css)
  for script in soup.select('script[src]'):
   if script['src'].split('?')[0].endswith(('/assets/catalog-experience.js','/assets/product-native.js')):
-   script['src']=script['src'].split('?')[0]+'?v='+VERSION
+   version='picker-labels-20261223' if script['src'].split('?')[0].endswith('/catalog-experience.js') else VERSION
+   script['src']=script['src'].split('?')[0]+'?v='+version
 
 if __name__=='__main__':
  count=0

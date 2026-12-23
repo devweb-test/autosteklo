@@ -73,7 +73,7 @@ def picker(kind):
     return f'''<form id="cr-picker" class="cr-picker"><p class="filter-block-typical1__title">{title}</p><div class="cr-picker-fields">
     <label>Марка<select name="carBrand" id="cr-brand"><option value="">Выберите марку</option>{''.join(f'<option {"selected" if x["name"]=="AUDI" and brand else ""} value="{h(x["name"])}">{h(x["name"])}</option>' for x in data['brands'])}</select></label>
     <label>Модель<select name="carModel" id="cr-model"><option value="">Выберите модель</option></select></label>
-    <label>Год выпуска<select name="year" id="cr-year"><option value="">Год не указан</option>{''.join(f'<option>{y}</option>' for y in range(2026,2017,-1))}</select></label>
+    <label>Год выпуска<select name="year" id="cr-year"><option value="">Год не известен</option>{''.join(f'<option>{y}</option>' for y in range(2026,2017,-1))}</select></label>
     <label>Стекло<select name="glass" id="cr-glass"><option value="windshield">Лобовое</option><option value="rear">Заднее</option><option value="side">Боковое</option></select></label>
     <button class="cr-btn" type="submit">Показать варианты</button></div><p class="cr-small cr-muted" id="cr-picker-note">Для Audi Q8 сохранён полный список из 33 лобовых стёкол. Другие автомобили доступны на сайте онлайн.</p></form>'''
 
@@ -132,12 +132,12 @@ for path,kind in ROUTES.items():
         css=soup.new_tag('link',rel='stylesheet',href=rel+'assets/product-native.css'+asset_version,attrs={'data-cro-resource':'true'});soup.head.append(css)
     if kind!='product':
         css=soup.new_tag('link',rel='stylesheet',href=rel+'assets/catalog-benefits.css'+asset_version,attrs={'data-cro-resource':'true'});soup.head.append(css)
-    css=soup.new_tag('link',rel='stylesheet',href=rel+'assets/catalog-forms.css'+asset_version,attrs={'data-cro-resource':'true'});soup.head.append(css)
+    css=soup.new_tag('link',rel='stylesheet',href=rel+'assets/catalog-forms.css?v=vin-photo-order-20261223',attrs={'data-cro-resource':'true'});soup.head.append(css)
     script_paths=['assets/catalog-experience-data.js','assets/catalog-experience.js']
     if kind=='generation':script_paths[1:1]=['offline-catalog-data.js','assets/catalog-generation.js']
     if kind=='product':script_paths=['assets/product-bundle-db4a78c8a435.js']+script_paths+['assets/product-native.js']
     for path_to_script in script_paths:
-        script_version='?v=product-price-label-20261209' if kind=='product' and path_to_script=='assets/catalog-experience.js' else asset_version
+        script_version='?v=picker-labels-20261223' if path_to_script=='assets/catalog-experience.js' else asset_version
         t=soup.new_tag('script',src=rel+path_to_script+script_version,attrs={'defer':'','data-cro-resource':'true'});soup.head.append(t)
     if kind in ['model','generation']:
         for tag in soup.select('script[src]'):

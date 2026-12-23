@@ -56,7 +56,7 @@ async def run(executable):
     await page.locator('#cr-native-body-field').focus()
     await page.keyboard.press('ArrowDown');await page.keyboard.press('Home');await page.keyboard.press('Enter')
     assert await page.locator('#cr-native-body').input_value()=='unknown'
-    assert await page.locator('#cr-native-body-field > p').inner_text()=='Кузов не указан'
+    assert await page.locator('#cr-native-body-field > p').inner_text()=='Кузов не известен'
     assert '/catalog/audi/q8/index.html' in await page.locator('#cr-native-button').get_attribute('href')
     assert '/lobovye-stekla/' not in await page.locator('#cr-native-button').get_attribute('href')
     await page.reload(wait_until='load')

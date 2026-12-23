@@ -20,6 +20,7 @@
 :is(#cr-order-dialog,#cr-help-dialog) .cr-consent input {flex:0 0 20px;margin:0;accent-color:#c92323;cursor:pointer}
 :is(#cr-order-dialog,#cr-help-dialog) .cr-demo {margin-bottom:0!important}
 #cr-help-dialog .cr-upload {border-radius:30px;margin-top:20px}
+#cr-help-dialog .cr-upload #cr-photo-hint {display:block;margin-top:10px;font-weight:400}
 @media(max-width:1170px) {
  :is(#cr-order-dialog,#cr-help-dialog) .form-group>input.form-group__input {padding-left:20px;font-size:18px;line-height:24px}
 }

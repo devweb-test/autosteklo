@@ -35,7 +35,7 @@ async def run(executable=None):
   await p.evaluate('sessionStorage.clear()');await open(BRAND)
   for field,value in [('glass','windshield'),('brand','BMW'),('model','3 SERIES'),('year','1999'),('body','unknown')]:
    await p.locator(f'[data-native-field="{field}"]').click();await p.locator(f'[data-native-field="{field}"] [data-native-value="{value}"]').click()
-  assert await p.locator('#cr-native-body-field > p').inner_text()=='Кузов не указан'
+  assert await p.locator('#cr-native-body-field > p').inner_text()=='Кузов не известен'
   assert 'catalog/bmw/3-series/index.html' in await p.locator('#cr-native-button').get_attribute('href')
   await p.locator('#cr-native-body-field').click();assert await p.locator('#cr-native-options-body [data-native-value="4d-sed-1998-2006-e46"]').count()==1
   assert await p.locator('#cr-native-options-body [data-native-value="4d-sed-1983-1991-e30"]').count()==0
