@@ -3,7 +3,7 @@
 Run after apply_catalog_experience.py, which calls this file automatically.
 Source-specific content and prices are stored in bmw_catalogue_data.json.
 """
-import json,os
+import json,os,re
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit
 from bs4 import BeautifulSoup
@@ -26,6 +26,24 @@ def crumbs(soup,rel,model):
    item.append(soup.new_tag('meta',attrs={'itemprop':'name','content':label}));link=soup.new_tag('a',href=rel+path,attrs={'itemprop':'item','class':'breadcrumbs-item__text breadcrumbs-item__link'});link.string=label;item.append(link)
   item.append(soup.new_tag('meta',attrs={'itemprop':'position','content':str(i+1)}));nav.append(item)
 
+def compact_generations(soup,directory):
+ layout=soup.new_tag('div',id='cr-generation-layout',attrs={'class':'cr-generation-layout','data-view':'grid'})
+ grid=soup.new_tag('div',id='cr-generation-layout-content',attrs={'class':'cr-generation-families','role':'group','aria-label':'Кузова BMW 3 Series'})
+ for link in list(directory.select(':scope > a[data-directory-name]')):
+  name=link['data-directory-name']
+  match=re.fullmatch(r'(.*?)\s+\((\d{4})\s*-\s*(\d{4})?\s*\)\s*\[([^\]]+)\]',name)
+  if not match:raise ValueError('Unknown BMW generation: '+name)
+  body,start,end,code=match.groups()
+  link['class']=['cr-generation-option'];link['aria-label']=name;link.clear()
+  title=soup.new_tag('span',attrs={'class':'cr-generation-option-main'});title.string=body
+  meta=soup.new_tag('span',attrs={'class':'cr-generation-option-meta'});meta.string=(start+'–'+end if end else 'с '+start)+' · '+code
+  link.append(title);link.append(meta);grid.append(link.extract())
+ layout.append(grid)
+ empty=soup.select_one('#cr-directory-empty')
+ if empty:layout.append(empty.extract())
+ status=soup.new_tag('span',attrs={'class':'cr-sr','role':'status','aria-live':'polite'});layout.append(status)
+ directory.insert_before(layout)
+
 for key,page in snapshot['pages'].items():
  model=key=='bmw-3-series';template=ROOT/('catalog/audi/q8/index.html' if model else 'catalog/audi/index.html')
  soup=BeautifulSoup(template.read_text(),'html.parser');path=page['path'];rel=os.path.relpath(ROOT,(ROOT/path).parent).replace('\\','/')+'/'
@@ -43,6 +61,7 @@ for key,page in snapshot['pages'].items():
  cards=BeautifulSoup(page['productsHtml'].replace('{{ROOT}}',rel),'html.parser')
  if model:
   for card in list(cards.select('.product-card')):directory.append(card)
+  compact_generations(soup,directory)
  else:
   container=soup.select_one('.cr-native-brand-products .catalog-items');container.clear()
   for card in list(cards.select('.product-card')):container.append(card)
@@ -52,8 +71,8 @@ for key,page in snapshot['pages'].items():
  for name,value in [('og:url',page['source']),('og:title',metadata[path]['title']),('og:description',metadata[path]['description'])]:
   for meta in soup.select(f'meta[property="{name}"]'):meta['content']=value
  if model:
-  # Keep the 27 source anchors as a no-JavaScript fallback; enhance them in place.
-  version='bmw-layouts-20261207'
+  # Render the final compact grid in HTML; scripting only improves search.
+  version='bmw-compact-grid-20261224'
   soup.head.append(soup.new_tag('link',rel='stylesheet',href=rel+'assets/bmw-generation-layouts.css?v='+version))
   script=soup.new_tag('script',src=rel+'assets/bmw-generation-layouts.js?v='+version,attrs={'defer':''})
   soup.head.append(script)

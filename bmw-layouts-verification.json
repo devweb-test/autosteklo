@@ -1,72 +1,39 @@
 {
   "passed": true,
   "sourceLinks": 27,
-  "groups": 7,
+  "fixedView": "grid",
+  "viewSelectorRemoved": true,
+  "legacyChoicesIgnored": true,
   "layouts": [
     {
-      "view": "groups",
-      "width": 1440,
-      "overflow": false
-    },
-    {
       "view": "grid",
       "width": 1440,
-      "overflow": false
-    },
-    {
-      "view": "tabs",
-      "width": 1440,
-      "overflow": false
-    },
-    {
-      "view": "groups",
-      "width": 768,
+      "columns": 4,
       "overflow": false
     },
     {
       "view": "grid",
       "width": 768,
-      "overflow": false
-    },
-    {
-      "view": "tabs",
-      "width": 768,
-      "overflow": false
-    },
-    {
-      "view": "groups",
-      "width": 390,
+      "columns": 3,
       "overflow": false
     },
     {
       "view": "grid",
       "width": 390,
-      "overflow": false
-    },
-    {
-      "view": "tabs",
-      "width": 390,
-      "overflow": false
-    },
-    {
-      "view": "groups",
-      "width": 320,
+      "columns": 2,
       "overflow": false
     },
     {
       "view": "grid",
       "width": 320,
-      "overflow": false
-    },
-    {
-      "view": "tabs",
-      "width": 320,
+      "columns": 2,
       "overflow": false
     }
   ],
-  "searchAcrossAllGroups": true,
-  "savedView": true,
+  "searchAcrossAllBodies": true,
   "originalProductCardsUnchanged": true,
-  "noJavaScriptFallback": true,
-  "javascriptErrors": []
+  "noJavaScriptCompactGrid": true,
+  "javascriptErrors": [],
+  "builderIdempotent": true,
+  "bmwRegressionPassed": true
 }
