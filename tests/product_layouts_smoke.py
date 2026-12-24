@@ -11,7 +11,9 @@ async def geometry(page):
  return await page.evaluate("""()=>{
   const s=document.querySelector('#cr-product-specs').getBoundingClientRect();
   const p=document.querySelector('.product-content-info-prices').getBoundingClientRect();
-  return {left:s.x,right:s.right,top:s.y,bottom:s.bottom,height:s.height,priceLeft:p.x,priceRight:p.right,priceTop:p.y,priceBottom:p.bottom,overflow:document.documentElement.scrollWidth>innerWidth};
+  const i=document.querySelector('.product-content__img').getBoundingClientRect();
+  const n=document.querySelector('#cr-product-note').getBoundingClientRect();
+  return {left:s.x,right:s.right,top:s.y,bottom:s.bottom,height:s.height,width:s.width,priceLeft:p.x,priceRight:p.right,priceTop:p.y,priceBottom:p.bottom,priceWidth:p.width,imageTop:i.y,imageBottom:i.bottom,imageWidth:i.width,noteTop:n.y,overflow:document.documentElement.scrollWidth>innerWidth};
  }""")
 
 def check_geometry(width,g):
@@ -20,7 +22,12 @@ def check_geometry(width,g):
   assert g['priceRight']<g['left'],(width,g)
   assert abs(g['top']-g['priceTop'])<1,(width,g)
   assert abs(g['bottom']-g['priceBottom'])<1,(width,g)
+  assert abs(g['width']-g['priceWidth'])<1,(width,g)
  else:assert g['priceBottom']<g['top'],(width,g)
+ if width>=1171:
+  assert abs(g['imageTop']-g['priceTop'])<1 and abs(g['imageBottom']-g['priceBottom'])<1,(width,g)
+  assert abs(g['imageWidth']-g['priceWidth'])<1,(width,g)
+ assert g['noteTop']>=max(g['imageBottom'],g['priceBottom'],g['bottom']),(width,g)
 
 async def run(executable=None):
  source=BeautifulSoup((ROOT/'tools/product_native_page.html.txt').read_text(),'html.parser')
@@ -51,6 +58,7 @@ async def run(executable=None):
   assert await page.locator('#cr-product-replacement .typical2-steps-item').first.evaluate('(e)=>parseFloat(getComputedStyle(e).borderTopWidth)')==2
   assert await page.evaluate('document.querySelector(".departments").closest(".base-wrapper").nextElementSibling.id==="cr-product-replacement-wrapper"')
   assert await page.locator('.product-similar .product-similar-side').count()==0
+  assert await page.locator('.cr-buy>p.cr-small').count()==0
   for width in [1920,1440,1280,768,390,320]:
    await page.set_viewport_size({'width':width,'height':1000});await page.evaluate('document.fonts.ready')
    g=await geometry(page);check_geometry(width,g)

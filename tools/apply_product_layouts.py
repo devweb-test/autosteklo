@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 
 ROOT=Path(__file__).resolve().parents[1]
 PRODUCT='product/audi-q8-5d-suv-2018-steklo-vetrovoe-datchik-dozhdia-kamera-hud-vin-3/index.html'
-VERSION='product-pages-20261209'
+VERSION='product-equal-cards-20261224'
 
 def enhance_product(soup,rel):
  product=soup.select_one('.cr-native-product .product')
@@ -27,6 +27,9 @@ def enhance_product(soup,rel):
  if old_body:old_body.decompose()
  for row in rows:attrs.append(row)
  product.select_one('.product-content-info-prices').insert_after(attrs.extract())
+ for old_note in product.select('.cr-buy>p.cr-small,#cr-product-note'):old_note.decompose()
+ note=BeautifulSoup((ROOT/'tools/product_note.html.txt').read_text(),'html.parser').select_one('#cr-product-note')
+ product.select_one('.product-content').append(note)
  old_codes=product.select_one('#cr-product-inline-codes')
  if old_codes:old_codes.decompose()
  old_benefits=product.select_one('#cr-product-benefits') or product.select_one('.product-similar-side')

@@ -42,11 +42,13 @@ async def run(executable,screenshots=None):
     assert digits(await page.locator('#cr-product-estimate .cr-price-current').inner_text())=='11050'
     assert digits(await page.locator('#cr-product-estimate .cr-price-old').inner_text())=='12155'
     assert await page.locator('.cr-product-bar [data-order]').get_attribute('data-order')=='80261'
-    g=await page.evaluate('''()=>{const image=document.querySelector('.product-content__img').getBoundingClientRect(),price=document.querySelector('.product-content-info-prices').getBoundingClientRect(),specs=document.querySelector('#cr-product-specs').getBoundingClientRect();return {imageHeight:image.height,imageBottom:image.bottom,priceBottom:price.bottom,specsBottom:specs.bottom,priceRight:price.right,specsLeft:specs.left,priceTop:price.top,specsTop:specs.top,overflow:document.documentElement.scrollWidth>innerWidth}}''')
+    g=await page.evaluate('''()=>{const image=document.querySelector('.product-content__img').getBoundingClientRect(),price=document.querySelector('.product-content-info-prices').getBoundingClientRect(),specs=document.querySelector('#cr-product-specs').getBoundingClientRect();return {imageHeight:image.height,imageTop:image.y,imageWidth:image.width,imageBottom:image.bottom,priceWidth:price.width,specsWidth:specs.width,priceBottom:price.bottom,specsBottom:specs.bottom,priceRight:price.right,specsLeft:specs.left,priceTop:price.top,specsTop:specs.top,noteTop:document.querySelector('#cr-product-note').getBoundingClientRect().y,overflow:document.documentElement.scrollWidth>innerWidth}}''')
     assert not g['overflow'],(width,mode,g)
     if width>=768:assert g['priceRight']<g['specsLeft'] and abs(g['priceBottom']-g['specsBottom'])<1,(width,g)
     else:assert g['priceBottom']<g['specsTop'],(width,g)
     if width>=1171:assert abs(g['imageBottom']-g['priceBottom'])<1,(width,g)
+    if width>=1171:assert abs(g['imageTop']-g['priceTop'])<1 and abs(g['imageWidth']-g['priceWidth'])<1 and abs(g['specsWidth']-g['priceWidth'])<1,(width,g)
+    assert g['noteTop']>=max(g['imageBottom'],g['priceBottom'],g['specsBottom']),(width,g)
     layouts.append({'width':width,'mode':mode,**g})
     if width in [1440,390]:
      await page.locator('.cr-buy [data-order]').click()

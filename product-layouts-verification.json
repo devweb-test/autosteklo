@@ -16,87 +16,117 @@
   "purchaseModesAndDiscountsPreserved": true,
   "layouts": [
     {
-      "width": 1920,
+      "width": 520,
       "layout": "fixed-right",
       "left": 1250,
       "right": 1770,
       "top": 460.96875,
       "bottom": 908.96875,
       "height": 448,
-      "priceLeft": 622,
+      "priceLeft": 700,
       "priceRight": 1220,
       "priceTop": 460.96875,
       "priceBottom": 908.96875,
+      "priceWidth": 520,
+      "imageTop": 460.96875,
+      "imageBottom": 908.96875,
+      "imageWidth": 520,
+      "noteTop": 928.96875,
       "overflow": false
     },
     {
-      "width": 1440,
+      "width": 410,
       "layout": "fixed-right",
       "left": 955,
       "right": 1365,
       "top": 425.140625,
       "bottom": 873.140625,
       "height": 448,
-      "priceLeft": 453.5,
+      "priceLeft": 515,
       "priceRight": 925,
       "priceTop": 425.140625,
       "priceBottom": 873.140625,
+      "priceWidth": 410,
+      "imageTop": 425.140625,
+      "imageBottom": 873.140625,
+      "imageWidth": 410,
+      "noteTop": 893.140625,
       "overflow": false
     },
     {
-      "width": 1280,
+      "width": 360,
       "layout": "fixed-right",
       "left": 850,
       "right": 1210,
       "top": 421.265625,
       "bottom": 909.265625,
       "height": 488,
-      "priceLeft": 406,
+      "priceLeft": 460,
       "priceRight": 820,
       "priceTop": 421.265625,
       "priceBottom": 909.265625,
+      "priceWidth": 360,
+      "imageTop": 421.265625,
+      "imageBottom": 909.265625,
+      "imageWidth": 360,
+      "noteTop": 929.265625,
       "overflow": false
     },
     {
-      "width": 768,
+      "width": 359,
       "layout": "fixed-right",
-      "left": 419.03125,
-      "right": 752.984375,
+      "left": 394,
+      "right": 753,
       "top": 777.484375,
       "bottom": 1289.484375,
       "height": 512,
       "priceLeft": 15,
-      "priceRight": 399.03125,
+      "priceRight": 374,
       "priceTop": 777.484375,
       "priceBottom": 1289.484375,
+      "priceWidth": 359,
+      "imageTop": 383.484375,
+      "imageBottom": 703.484375,
+      "imageWidth": 738,
+      "noteTop": 1309.484375,
       "overflow": false
     },
     {
-      "width": 390,
+      "width": 360,
       "layout": "fixed-right",
       "left": 15,
       "right": 375,
-      "top": 1218.921875,
-      "bottom": 1665.921875,
+      "top": 1134.609375,
+      "bottom": 1581.609375,
       "height": 447,
       "priceLeft": 15,
       "priceRight": 375,
-      "priceTop": 784.203125,
-      "priceBottom": 1198.921875,
+      "priceTop": 784.671875,
+      "priceBottom": 1114.609375,
+      "priceWidth": 360,
+      "imageTop": 435.5,
+      "imageBottom": 684.28125,
+      "imageWidth": 360,
+      "noteTop": 1601.609375,
       "overflow": false
     },
     {
-      "width": 320,
+      "width": 290,
       "layout": "fixed-right",
       "left": 15,
       "right": 305,
-      "top": 576.21875,
-      "bottom": 1095.21875,
+      "top": 522.890625,
+      "bottom": 1041.890625,
       "height": 519,
       "priceLeft": 15,
       "priceRight": 305,
-      "priceTop": 96.328125,
-      "priceBottom": 556.21875,
+      "priceTop": 143,
+      "priceBottom": 502.890625,
+      "priceWidth": 290,
+      "imageTop": -159,
+      "imageBottom": 44,
+      "imageWidth": 290,
+      "noteTop": 1061.890625,
       "overflow": false
     }
   ],
@@ -247,675 +277,1224 @@
   },
   "imageBlockChecks": {
     "passed": true,
-    "desktopImageBottomMatchesPriceAndCharacteristics": true,
-    "photoContainedWithoutCrop": true,
-    "tabletAndMobileSizePreserved": true,
-    "compactBackLinkPreserved": true,
+    "desktopCardsEqualWidthAndHeight": true,
+    "tabletPriceAndSpecsEqualSize": true,
+    "noteBelowAllCards": true,
     "layouts": [
       {
+        "page": "audi",
+        "width": 1920,
         "mode": "install",
-        "viewport": 1920,
-        "image": {
+        "photo": {
           "x": 150,
-          "y": 406.96875,
-          "width": 442,
-          "height": 502,
-          "bottom": 908.96875
+          "y": 460.96875,
+          "width": 520,
+          "height": 448,
+          "bottom": 908.96875,
+          "right": 670
         },
         "price": {
-          "x": 622,
+          "x": 700,
           "y": 460.96875,
-          "width": 598,
+          "width": 520,
           "height": 448,
-          "bottom": 908.96875
+          "bottom": 908.96875,
+          "right": 1220
         },
         "specs": {
           "x": 1250,
           "y": 460.96875,
           "width": 520,
           "height": 448,
-          "bottom": 908.96875
+          "bottom": 908.96875,
+          "right": 1770
         },
-        "back": {
+        "note": {
           "x": 150,
-          "y": 236.96875,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 268.96875
+          "y": 928.96875,
+          "width": 1620,
+          "height": 48,
+          "bottom": 976.96875,
+          "right": 1770
         },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 1920,
         "mode": "glass",
-        "viewport": 1920,
-        "image": {
+        "photo": {
           "x": 150,
-          "y": 406.96875,
-          "width": 442,
-          "height": 502,
-          "bottom": 908.96875
+          "y": 460.96875,
+          "width": 520,
+          "height": 448,
+          "bottom": 908.96875,
+          "right": 670
         },
         "price": {
-          "x": 622,
+          "x": 700,
           "y": 460.96875,
-          "width": 598,
+          "width": 520,
           "height": 448,
-          "bottom": 908.96875
+          "bottom": 908.96875,
+          "right": 1220
         },
         "specs": {
           "x": 1250,
           "y": 460.96875,
           "width": 520,
           "height": 448,
-          "bottom": 908.96875
+          "bottom": 908.96875,
+          "right": 1770
         },
-        "back": {
+        "note": {
           "x": 150,
-          "y": 236.96875,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 268.96875
+          "y": 928.96875,
+          "width": 1620,
+          "height": 48,
+          "bottom": 976.96875,
+          "right": 1770
         },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 1440,
         "mode": "install",
-        "viewport": 1718,
-        "image": {
-          "x": 49,
-          "y": 403.09375,
-          "width": 442,
-          "height": 502,
-          "bottom": 905.09375
-        },
-        "price": {
-          "x": 521,
-          "y": 457.09375,
-          "width": 598,
-          "height": 448,
-          "bottom": 905.09375
-        },
-        "specs": {
-          "x": 1149,
-          "y": 457.09375,
-          "width": 520,
-          "height": 448,
-          "bottom": 905.09375
-        },
-        "back": {
-          "x": 49,
-          "y": 233.09375,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 265.09375
-        },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
-        "overflow": false
-      },
-      {
-        "mode": "glass",
-        "viewport": 1718,
-        "image": {
-          "x": 49,
-          "y": 403.09375,
-          "width": 442,
-          "height": 502,
-          "bottom": 905.09375
-        },
-        "price": {
-          "x": 521,
-          "y": 457.09375,
-          "width": 598,
-          "height": 448,
-          "bottom": 905.09375
-        },
-        "specs": {
-          "x": 1149,
-          "y": 457.09375,
-          "width": 520,
-          "height": 448,
-          "bottom": 905.09375
-        },
-        "back": {
-          "x": 49,
-          "y": 233.09375,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 265.09375
-        },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
-        "overflow": false
-      },
-      {
-        "mode": "install",
-        "viewport": 1440,
-        "image": {
+        "photo": {
           "x": 75,
-          "y": 371.140625,
-          "width": 348.5,
-          "height": 502,
-          "bottom": 873.140625
+          "y": 425.140625,
+          "width": 410,
+          "height": 448,
+          "bottom": 873.140625,
+          "right": 485
         },
         "price": {
-          "x": 453.5,
+          "x": 515,
           "y": 425.140625,
-          "width": 471.5,
+          "width": 410,
           "height": 448,
-          "bottom": 873.140625
+          "bottom": 873.140625,
+          "right": 925
         },
         "specs": {
           "x": 955,
           "y": 425.140625,
           "width": 410,
           "height": 448,
-          "bottom": 873.140625
+          "bottom": 873.140625,
+          "right": 1365
         },
-        "back": {
+        "note": {
           "x": 75,
-          "y": 201.140625,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 233.140625
+          "y": 893.140625,
+          "width": 1290,
+          "height": 48,
+          "bottom": 941.140625,
+          "right": 1365
         },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 1440,
         "mode": "glass",
-        "viewport": 1440,
-        "image": {
+        "photo": {
           "x": 75,
-          "y": 371.140625,
-          "width": 348.5,
-          "height": 502,
-          "bottom": 873.140625
+          "y": 425.140625,
+          "width": 410,
+          "height": 448,
+          "bottom": 873.140625,
+          "right": 485
         },
         "price": {
-          "x": 453.5,
+          "x": 515,
           "y": 425.140625,
-          "width": 471.5,
+          "width": 410,
           "height": 448,
-          "bottom": 873.140625
+          "bottom": 873.140625,
+          "right": 925
         },
         "specs": {
           "x": 955,
           "y": 425.140625,
           "width": 410,
           "height": 448,
-          "bottom": 873.140625
+          "bottom": 873.140625,
+          "right": 1365
         },
-        "back": {
+        "note": {
           "x": 75,
-          "y": 201.140625,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 233.140625
+          "y": 893.140625,
+          "width": 1290,
+          "height": 48,
+          "bottom": 941.140625,
+          "right": 1365
         },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 1280,
         "mode": "install",
-        "viewport": 1280,
-        "image": {
+        "photo": {
           "x": 70,
-          "y": 367.265625,
-          "width": 306,
-          "height": 542,
-          "bottom": 909.265625
+          "y": 421.265625,
+          "width": 360,
+          "height": 488,
+          "bottom": 909.265625,
+          "right": 430
         },
         "price": {
-          "x": 406,
+          "x": 460,
           "y": 421.265625,
-          "width": 414,
+          "width": 360,
           "height": 488,
-          "bottom": 909.265625
+          "bottom": 909.265625,
+          "right": 820
         },
         "specs": {
           "x": 850,
           "y": 421.265625,
           "width": 360,
           "height": 488,
-          "bottom": 909.265625
+          "bottom": 909.265625,
+          "right": 1210
         },
-        "back": {
+        "note": {
           "x": 70,
-          "y": 197.265625,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 229.265625
+          "y": 929.265625,
+          "width": 1140,
+          "height": 48,
+          "bottom": 977.265625,
+          "right": 1210
         },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 1280,
         "mode": "glass",
-        "viewport": 1280,
-        "image": {
+        "photo": {
           "x": 70,
-          "y": 367.265625,
-          "width": 306,
-          "height": 542,
-          "bottom": 909.265625
+          "y": 421.265625,
+          "width": 360,
+          "height": 488,
+          "bottom": 909.265625,
+          "right": 430
         },
         "price": {
-          "x": 406,
+          "x": 460,
           "y": 421.265625,
-          "width": 414,
+          "width": 360,
           "height": 488,
-          "bottom": 909.265625
+          "bottom": 909.265625,
+          "right": 820
         },
         "specs": {
           "x": 850,
           "y": 421.265625,
           "width": 360,
           "height": 488,
-          "bottom": 909.265625
+          "bottom": 909.265625,
+          "right": 1210
         },
-        "back": {
+        "note": {
           "x": 70,
-          "y": 197.265625,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 229.265625
+          "y": 929.265625,
+          "width": 1140,
+          "height": 48,
+          "bottom": 977.265625,
+          "right": 1210
         },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 1171,
         "mode": "install",
-        "viewport": 1171,
-        "image": {
+        "photo": {
           "x": 15.5,
-          "y": 360.671875,
-          "width": 306,
-          "height": 542,
-          "bottom": 902.671875
+          "y": 414.671875,
+          "width": 360,
+          "height": 488,
+          "bottom": 902.671875,
+          "right": 375.5
         },
         "price": {
-          "x": 351.5,
+          "x": 405.5,
           "y": 414.671875,
-          "width": 414,
+          "width": 360,
           "height": 488,
-          "bottom": 902.671875
+          "bottom": 902.671875,
+          "right": 765.5
         },
         "specs": {
           "x": 795.5,
           "y": 414.671875,
           "width": 360,
           "height": 488,
-          "bottom": 902.671875
+          "bottom": 902.671875,
+          "right": 1155.5
         },
-        "back": {
+        "note": {
           "x": 15.5,
-          "y": 190.671875,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 222.671875
+          "y": 922.671875,
+          "width": 1140,
+          "height": 48,
+          "bottom": 970.671875,
+          "right": 1155.5
         },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 1171,
         "mode": "glass",
-        "viewport": 1171,
-        "image": {
+        "photo": {
           "x": 15.5,
-          "y": 360.671875,
-          "width": 306,
-          "height": 542,
-          "bottom": 902.671875
+          "y": 414.671875,
+          "width": 360,
+          "height": 488,
+          "bottom": 902.671875,
+          "right": 375.5
         },
         "price": {
-          "x": 351.5,
+          "x": 405.5,
           "y": 414.671875,
-          "width": 414,
+          "width": 360,
           "height": 488,
-          "bottom": 902.671875
+          "bottom": 902.671875,
+          "right": 765.5
         },
         "specs": {
           "x": 795.5,
           "y": 414.671875,
           "width": 360,
           "height": 488,
-          "bottom": 902.671875
+          "bottom": 902.671875,
+          "right": 1155.5
         },
-        "back": {
+        "note": {
           "x": 15.5,
-          "y": 190.671875,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 222.671875
+          "y": 922.671875,
+          "width": 1140,
+          "height": 48,
+          "bottom": 970.671875,
+          "right": 1155.5
         },
-        "imageFit": "contain",
-        "imageBackground": "rgb(235, 242, 248)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 1024,
         "mode": "install",
-        "viewport": 1170,
-        "image": {
+        "photo": {
           "x": 15,
-          "y": 360.5625,
-          "width": 1140,
+          "y": 360.75,
+          "width": 994,
           "height": 320,
-          "bottom": 680.5625
+          "bottom": 680.75,
+          "right": 1009
         },
         "price": {
           "x": 15,
-          "y": 754.5625,
-          "width": 599.0625,
+          "y": 754.75,
+          "width": 487,
           "height": 448,
-          "bottom": 1202.5625
+          "bottom": 1202.75,
+          "right": 502
         },
         "specs": {
-          "x": 634.0625,
-          "y": 754.5625,
-          "width": 520.9375,
+          "x": 522,
+          "y": 754.75,
+          "width": 487,
           "height": 448,
-          "bottom": 1202.5625
+          "bottom": 1202.75,
+          "right": 1009
         },
-        "back": {
+        "note": {
           "x": 15,
-          "y": 190.5625,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 222.5625
+          "y": 1222.75,
+          "width": 994,
+          "height": 48,
+          "bottom": 1270.75,
+          "right": 1009
         },
-        "imageFit": "contain",
-        "imageBackground": "rgba(0, 0, 0, 0)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 1024,
         "mode": "glass",
-        "viewport": 1170,
-        "image": {
+        "photo": {
           "x": 15,
-          "y": 361.5625,
-          "width": 1140,
+          "y": 360.75,
+          "width": 994,
           "height": 320,
-          "bottom": 681.5625
+          "bottom": 680.75,
+          "right": 1009
         },
         "price": {
           "x": 15,
-          "y": 755.5625,
-          "width": 599.0625,
+          "y": 754.75,
+          "width": 487,
           "height": 448,
-          "bottom": 1203.5625
+          "bottom": 1202.75,
+          "right": 502
         },
         "specs": {
-          "x": 634.0625,
-          "y": 755.5625,
-          "width": 520.9375,
+          "x": 522,
+          "y": 754.75,
+          "width": 487,
           "height": 448,
-          "bottom": 1203.5625
+          "bottom": 1202.75,
+          "right": 1009
         },
-        "back": {
+        "note": {
           "x": 15,
-          "y": 191.5625,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 223.5625
+          "y": 1222.75,
+          "width": 994,
+          "height": 48,
+          "bottom": 1270.75,
+          "right": 1009
         },
-        "imageFit": "contain",
-        "imageBackground": "rgba(0, 0, 0, 0)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 768,
         "mode": "install",
-        "viewport": 768,
-        "image": {
+        "photo": {
           "x": 15,
           "y": 426.6875,
-          "width": 737.984375,
+          "width": 738,
           "height": 320,
-          "bottom": 746.6875
+          "bottom": 746.6875,
+          "right": 753
         },
         "price": {
           "x": 15,
           "y": 820.6875,
-          "width": 384.03125,
+          "width": 359,
           "height": 512,
-          "bottom": 1332.6875
+          "bottom": 1332.6875,
+          "right": 374
         },
         "specs": {
-          "x": 419.03125,
+          "x": 394,
           "y": 820.6875,
-          "width": 333.953125,
+          "width": 359,
           "height": 512,
-          "bottom": 1332.6875
+          "bottom": 1332.6875,
+          "right": 753
         },
-        "back": {
+        "note": {
           "x": 15,
-          "y": 208.6875,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 240.6875
+          "y": 1352.6875,
+          "width": 738,
+          "height": 72,
+          "bottom": 1424.6875,
+          "right": 753
         },
-        "imageFit": "contain",
-        "imageBackground": "rgba(0, 0, 0, 0)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 768,
         "mode": "glass",
-        "viewport": 768,
-        "image": {
+        "photo": {
           "x": 15,
           "y": 426.6875,
-          "width": 737.984375,
+          "width": 738,
           "height": 320,
-          "bottom": 746.6875
+          "bottom": 746.6875,
+          "right": 753
         },
         "price": {
           "x": 15,
           "y": 820.6875,
-          "width": 384.03125,
+          "width": 359,
           "height": 512,
-          "bottom": 1332.6875
+          "bottom": 1332.6875,
+          "right": 374
         },
         "specs": {
-          "x": 419.03125,
+          "x": 394,
           "y": 820.6875,
-          "width": 333.953125,
+          "width": 359,
           "height": 512,
-          "bottom": 1332.6875
+          "bottom": 1332.6875,
+          "right": 753
         },
-        "back": {
+        "note": {
           "x": 15,
-          "y": 208.6875,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 240.6875
+          "y": 1352.6875,
+          "width": 738,
+          "height": 72,
+          "bottom": 1424.6875,
+          "right": 753
         },
-        "imageFit": "contain",
-        "imageBackground": "rgba(0, 0, 0, 0)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 390,
         "mode": "install",
-        "viewport": 390,
-        "image": {
+        "photo": {
           "x": 15,
           "y": 435.5,
           "width": 360,
           "height": 248.78125,
-          "bottom": 684.28125
+          "bottom": 684.28125,
+          "right": 375
         },
         "price": {
           "x": 15,
           "y": 784.671875,
           "width": 360,
-          "height": 447.375,
-          "bottom": 1232.046875
+          "height": 368.375,
+          "bottom": 1153.046875,
+          "right": 375
         },
         "specs": {
           "x": 15,
-          "y": 1252.046875,
+          "y": 1173.046875,
           "width": 360,
           "height": 447,
-          "bottom": 1699.046875
+          "bottom": 1620.046875,
+          "right": 375
         },
-        "back": {
+        "note": {
           "x": 15,
-          "y": 249.5,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 281.5
+          "y": 1640.046875,
+          "width": 360,
+          "height": 144,
+          "bottom": 1784.046875,
+          "right": 375
         },
-        "imageFit": "cover",
-        "imageBackground": "rgba(0, 0, 0, 0)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 390,
         "mode": "glass",
-        "viewport": 390,
-        "image": {
+        "photo": {
           "x": 15,
           "y": 435.5,
           "width": 360,
           "height": 248.78125,
-          "bottom": 684.28125
+          "bottom": 684.28125,
+          "right": 375
         },
         "price": {
           "x": 15,
           "y": 784.671875,
           "width": 360,
-          "height": 415.375,
-          "bottom": 1200.046875
+          "height": 336.375,
+          "bottom": 1121.046875,
+          "right": 375
         },
         "specs": {
           "x": 15,
-          "y": 1220.046875,
+          "y": 1141.046875,
           "width": 360,
           "height": 447,
-          "bottom": 1667.046875
+          "bottom": 1588.046875,
+          "right": 375
         },
-        "back": {
+        "note": {
           "x": 15,
-          "y": 249.5,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 281.5
+          "y": 1608.046875,
+          "width": 360,
+          "height": 144,
+          "bottom": 1752.046875,
+          "right": 375
         },
-        "imageFit": "cover",
-        "imageBackground": "rgba(0, 0, 0, 0)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 320,
         "mode": "install",
-        "viewport": 320,
-        "image": {
+        "photo": {
           "x": 15,
           "y": 463,
           "width": 290,
           "height": 203,
-          "bottom": 666
+          "bottom": 666,
+          "right": 305
         },
         "price": {
           "x": 15,
           "y": 765,
           "width": 290,
-          "height": 491.890625,
-          "bottom": 1256.890625
+          "height": 391.890625,
+          "bottom": 1156.890625,
+          "right": 305
         },
         "specs": {
           "x": 15,
-          "y": 1276.890625,
+          "y": 1176.890625,
           "width": 290,
           "height": 519,
-          "bottom": 1795.890625
+          "bottom": 1695.890625,
+          "right": 305
         },
-        "back": {
+        "note": {
           "x": 15,
-          "y": 249,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 281
+          "y": 1715.890625,
+          "width": 290,
+          "height": 168,
+          "bottom": 1883.890625,
+          "right": 305
         },
-        "imageFit": "cover",
-        "imageBackground": "rgba(0, 0, 0, 0)",
-        "backFont": "16px",
-        "loaded": true,
         "overflow": false
       },
       {
+        "page": "audi",
+        "width": 320,
         "mode": "glass",
-        "viewport": 320,
-        "image": {
+        "photo": {
           "x": 15,
           "y": 463,
           "width": 290,
           "height": 203,
-          "bottom": 666
+          "bottom": 666,
+          "right": 305
         },
         "price": {
           "x": 15,
           "y": 765,
           "width": 290,
-          "height": 459.890625,
-          "bottom": 1224.890625
+          "height": 359.890625,
+          "bottom": 1124.890625,
+          "right": 305
         },
         "specs": {
           "x": 15,
-          "y": 1244.890625,
+          "y": 1144.890625,
           "width": 290,
           "height": 519,
-          "bottom": 1763.890625
+          "bottom": 1663.890625,
+          "right": 305
         },
-        "back": {
+        "note": {
           "x": 15,
-          "y": 249,
-          "width": 141.125,
-          "height": 32,
-          "bottom": 281
+          "y": 1683.890625,
+          "width": 290,
+          "height": 168,
+          "bottom": 1851.890625,
+          "right": 305
         },
-        "imageFit": "cover",
-        "imageBackground": "rgba(0, 0, 0, 0)",
-        "backFont": "16px",
-        "loaded": true,
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1920,
+        "mode": "install",
+        "photo": {
+          "x": 150,
+          "y": 460.96875,
+          "width": 520,
+          "height": 350.921875,
+          "bottom": 811.890625,
+          "right": 670
+        },
+        "price": {
+          "x": 700,
+          "y": 460.96875,
+          "width": 520,
+          "height": 350.921875,
+          "bottom": 811.890625,
+          "right": 1220
+        },
+        "specs": {
+          "x": 1250,
+          "y": 460.96875,
+          "width": 520,
+          "height": 350.921875,
+          "bottom": 811.890625,
+          "right": 1770
+        },
+        "note": {
+          "x": 150,
+          "y": 831.890625,
+          "width": 1620,
+          "height": 48,
+          "bottom": 879.890625,
+          "right": 1770
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1920,
+        "mode": "glass",
+        "photo": {
+          "x": 150,
+          "y": 460.96875,
+          "width": 520,
+          "height": 350.921875,
+          "bottom": 811.890625,
+          "right": 670
+        },
+        "price": {
+          "x": 700,
+          "y": 460.96875,
+          "width": 520,
+          "height": 350.921875,
+          "bottom": 811.890625,
+          "right": 1220
+        },
+        "specs": {
+          "x": 1250,
+          "y": 460.96875,
+          "width": 520,
+          "height": 350.921875,
+          "bottom": 811.890625,
+          "right": 1770
+        },
+        "note": {
+          "x": 150,
+          "y": 831.890625,
+          "width": 1620,
+          "height": 48,
+          "bottom": 879.890625,
+          "right": 1770
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1440,
+        "mode": "install",
+        "photo": {
+          "x": 75,
+          "y": 425.140625,
+          "width": 410,
+          "height": 349.65625,
+          "bottom": 774.796875,
+          "right": 485
+        },
+        "price": {
+          "x": 515,
+          "y": 425.140625,
+          "width": 410,
+          "height": 349.65625,
+          "bottom": 774.796875,
+          "right": 925
+        },
+        "specs": {
+          "x": 955,
+          "y": 425.140625,
+          "width": 410,
+          "height": 349.65625,
+          "bottom": 774.796875,
+          "right": 1365
+        },
+        "note": {
+          "x": 75,
+          "y": 794.796875,
+          "width": 1290,
+          "height": 48,
+          "bottom": 842.796875,
+          "right": 1365
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1440,
+        "mode": "glass",
+        "photo": {
+          "x": 75,
+          "y": 425.140625,
+          "width": 410,
+          "height": 346,
+          "bottom": 771.140625,
+          "right": 485
+        },
+        "price": {
+          "x": 515,
+          "y": 425.140625,
+          "width": 410,
+          "height": 346,
+          "bottom": 771.140625,
+          "right": 925
+        },
+        "specs": {
+          "x": 955,
+          "y": 425.140625,
+          "width": 410,
+          "height": 346,
+          "bottom": 771.140625,
+          "right": 1365
+        },
+        "note": {
+          "x": 75,
+          "y": 791.140625,
+          "width": 1290,
+          "height": 48,
+          "bottom": 839.140625,
+          "right": 1365
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1280,
+        "mode": "install",
+        "photo": {
+          "x": 70,
+          "y": 421.265625,
+          "width": 360,
+          "height": 400.546875,
+          "bottom": 821.8125,
+          "right": 430
+        },
+        "price": {
+          "x": 460,
+          "y": 421.265625,
+          "width": 360,
+          "height": 400.546875,
+          "bottom": 821.8125,
+          "right": 820
+        },
+        "specs": {
+          "x": 850,
+          "y": 421.265625,
+          "width": 360,
+          "height": 400.546875,
+          "bottom": 821.8125,
+          "right": 1210
+        },
+        "note": {
+          "x": 70,
+          "y": 841.8125,
+          "width": 1140,
+          "height": 48,
+          "bottom": 889.8125,
+          "right": 1210
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1280,
+        "mode": "glass",
+        "photo": {
+          "x": 70,
+          "y": 421.265625,
+          "width": 360,
+          "height": 368.546875,
+          "bottom": 789.8125,
+          "right": 430
+        },
+        "price": {
+          "x": 460,
+          "y": 421.265625,
+          "width": 360,
+          "height": 368.546875,
+          "bottom": 789.8125,
+          "right": 820
+        },
+        "specs": {
+          "x": 850,
+          "y": 421.265625,
+          "width": 360,
+          "height": 368.546875,
+          "bottom": 789.8125,
+          "right": 1210
+        },
+        "note": {
+          "x": 70,
+          "y": 809.8125,
+          "width": 1140,
+          "height": 48,
+          "bottom": 857.8125,
+          "right": 1210
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1171,
+        "mode": "install",
+        "photo": {
+          "x": 15.5,
+          "y": 414.671875,
+          "width": 360,
+          "height": 399.796875,
+          "bottom": 814.46875,
+          "right": 375.5
+        },
+        "price": {
+          "x": 405.5,
+          "y": 414.671875,
+          "width": 360,
+          "height": 399.796875,
+          "bottom": 814.46875,
+          "right": 765.5
+        },
+        "specs": {
+          "x": 795.5,
+          "y": 414.671875,
+          "width": 360,
+          "height": 399.796875,
+          "bottom": 814.46875,
+          "right": 1155.5
+        },
+        "note": {
+          "x": 15.5,
+          "y": 834.46875,
+          "width": 1140,
+          "height": 48,
+          "bottom": 882.46875,
+          "right": 1155.5
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1171,
+        "mode": "glass",
+        "photo": {
+          "x": 15.5,
+          "y": 414.671875,
+          "width": 360,
+          "height": 367.796875,
+          "bottom": 782.46875,
+          "right": 375.5
+        },
+        "price": {
+          "x": 405.5,
+          "y": 414.671875,
+          "width": 360,
+          "height": 367.796875,
+          "bottom": 782.46875,
+          "right": 765.5
+        },
+        "specs": {
+          "x": 795.5,
+          "y": 414.671875,
+          "width": 360,
+          "height": 367.796875,
+          "bottom": 782.46875,
+          "right": 1155.5
+        },
+        "note": {
+          "x": 15.5,
+          "y": 802.46875,
+          "width": 1140,
+          "height": 48,
+          "bottom": 850.46875,
+          "right": 1155.5
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1024,
+        "mode": "install",
+        "photo": {
+          "x": 15,
+          "y": 408.265625,
+          "width": 994,
+          "height": 320,
+          "bottom": 728.265625,
+          "right": 1009
+        },
+        "price": {
+          "x": 15,
+          "y": 802.265625,
+          "width": 487,
+          "height": 346,
+          "bottom": 1148.265625,
+          "right": 502
+        },
+        "specs": {
+          "x": 522,
+          "y": 802.265625,
+          "width": 487,
+          "height": 346,
+          "bottom": 1148.265625,
+          "right": 1009
+        },
+        "note": {
+          "x": 15,
+          "y": 1168.265625,
+          "width": 994,
+          "height": 48,
+          "bottom": 1216.265625,
+          "right": 1009
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 1024,
+        "mode": "glass",
+        "photo": {
+          "x": 15,
+          "y": 408.75,
+          "width": 994,
+          "height": 320,
+          "bottom": 728.75,
+          "right": 1009
+        },
+        "price": {
+          "x": 15,
+          "y": 802.75,
+          "width": 487,
+          "height": 346,
+          "bottom": 1148.75,
+          "right": 502
+        },
+        "specs": {
+          "x": 522,
+          "y": 802.75,
+          "width": 487,
+          "height": 346,
+          "bottom": 1148.75,
+          "right": 1009
+        },
+        "note": {
+          "x": 15,
+          "y": 1168.75,
+          "width": 994,
+          "height": 48,
+          "bottom": 1216.75,
+          "right": 1009
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 768,
+        "mode": "install",
+        "photo": {
+          "x": 15,
+          "y": 426.6875,
+          "width": 738,
+          "height": 320,
+          "bottom": 746.6875,
+          "right": 753
+        },
+        "price": {
+          "x": 15,
+          "y": 820.6875,
+          "width": 359,
+          "height": 371,
+          "bottom": 1191.6875,
+          "right": 374
+        },
+        "specs": {
+          "x": 394,
+          "y": 820.6875,
+          "width": 359,
+          "height": 371,
+          "bottom": 1191.6875,
+          "right": 753
+        },
+        "note": {
+          "x": 15,
+          "y": 1211.6875,
+          "width": 738,
+          "height": 72,
+          "bottom": 1283.6875,
+          "right": 753
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 768,
+        "mode": "glass",
+        "photo": {
+          "x": 15,
+          "y": 426.6875,
+          "width": 738,
+          "height": 320,
+          "bottom": 746.6875,
+          "right": 753
+        },
+        "price": {
+          "x": 15,
+          "y": 820.6875,
+          "width": 359,
+          "height": 362,
+          "bottom": 1182.6875,
+          "right": 374
+        },
+        "specs": {
+          "x": 394,
+          "y": 820.6875,
+          "width": 359,
+          "height": 362,
+          "bottom": 1182.6875,
+          "right": 753
+        },
+        "note": {
+          "x": 15,
+          "y": 1202.6875,
+          "width": 738,
+          "height": 72,
+          "bottom": 1274.6875,
+          "right": 753
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 390,
+        "mode": "install",
+        "photo": {
+          "x": 15,
+          "y": 435.5,
+          "width": 360,
+          "height": 248.78125,
+          "bottom": 684.28125,
+          "right": 375
+        },
+        "price": {
+          "x": 15,
+          "y": 784.671875,
+          "width": 360,
+          "height": 368.375,
+          "bottom": 1153.046875,
+          "right": 375
+        },
+        "specs": {
+          "x": 15,
+          "y": 1173.046875,
+          "width": 360,
+          "height": 328,
+          "bottom": 1501.046875,
+          "right": 375
+        },
+        "note": {
+          "x": 15,
+          "y": 1521.046875,
+          "width": 360,
+          "height": 144,
+          "bottom": 1665.046875,
+          "right": 375
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 390,
+        "mode": "glass",
+        "photo": {
+          "x": 15,
+          "y": 435.5,
+          "width": 360,
+          "height": 248.78125,
+          "bottom": 684.28125,
+          "right": 375
+        },
+        "price": {
+          "x": 15,
+          "y": 784.671875,
+          "width": 360,
+          "height": 336.375,
+          "bottom": 1121.046875,
+          "right": 375
+        },
+        "specs": {
+          "x": 15,
+          "y": 1141.046875,
+          "width": 360,
+          "height": 328,
+          "bottom": 1469.046875,
+          "right": 375
+        },
+        "note": {
+          "x": 15,
+          "y": 1489.046875,
+          "width": 360,
+          "height": 144,
+          "bottom": 1633.046875,
+          "right": 375
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 320,
+        "mode": "install",
+        "photo": {
+          "x": 15,
+          "y": 463,
+          "width": 290,
+          "height": 203,
+          "bottom": 666,
+          "right": 305
+        },
+        "price": {
+          "x": 15,
+          "y": 765,
+          "width": 290,
+          "height": 391.890625,
+          "bottom": 1156.890625,
+          "right": 305
+        },
+        "specs": {
+          "x": 15,
+          "y": 1176.890625,
+          "width": 290,
+          "height": 328,
+          "bottom": 1504.890625,
+          "right": 305
+        },
+        "note": {
+          "x": 15,
+          "y": 1524.890625,
+          "width": 290,
+          "height": 168,
+          "bottom": 1692.890625,
+          "right": 305
+        },
+        "overflow": false
+      },
+      {
+        "page": "kia",
+        "width": 320,
+        "mode": "glass",
+        "photo": {
+          "x": 15,
+          "y": 463,
+          "width": 290,
+          "height": 203,
+          "bottom": 666,
+          "right": 305
+        },
+        "price": {
+          "x": 15,
+          "y": 765,
+          "width": 290,
+          "height": 359.890625,
+          "bottom": 1124.890625,
+          "right": 305
+        },
+        "specs": {
+          "x": 15,
+          "y": 1144.890625,
+          "width": 290,
+          "height": 328,
+          "bottom": 1472.890625,
+          "right": 305
+        },
+        "note": {
+          "x": 15,
+          "y": 1492.890625,
+          "width": 290,
+          "height": 168,
+          "bottom": 1660.890625,
+          "right": 305
+        },
         "overflow": false
       }
     ],
@@ -954,5 +1533,9 @@
       "width": 320,
       "passed": true
     }
-  ]
+  ],
+  "threeEqualCardsOnDesktop": true,
+  "noteText": "При замене стекла могут потребоваться дополнительные крепления, молдинги или материалы. При наличии камеры ADAS на стекле, требуется ее калибровка. Точную стоимость стекла с установкой, уточняйте у менеджера по телефону или оставьте заявку на сайте",
+  "noteBelowAllCards": true,
+  "priceCardInnerBorderRemoved": true
 }

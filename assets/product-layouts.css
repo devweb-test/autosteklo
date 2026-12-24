@@ -19,6 +19,12 @@
 .cr-native-product .product-content-info {min-width:0}
 .cr-native-product .product-content-info-prices {min-width:0;margin-top:0}
 .cr-native-product .product-content__img {min-width:0}
+.cr-native-product .cr-product-note {width:100%;margin:20px 0 0;color:#696969;font-size:16px;line-height:24px}
+.cr-native-product .product-content-info-prices {align-items:stretch}
+.cr-native-product .cr-native-price {display:flex;flex-direction:column}
+.cr-native-product .cr-native-price .cr-buy {display:flex;flex:1;flex-direction:column}
+.cr-native-product .cr-native-price .cr-buy .cr-estimate {margin-top:auto;margin-bottom:auto;padding:0;border:0;border-radius:0;background:transparent}
+.cr-native-product .cr-native-price .cr-buy .cr-actions {margin-top:0;padding-top:20px}
 .cr-native-product .cr-product-benefits {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;align-items:start;width:100%;min-width:0;margin:40px 0;padding:24px;border-radius:24px;background:#f5f6f8}
 .cr-native-product .cr-product-benefits .product-similar-side-item {display:flex;align-items:flex-start;gap:14px;width:100%;min-width:0;margin:0;border:0;border-radius:0;background:transparent}
 .cr-native-product .cr-product-benefits .cr-benefit-icon {flex:0 0 28px;width:28px;height:28px;margin-top:1px;color:#5a4c66}
@@ -35,7 +41,7 @@
 body:has(#serviceRegistrationModalMini.active) #cr-bottom {display:none}
 @media(min-width:768px) {
  .cr-native-product .product>h1 {font-size:40px;line-height:48px}
- .cr-native-product .product-content {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:'image top top' 'image prices specs';gap:20px 30px;align-items:start}
+ .cr-native-product .product-content {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:'top top top' 'image prices specs' 'note note note';gap:20px 30px;align-items:start}
  .cr-native-product .product-content-info {display:contents}
  .cr-native-product .product-content__img {grid-area:image;width:100%;height:auto;max-height:440px;object-fit:contain}
  .cr-native-product .product-content-info-top {grid-area:top;min-width:0}
@@ -43,13 +49,14 @@ body:has(#serviceRegistrationModalMini.active) #cr-bottom {display:none}
  .cr-native-product #cr-product-specs .product-content-info-attrs-header {flex-shrink:0}
  .cr-native-product #cr-product-specs .product-content-info-attrs-row:last-child {flex:1}
  .cr-native-product .product-content-info-prices {grid-area:prices;align-self:stretch;padding:18px 22px}
+ .cr-native-product .cr-product-note {grid-area:note;margin:0}
 }
 @media(min-width:1171px) {
- .cr-native-product .product-content__img {height:100%;min-height:0;max-height:none;align-self:stretch;background:#ebf2f8}
+ .cr-native-product .product-content__img {height:100%;min-height:0;max-height:none;align-self:stretch;border:1px solid #e2e2e2;border-radius:8px;background:#ebf2f8}
  .cr-native-product .product-content__img.cr-product-photo {background:#fff}
 }
 @media(min-width:768px) and (max-width:1170px) {
- .cr-native-product .product-content {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:'image image' 'top top' 'prices specs';gap:20px}
+ .cr-native-product .product-content {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:'image image' 'top top' 'prices specs' 'note note';gap:20px}
  .cr-native-product .product-content__img {max-height:320px}
 }
 @media(max-width:1170px) {
